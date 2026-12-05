@@ -37,7 +37,34 @@ footer{text-align:center;color:#556;padding:28px 20px;font-size:.9rem}
 footer a{color:#14365d;margin:0 8px}
 html[data-l=ar] body{text-align:right}
 @media(max-width:720px){.grid{grid-template-columns:1fr}header h1{font-size:1.7rem}.app{flex-direction:column;align-items:center;text-align:center}html[data-l=ar] body{text-align:right}.app .body{width:100%}}
+@media(max-width:720px){
+nav{flex-wrap:nowrap;justify-content:space-between;padding:0 4px}
+nav a{padding:10px 4px;font-size:11.5px;white-space:nowrap}
+#lang{margin:4px 2px;padding:4px 9px;font-size:11.5px;white-space:nowrap;flex:none}
+header{padding:10px 14px 12px}
+header h1{font-size:1.25rem;margin:0 0 4px}
+header p{font-size:.78rem;line-height:1.4;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html[data-l=ar] header p.en,html[data-l=en] header p.ar{display:none}
+.hero-icons{display:none}
+main{padding:4px 12px 20px}
+h2{font-size:1.05rem;margin:10px 0 6px}
+body{overflow-x:hidden}
+.grid{gap:10px}
+.app{flex-direction:row!important;align-items:flex-start!important;text-align:start!important;padding:8px 10px;gap:10px;border-top-width:3px;flex-wrap:wrap}
+.app>img{width:52px;height:52px;border-radius:12px}
+.app .body{width:auto!important;flex:1;min-width:0}
+.app h3{font-size:.98rem;margin:0 0 2px}
+.app p{font-size:.8rem;line-height:1.45;margin:0 0 4px}
+.app p.en,.app p.ar{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html[data-l=ar] .app p.en,html[data-l=en] .app p.ar{display:none}
+.app .who{display:none}
+.btn{padding:6px 12px;font-size:.82rem;margin-top:2px}
+.btn.alt{margin-inline-start:4px}
+.app details.more{flex-basis:100%;margin-top:6px}
+details.more>summary{padding:8px 12px;font-size:.9rem}
+}
 </style>
+
 </head>
 <body>
 <nav>
