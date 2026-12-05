@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-l="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,16 +21,34 @@ h2{color:#14365d;margin-top:36px}h3{color:#14365d}
 ul,ol{padding-left:22px}li{margin-bottom:6px}
 footer{text-align:center;color:#556;padding:28px 20px;font-size:.9rem}
 footer a{color:#14365d;margin:0 8px}
+
+html[data-l=en] .ar,html[data-l=ar] .en{display:none!important}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
+#lang{margin:6px 8px;background:#c8962e;color:#fff;border:0;border-radius:20px;padding:7px 18px;font:inherit;font-weight:700;cursor:pointer}
+html[data-l=ar] body{text-align:right}
+
+@media(max-width:720px){
+nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;padding:0 4px}
+nav a{padding:10px 4px;font-size:11.5px;white-space:nowrap}
+#lang{margin:4px 2px;padding:4px 9px;font-size:11.5px;white-space:nowrap;flex:none}
+header{padding:10px 14px 12px}
+header h1{font-size:1.25rem;margin:0 0 4px}
+header p{font-size:.78rem;line-height:1.4;margin:0 auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+main{padding:16px 14px 24px}
+.card{padding:16px}
+body{overflow-x:hidden}
+}
 </style>
 </head>
 <body>
-<nav><a href="./">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html" class="on">Privacy Policy</a></nav>
+<nav><a href="./"><span class="en">Home</span><span class="ar">الرئيسية</span></a><a href="about.html"><span class="en">About</span><span class="ar">من نحن</span></a><a href="contact.html"><span class="en">Contact</span><span class="ar">اتصل بنا</span></a><a href="privacy.html" class="on"><span class="en">Privacy Policy</span><span class="ar">سياسة الخصوصية</span></a><button id="lang" type="button" aria-label="Change language"><span class="en">العربية</span><span class="ar">English</span></button></nav>
 <header>
-<h1>Privacy Policy</h1>
-<p>What we collect, what we do not, and how ads work on this site.</p>
+<h1><span class="en">Privacy Policy</span><span class="ar">سياسة الخصوصية</span></h1>
+<p class="en">What we collect, what we do not, and how ads work on this site.</p><p class="ar">ماذا نجمع، وماذا لا نجمع، وكيف تعمل الإعلانات في هذا الموقع.</p>
 </header>
 <main>
 <div class="card">
+<div class="en">
 <p><i>Last updated: December 5, 2026</i></p>
 <p>This Privacy Policy explains what information is collected when you visit the English Learning Tools home page (rouhous.github.io) and the My Exams site (rouhous.github.io/My-Exams), and how it is used. By using these pages you agree to this policy.</p>
 <h3>Information we collect</h3>
@@ -55,7 +73,41 @@ footer a{color:#14365d;margin:0 8px}
 <h3>Contact</h3>
 <p>If you have questions about this policy, write to <a href="mailto:rouhous@gmail.com">rouhous@gmail.com</a> or use the <a href="contact.html">Contact page</a>.</p>
 </div>
+<div class="ar">
+<p><i>آخر تحديث: 5 ديسمبر 2026</i></p>
+<p>توضح سياسة الخصوصية هذه ما هي المعلومات التي تُجمع عند زيارتك للصفحة الرئيسية لأدوات تعلّم الإنجليزية (rouhous.github.io) وموقع اختباراتي (rouhous.github.io/My-Exams)، وكيف تُستخدم. باستخدامك هذه الصفحات فأنت توافق على هذه السياسة.</p>
+<h3>المعلومات التي نجمعها</h3>
+<p>هذه الصفحات لا تطلب منك إنشاء حساب ولا تجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو أي بيانات شخصية أخرى. البيانات الوحيدة التي يسجّلها موقع اختباراتي بنفسه هي عدّاد زيارات مجهول الهوية، يحسب الزيارات دون تحديد من أنت.</p>
+<p>إجاباتك في الاختبارات ونتائجك الأخيرة تُخزَّن في متصفحك أنت (في التخزين المحلي على جهازك). نحن لا نستلمها. إذا مسحت بيانات متصفحك فإنها تُحذف.</p>
+<h3>ملفات تعريف الارتباط والإعلانات</h3>
+<p>نستخدم Google AdSense لعرض الإعلانات، أو للاستعداد لعرضها، في هذا الموقع. جوجل وشركاؤها مورّدون خارجيون. يستخدمون ملفات تعريف الارتباط وتقنيات مشابهة لعرض إعلانات بناءً على زياراتك لهذا الموقع ولمواقع أخرى. استخدام جوجل لملفات تعريف الارتباط الإعلانية يتيح لها ولشركائها عرض إعلانات لك بناءً على زيارتك لموقعنا ولمواقع أخرى على الإنترنت.</p>
+<p>يمكنك إيقاف الإعلانات المخصّصة بزيارة <a href="https://www.google.com/settings/ads">إعدادات إعلانات جوجل</a>. ويمكنك أيضًا زيارة <a href="https://www.aboutads.info">www.aboutads.info</a> لإيقاف استخدام بعض المورّدين الخارجيين لملفات تعريف الارتباط في الإعلانات المخصّصة. ويمكنك الاطلاع على كيفية استخدام جوجل للبيانات من المواقع التي تستخدم خدماتها على <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<p>الإعلانات، إن عُرضت، تظهر في الصفحة الرئيسية وصفحات الفهرس فقط. لا نضع إعلانات داخل صفحات الاختبارات أثناء أداء الطلاب للاختبار.</p>
+<h3>السجلات والاستضافة</h3>
+<p>هذا الموقع مستضاف على GitHub Pages. قد تجمع GitHub بيانات تقنية اعتيادية مثل عنوان IP ونوع المتصفح عند تحميلك للصفحة. اطّلع على <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">بيان خصوصية GitHub</a>.</p>
+<h3>التطبيقات الأخرى في هذا الموقع</h3>
+<p>رحلتي مع الإنجليزية ودفتر المعلم تطبيقان منفصلان. فيهما تسجيل دخول ويخزّنان بيانات التقدّم أو بيانات الصف حتى يعملا. لا ينطبق عليهما ما ورد أعلاه من عدم جمع بيانات شخصية. تُستخدم بياناتهما فقط لتشغيل التطبيق، ولا تُباع ولا تُستخدم للإعلانات.</p>
+<h3>الأطفال</h3>
+<p>كثير من الزوار طلاب مدارس. لا نجمع عمدًا معلومات شخصية من الأطفال عبر هذه الصفحات. يمكن للأولياء والمعلمين الذين لديهم أي قلق التواصل معنا وسنتصرف حياله. وحيث تُعرض الإعلانات، نختار الإعلانات غير المخصّصة حيثما يتوفّر هذا الخيار للمحتوى الموجّه للأطفال.</p>
+<h3>روابط لمواقع أخرى</h3>
+<p>قد تحتوي صفحاتنا على روابط لمواقع أخرى. لسنا مسؤولين عن محتواها أو عن ممارسات الخصوصية فيها.</p>
+<h3>خياراتك</h3>
+<p>يمكنك حظر ملفات تعريف الارتباط أو حذفها من إعدادات متصفحك. قد يغيّر حظرها الإعلانات التي تراها، لكنه لا يوقف عمل الاختبارات.</p>
+<h3>التغييرات على هذه السياسة</h3>
+<p>قد نحدّث هذه السياسة. التاريخ في الأعلى يوضح متى تغيّرت آخر مرة.</p>
+<h3>تواصل</h3>
+<p>إذا كانت لديك أسئلة عن هذه السياسة، اكتب إلى <a href="mailto:rouhous@gmail.com">rouhous@gmail.com</a> أو استخدم <a href="contact.html">صفحة الاتصال</a>.</p>
+</div>
+</div>
 </main>
 <footer><a href="./">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><br>&copy; 2026 Houssem Rouatbi</footer>
+<script>
+(function(){var h=document.documentElement,k="site-lang";
+function set(l){h.setAttribute("data-l",l);h.lang=l;h.dir=l==="ar"?"rtl":"ltr";try{localStorage.setItem(k,l)}catch(e){}}
+var s=null;try{s=localStorage.getItem(k)}catch(e){}
+if(!s)s=/^ar/i.test(navigator.language||"")?"ar":"en";
+set(s);
+document.getElementById("lang").onclick=function(){set(h.getAttribute("data-l")==="ar"?"en":"ar")};})();
+</script>
 </body>
 </html>
