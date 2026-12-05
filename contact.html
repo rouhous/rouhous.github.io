@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-l="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,16 +21,34 @@ h2{color:#14365d;margin-top:36px}h3{color:#14365d}
 ul,ol{padding-left:22px}li{margin-bottom:6px}
 footer{text-align:center;color:#556;padding:28px 20px;font-size:.9rem}
 footer a{color:#14365d;margin:0 8px}
+
+html[data-l=en] .ar,html[data-l=ar] .en{display:none!important}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
+#lang{margin:6px 8px;background:#c8962e;color:#fff;border:0;border-radius:20px;padding:7px 18px;font:inherit;font-weight:700;cursor:pointer}
+html[data-l=ar] body{text-align:right}
+
+@media(max-width:720px){
+nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;padding:0 4px}
+nav a{padding:10px 4px;font-size:11.5px;white-space:nowrap}
+#lang{margin:4px 2px;padding:4px 9px;font-size:11.5px;white-space:nowrap;flex:none}
+header{padding:10px 14px 12px}
+header h1{font-size:1.25rem;margin:0 0 4px}
+header p{font-size:.78rem;line-height:1.4;margin:0 auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+main{padding:16px 14px 24px}
+.card{padding:16px}
+body{overflow-x:hidden}
+}
 </style>
 </head>
 <body>
-<nav><a href="./">Home</a><a href="about.html">About</a><a href="contact.html" class="on">Contact</a><a href="privacy.html">Privacy Policy</a></nav>
+<nav><a href="./"><span class="en">Home</span><span class="ar">الرئيسية</span></a><a href="about.html"><span class="en">About</span><span class="ar">من نحن</span></a><a href="contact.html" class="on"><span class="en">Contact</span><span class="ar">اتصل بنا</span></a><a href="privacy.html"><span class="en">Privacy Policy</span><span class="ar">سياسة الخصوصية</span></a><button id="lang" type="button" aria-label="Change language"><span class="en">العربية</span><span class="ar">English</span></button></nav>
 <header>
-<h1>Contact</h1>
-<p>Questions, mistakes and ideas are welcome.</p>
+<h1><span class="en">Contact</span><span class="ar">اتصل بنا</span></h1>
+<p class="en">Questions, mistakes and ideas are welcome.</p><p class="ar">أسئلتك وتصويباتك وأفكارك مرحّب بها.</p>
 </header>
 <main>
 <div class="card">
+<div class="en">
 <h3>Contact us</h3>
 <p>We read every message. Write to us if you:</p>
 <ul>
@@ -42,7 +60,28 @@ footer a{color:#14365d;margin:0 8px}
 <p><b>Email:</b> <a href="mailto:rouhous@gmail.com">rouhous@gmail.com</a></p>
 <p>Please tell us the app, the grade and the exam name, and what went wrong. A screenshot helps. We try to reply within a few working days.</p>
 </div>
+<div class="ar">
+<h3>تواصل معنا</h3>
+<p>نقرأ كل رسالة. اكتب لنا إذا:</p>
+<ul>
+<li>وجدت إجابة خاطئة أو خطأ مطبعيًا أو رابطًا لا يعمل في اختبار،</li>
+<li>تحتاج مساعدة في استخدام أحد التطبيقات،</li>
+<li>لديك اقتراح لاختبار أو موضوع أو ميزة جديدة، أو</li>
+<li>لديك سؤال عن هذا الموقع أو عن سياسة الخصوصية.</li>
+</ul>
+<p><b>البريد الإلكتروني:</b> <a href="mailto:rouhous@gmail.com">rouhous@gmail.com</a></p>
+<p>من فضلك اذكر التطبيق والصف واسم الاختبار وما المشكلة. لقطة الشاشة تساعدنا. نحاول الرد خلال بضعة أيام عمل.</p>
+</div>
+</div>
 </main>
 <footer><a href="./">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><br>&copy; 2026 Houssem Rouatbi</footer>
+<script>
+(function(){var h=document.documentElement,k="site-lang";
+function set(l){h.setAttribute("data-l",l);h.lang=l;h.dir=l==="ar"?"rtl":"ltr";try{localStorage.setItem(k,l)}catch(e){}}
+var s=null;try{s=localStorage.getItem(k)}catch(e){}
+if(!s)s=/^ar/i.test(navigator.language||"")?"ar":"en";
+set(s);
+document.getElementById("lang").onclick=function(){set(h.getAttribute("data-l")==="ar"?"en":"ar")};})();
+</script>
 </body>
 </html>
