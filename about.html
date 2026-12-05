@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-l="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,16 +21,21 @@ h2{color:#14365d;margin-top:36px}h3{color:#14365d}
 ul,ol{padding-left:22px}li{margin-bottom:6px}
 footer{text-align:center;color:#556;padding:28px 20px;font-size:.9rem}
 footer a{color:#14365d;margin:0 8px}
+html[data-l=en] .ar,html[data-l=ar] .en{display:none!important}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
+#lang{margin:6px 8px;background:#c8962e;color:#fff;border:0;border-radius:20px;padding:7px 18px;font:inherit;font-weight:700;cursor:pointer}
+html[data-l=ar] body{text-align:right}
 </style>
 </head>
 <body>
-<nav><a href="./">Home</a><a href="about.html" class="on">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a></nav>
+<nav><a href="./"><span class="en">Home</span><span class="ar">الرئيسية</span></a><a href="about.html" class="on"><span class="en">About</span><span class="ar">من نحن</span></a><a href="contact.html"><span class="en">Contact</span><span class="ar">اتصل بنا</span></a><a href="privacy.html"><span class="en">Privacy Policy</span><span class="ar">سياسة الخصوصية</span></a><button id="lang" type="button" aria-label="Change language"><span class="en">العربية</span><span class="ar">English</span></button></nav>
 <header>
-<h1>About</h1>
-<p>Who is behind English Learning Tools and why we made it.</p>
+<h1><span class="en">About</span><span class="ar">من نحن</span></h1>
+<p class="en">Who is behind English Learning Tools and why we made it.</p><p class="ar">من يقف وراء أدوات تعلّم الإنجليزية ولماذا أنشأناها.</p>
 </header>
 <main>
 <div class="card">
+<div class="en">
 <h3>Who we are</h3>
 <p>English Learning Tools is run by Houssem Rouatbi, an English teacher in Oman. The site brings together the web apps he builds for his own classes and shares with other students and teachers.</p>
 <h3>Why we built it</h3>
@@ -39,8 +44,10 @@ footer a{color:#14365d;margin:0 8px}
 <ul>
 <li><b>My Exams:</b> interactive English exams for grades 5 to 12 that look like the official paper, with listening audio, instant marking and explanations in Arabic.</li>
 <li><b>My English Journey:</b> an English course for grades 1 to 12 built as a voyage between islands, with games, daily review, stars and badges.</li>
-<li><b>School Teacher Notebook:</b> a browser notebook for teachers to keep attendance, points, timetables, and duty and standby days.</li>
+<li><b>Jahez LiNoor (Firefox extension):</b> a tool that helps teachers prepare their lessons. It builds lesson plans, activities, interactive lessons and exams from the official books and fills them into the Noor system for the teacher to review and approve.</li>
+<li><b>School Teacher Notebook:</b> a browser notebook for teachers to keep attendance, points, timetables, and duty and standby days. For now it is only for Wadi Al Hawasina School.</li>
 </ul>
+<p>Updates and new apps will be announced on this site.</p>
 <h3>How we work</h3>
 <ul>
 <li>Content follows the Omani English curriculum and the layout of the official exam papers.</li>
@@ -51,7 +58,39 @@ footer a{color:#14365d;margin:0 8px}
 <h3>Get in touch</h3>
 <p>Found a mistake in an exam or have an idea? Please tell us on the <a href="contact.html">Contact page</a>.</p>
 </div>
+<div class="ar">
+<h3>من نحن</h3>
+<p>أدوات تعلّم الإنجليزية يديرها حسام رواتبي، معلم لغة إنجليزية في سلطنة عُمان. يجمع الموقع تطبيقات الويب التي يبنيها لصفوفه ويشاركها مع الطلاب والمعلمين الآخرين.</p>
+<h3>لماذا أنشأناه</h3>
+<p>يحتاج الطلاب إلى تدريب كثير على الاختبارات وتغذية راجعة سريعة، ويحتاج المعلمون إلى عمل ورقي أقل ووقت أكبر للتدريس. لا تستطيع الاختبارات المطبوعة والصفوف المزدحمة توفير الأمرين دائمًا، فبنينا أدوات بسيطة على الإنترنت تفعل ذلك.</p>
+<h3>ماذا نقدم</h3>
+<ul>
+<li><b>اختباراتي:</b> اختبارات إنجليزي تفاعلية للصفوف 5 إلى 12 بشكل الورقة الرسمية، مع صوت للاستماع وتصحيح فوري وشرح بالعربي.</li>
+<li><b>رحلتي مع الإنجليزية:</b> دورة إنجليزي للصفوف 1 إلى 12 على شكل رحلة بين الجزر، مع ألعاب ومراجعة يومية ونجوم وشارات.</li>
+<li><b>جاهز لِنور (إضافة فايرفوكس):</b> أداة تساعد المعلمين في تحضير دروسهم. تُعدّ خطط الدروس والأنشطة والدروس التفاعلية والاختبارات من الكتب الرسمية وتدخلها في نظام نور ليراجعها المعلم ويعتمدها.</li>
+<li><b>دفتر المعلم:</b> دفتر في المتصفح لحفظ الحضور والنقاط والجداول وأيام المناوبة والاحتياط. حاليًا هو لمدرسة وادي الحواسنة فقط.</li>
+</ul>
+<p>سيتم الإعلان عن التحديثات والتطبيقات الجديدة في هذا الموقع.</p>
+<h3>كيف نعمل</h3>
+<ul>
+<li>المحتوى يتبع منهج اللغة الإنجليزية العُماني وشكل أوراق الاختبار الرسمية.</li>
+<li>يُراجَع كل اختبار لتكون الإجابات واضحة وخيار واحد فقط صحيح.</li>
+<li>التطبيقات مجانية للطلاب وتعمل على الهاتف.</li>
+<li>نجمع أقل قدر ممكن من البيانات. اطّلع على <a href="privacy.html">سياسة الخصوصية</a>.</li>
+</ul>
+<h3>تواصل معنا</h3>
+<p>وجدت خطأ في اختبار أو لديك فكرة؟ أخبرنا في <a href="contact.html">صفحة الاتصال</a>.</p>
+</div>
+</div>
 </main>
 <footer><a href="./">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><br>&copy; 2026 Houssem Rouatbi</footer>
+<script>
+(function(){var h=document.documentElement,k="site-lang";
+function set(l){h.setAttribute("data-l",l);h.lang=l;h.dir=l==="ar"?"rtl":"ltr";try{localStorage.setItem(k,l)}catch(e){}}
+var s=null;try{s=localStorage.getItem(k)}catch(e){}
+if(!s)s=/^ar/i.test(navigator.language||"")?"ar":"en";
+set(s);
+document.getElementById("lang").onclick=function(){set(h.getAttribute("data-l")==="ar"?"en":"ar")};})();
+</script>
 </body>
 </html>
