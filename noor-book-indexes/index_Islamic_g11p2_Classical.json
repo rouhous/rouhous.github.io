@@ -1,0 +1,202 @@
+{
+  "book": "Islamic_g11p2_Classical",
+  "name": "التربية الإسلامية - الصف الحادي عشر - الجزء الثاني",
+  "grade": 11,
+  "subject": "islamic",
+  "part": 2,
+  "kind": "student",
+  "pages": 188,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf13-14. Offset pdfpage = printed + 1, checked at 8 footers (pdf19,23,47,65,99,133,159,182).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: قيمنا"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: من أحكام التلاوة (صفات الحروف)"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: عقيدتنا"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: أسوتنا الحسنة (أيام خالدة)"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: عبادتنا (الأحوال الشخصية)"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: مجتمعنا المسلم (قضايا معاصرة)"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "من القيم في الإسلام: الاستئذان",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "التنافس في الخير",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "من القيم الأسرية",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "من قيم المواطنة",
+      "pdfpage": 32
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "من القيم الثقافية",
+      "pdfpage": 37
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الصفير واللين",
+      "pdfpage": 47
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "التكرير والتفشي",
+      "pdfpage": 51
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الاستطالة والانحراف",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "من مظاهر الشرك (1)",
+      "pdfpage": 65
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "من مظاهر الشرك (2)",
+      "pdfpage": 71
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "النفاق: أقسامه وخصاله",
+      "pdfpage": 76
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "القضاء والقدر (1)",
+      "pdfpage": 83
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "القضاء والقدر (2)",
+      "pdfpage": 88
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "يوم الفرقان",
+      "pdfpage": 99
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "يوم أحد",
+      "pdfpage": 106
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "يوم الأحزاب",
+      "pdfpage": 113
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "يوم حُنَيْن",
+      "pdfpage": 118
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "التعايش السلمي",
+      "pdfpage": 124
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الأسرة في الإسلام",
+      "pdfpage": 133
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "العلاقات الأسرية",
+      "pdfpage": 137
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "الزواج في الإسلام",
+      "pdfpage": 142
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "المحرمات من النساء",
+      "pdfpage": 148
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "المخدرات والمؤثرات العقلية",
+      "pdfpage": 159
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "الخمر",
+      "pdfpage": 163
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "التدخين",
+      "pdfpage": 169
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "حوادث السير",
+      "pdfpage": 176
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "المراجع",
+      "pdfpage": 182
+    }
+  ]
+}
