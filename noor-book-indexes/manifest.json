@@ -1,8 +1,19 @@
 {
- "version": 4,
+ "version": 5,
  "updated": "2026-12-06",
- "count": 25,
+ "count": 26,
  "books": [
+  {
+   "id": "Gold_Gxperience_Oman_StudentBook_9A",
+   "grade": 9,
+   "subject": "english",
+   "part": 1,
+   "kind": "student",
+   "pages": 108,
+   "readable": true,
+   "lessons": 9,
+   "file": "index_Gold_Gxperience_Oman_StudentBook_9A.json"
+  },
   {
    "id": "cls8_Arabic_P1",
    "grade": 8,
