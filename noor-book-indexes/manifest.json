@@ -1,7 +1,7 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-06",
- "count": 23,
+ "count": 24,
  "books": [
   {
    "id": "cls8_Arabic_P1",
@@ -200,6 +200,17 @@
    "readable": true,
    "lessons": 0,
    "file": "index_cls9_Activity_P1_physics.json"
+  },
+  {
+   "id": "cls9_Islamic_S1_book",
+   "grade": 9,
+   "subject": "islamic",
+   "part": 1,
+   "kind": "student",
+   "pages": 144,
+   "readable": false,
+   "lessons": 25,
+   "file": "index_cls9_Islamic_S1_book.json"
   },
   {
    "id": "cls9_Student_P1_bio",
