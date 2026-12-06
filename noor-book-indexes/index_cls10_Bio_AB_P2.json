@@ -1,0 +1,118 @@
+{
+  "book": "cls10_Bio_AB_P2",
+  "name": "الأحياء - كتاب النشاط - الصف العاشر - الفصل الدراسي الثاني",
+  "grade": 10,
+  "subject": "biology",
+  "part": 2,
+  "kind": "activity",
+  "pages": 45,
+  "readable": false,
+  "source": "ministry",
+  "note": "Cambridge-Oman activity book. Contents pdf13. Offset pdfpage = printed + 2, verified at 9 footer anchors (pdf15=13 ... pdf42=40). Some titles read from RTL-mirrored contents, minor wording may differ. Indexed visually.",
+  "units": [
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: الوراثة"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: التباين والتكاثر الانتقائي"
+    },
+    {
+      "unit": 7,
+      "title": "الوحدة السابعة: الكائنات الحية وبيئتها"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الوراثة في ذبابة الفاكهة (الخل)",
+      "pdfpage": 15
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "الخيول السوداء والخيول الكستنائية (البنية)",
+      "pdfpage": 17
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "سجل النسب",
+      "pdfpage": 19
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "ورقة العمل 5-1 الانقسام المتساوي والانقسام الاختزالي",
+      "pdfpage": 21
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "ورقة العمل 5-2 الطرز الجينية والطرز المظهرية",
+      "pdfpage": 22
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "تجربة ورد النيل",
+      "pdfpage": 24
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "التكاثر الانتقائي لزيادة إنتاجية الحليب",
+      "pdfpage": 27
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "ورقة العمل 6-1 ما مدى اختلافك؟",
+      "pdfpage": 29
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "ورقة العمل 6-2 جينات السمنة",
+      "pdfpage": 30
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "انتقال الطاقة في السلسلة الغذائية",
+      "pdfpage": 32
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "الإثراء الغذائي",
+      "pdfpage": 34
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "إزالة الغابات وتأثيراتها",
+      "pdfpage": 35
+    },
+    {
+      "unit": 7,
+      "lesson": 4,
+      "title": "البلاستيك في محيطات العالم",
+      "pdfpage": 37
+    },
+    {
+      "unit": 7,
+      "lesson": 5,
+      "title": "ورقة العمل 7-1 شبكة غذائية للغابات الشمالية",
+      "pdfpage": 40
+    },
+    {
+      "unit": 7,
+      "lesson": 6,
+      "title": "ورقة العمل 7-2 الكائنات الحية الكاشفة",
+      "pdfpage": 42
+    }
+  ]
+}
