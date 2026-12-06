@@ -1,0 +1,140 @@
+{
+  "book": "cls10_Bio_AB_P1",
+  "name": "الأحياء - كتاب النشاط - الصف العاشر - الفصل الدراسي الأول",
+  "grade": 10,
+  "subject": "biology",
+  "part": 1,
+  "kind": "activity",
+  "pages": 46,
+  "readable": false,
+  "source": "ministry",
+  "note": "Cambridge-Oman activity book. Contents pdf12. Offset pdfpage = printed + 1, verified at 8 footer anchors. Some titles read from RTL-mirrored contents, minor wording may differ. Indexed visually.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: النقل في الثدييات"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: تبادل الغازات"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: التكاثر في النبات"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: التكاثر في الإنسان"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الدورة الرئوية والدورة الجهازية",
+      "pdfpage": 14
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "قلب الجنين",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "خطر الإصابة بنوبة قلبية",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "التغيرات التي تطرأ على الدم في المرتفعات",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "ورقة العمل 1-1 نبض القلب",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "ورقة العمل 1-2 الأوعية الدموية",
+      "pdfpage": 21
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "أسطح تبادل الغازات في جسم الإنسان",
+      "pdfpage": 23
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "أسطح تبادل الغازات في جسم الجرذ",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "ورقة العمل 2-1 تدخين السجائر",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "ورقة العمل 2-2 تدخين السجائر وسرطان الرئة",
+      "pdfpage": 29
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "التلقيح في غابات مختلفة الأشكال والحجوم",
+      "pdfpage": 31
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "التكاثر الجنسي والتكاثر اللاجنسي",
+      "pdfpage": 35
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "ورقة العمل 3-1 التكاثر في النبات",
+      "pdfpage": 36
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "ورقة العمل 3-2 تكيفات التلقيح",
+      "pdfpage": 37
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الأمشاج",
+      "pdfpage": 38
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "تبادل الغازات في المشيمة والرئتين",
+      "pdfpage": 40
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "ورقة العمل 4-1 الأعضاء التناسلية في الإنسان",
+      "pdfpage": 42
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "ورقة العمل 4-2 فيروس HIV ومرض الإيدز AIDS في منطقة البحر الكاريبي",
+      "pdfpage": 43
+    }
+  ]
+}
