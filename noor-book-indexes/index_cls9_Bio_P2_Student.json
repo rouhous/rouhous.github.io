@@ -1,0 +1,120 @@
+{
+ "book": "cls9_Bio_P2_Student",
+ "name": "الأحياء - كتاب الطالب - الصف التاسع - الفصل الدراسي الثاني",
+ "grade": 9,
+ "subject": "biology",
+ "part": 2,
+ "kind": "student",
+ "pages": 78,
+ "readable": false,
+ "source": "ministry",
+ "note": "Arabic text layer without unicode mapping (unusable); indexed visually. Contents pdf11 (printed page numbering roman xi/xii for front matter). Offset printed->pdf = +1 verified at 3 anchors (pdf16=printed15 unit 7 opener, pdf23=printed22 lesson 7-4, pdf43=printed42 unit 8 table). Units 7-10 + scientific terms.",
+ "units": [
+  {
+   "unit": 7,
+   "title": "التغذية في النبات"
+  },
+  {
+   "unit": 8,
+   "title": "الهضم في الإنسان"
+  },
+  {
+   "unit": 9,
+   "title": "النقل في النبات"
+  },
+  {
+   "unit": 10,
+   "title": "التحكم والتنظيم في النبات"
+  },
+  {
+   "unit": 11,
+   "title": "مرجع"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 7,
+   "lesson": 1,
+   "title": "٧-١ أنواع التغذية",
+   "pdfpage": 16
+  },
+  {
+   "unit": 7,
+   "lesson": 2,
+   "title": "٧-٢ التمثيل الضوئي",
+   "pdfpage": 17
+  },
+  {
+   "unit": 7,
+   "lesson": 3,
+   "title": "٧-٣ الأوراق",
+   "pdfpage": 18
+  },
+  {
+   "unit": 7,
+   "lesson": 4,
+   "title": "٧-٤ المواد الناتجة عن عملية التمثيل الضوئي",
+   "pdfpage": 23
+  },
+  {
+   "unit": 7,
+   "lesson": 5,
+   "title": "٧-٥ استقصاء عملية التمثيل الضوئي",
+   "pdfpage": 25
+  },
+  {
+   "unit": 8,
+   "lesson": 1,
+   "title": "٨-١ الهضم",
+   "pdfpage": 36
+  },
+  {
+   "unit": 8,
+   "lesson": 2,
+   "title": "٨-٢ القناة الهضمية",
+   "pdfpage": 39
+  },
+  {
+   "unit": 9,
+   "lesson": 1,
+   "title": "٩-١ جهاز النقل في النبات",
+   "pdfpage": 50
+  },
+  {
+   "unit": 9,
+   "lesson": 2,
+   "title": "٩-٢ امتصاص الماء ونقله",
+   "pdfpage": 53
+  },
+  {
+   "unit": 9,
+   "lesson": 3,
+   "title": "٩-٣ عملية النتح",
+   "pdfpage": 55
+  },
+  {
+   "unit": 9,
+   "lesson": 4,
+   "title": "٩-٤ نقل الغذاء الجاهز في النبات",
+   "pdfpage": 59
+  },
+  {
+   "unit": 10,
+   "lesson": 1,
+   "title": "١٠-١ التحكم والاستجابة في النباتات",
+   "pdfpage": 63
+  },
+  {
+   "unit": 10,
+   "lesson": 2,
+   "title": "١٠-٢ الهرمونات النباتية",
+   "pdfpage": 65
+  },
+  {
+   "unit": 11,
+   "lesson": 1,
+   "title": "مصطلحات علمية",
+   "pdfpage": 71
+  }
+ ]
+}
