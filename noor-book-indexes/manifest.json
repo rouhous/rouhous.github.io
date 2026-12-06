@@ -1,7 +1,7 @@
 {
- "version": 10,
+ "version": 11,
  "updated": "2026-12-06",
- "count": 30,
+ "count": 31,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -255,6 +255,17 @@
    "readable": false,
    "lessons": 41,
    "file": "index_cls9_Math_Student_S1_book.json"
+  },
+  {
+   "id": "cls9_Math_Student_S2_book",
+   "grade": 9,
+   "subject": "math",
+   "part": 2,
+   "kind": "student",
+   "pages": 226,
+   "readable": true,
+   "lessons": 29,
+   "file": "index_cls9_Math_Student_S2_book.json"
   },
   {
    "id": "cls9_Social_Studies_P1",
