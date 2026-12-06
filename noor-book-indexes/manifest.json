@@ -1,7 +1,7 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-06",
- "count": 22,
+ "count": 23,
  "books": [
   {
    "id": "cls8_Arabic_P1",
@@ -244,6 +244,17 @@
    "readable": false,
    "lessons": 46,
    "file": "index_lugati_jamila_g9p1_Classical.json"
+  },
+  {
+   "id": "lugati_jamila_g9p2_Classical",
+   "grade": 9,
+   "subject": "arabic",
+   "part": 2,
+   "kind": "student",
+   "pages": 172,
+   "readable": false,
+   "lessons": 44,
+   "file": "index_lugati_jamila_g9p2_Classical.json"
   }
  ]
 }
