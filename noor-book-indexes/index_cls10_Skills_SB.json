@@ -1,0 +1,80 @@
+{
+  "book": "cls10_Skills_SB",
+  "name": "المهارات الحياتية: ريادة الأعمال - الصف العاشر - كتاب الطالب",
+  "grade": 10,
+  "subject": "skills",
+  "part": 1,
+  "kind": "student",
+  "pages": 118,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf12. Offset pdfpage = printed + 1, verified at 7 anchors (pdf16=15 ... pdf99=98). Units 1-4, two lessons each.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: مدخل إلى ريادة الأعمال (Introduction to Entrepreneurship)"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: الإبداع وريادة الأعمال (Creativity and Entrepreneurship)"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: التخطيط للمشاريع الريادية (Planning Entrepreneurial Projects)"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: المؤسسات الصغيرة والمتوسطة في سلطنة عُمان (SMEs)"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "ماهية ريادة الأعمال",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "رائد الأعمال الناجح",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الإبداع وأهميته لريادة الأعمال",
+      "pdfpage": 48
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "الإبداع والفكرة الريادية",
+      "pdfpage": 54
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "مخطط نموذج العمل التجاري (BMC)",
+      "pdfpage": 66
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "دراسة الجدوى الاقتصادية (EFS)",
+      "pdfpage": 71
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "المؤسسات الصغيرة والمتوسطة",
+      "pdfpage": 92
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "برامج التمويل والتدريب للمؤسسات الصغيرة والمتوسطة",
+      "pdfpage": 99
+    }
+  ]
+}
