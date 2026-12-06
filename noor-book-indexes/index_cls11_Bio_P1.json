@@ -1,0 +1,188 @@
+{
+  "book": "cls11_Bio_P1",
+  "name": "الأحياء - الصف الحادي عشر - الفصل الأول - كتاب الطالب",
+  "grade": 11,
+  "subject": "biology",
+  "part": 1,
+  "kind": "student",
+  "pages": 160,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf12. Offset pdfpage = printed + 2, checked at 10 footers (pdf24..142). Text layer is garbled so the book is indexed visually.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: تركيب الخلية"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: الجزيئات الحيوية"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: الإنزيمات"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: دورة الخلية والانقسام المتساوي"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 علم الخلية واستخدام المجهر",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-2 الخلايا النباتية والخلايا الحيوانية كما تُرى بالمجهر الضوئي",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-3 حساب القياسات ومقدار التكبير",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1-4 الخلايا النباتية والخلايا الحيوانية كما تُرى بالمجهر الإلكتروني",
+      "pdfpage": 33
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "1-5 البكتيريا",
+      "pdfpage": 51
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "1-6 الفيروسات",
+      "pdfpage": 55
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1 الكيمياء الحيوية",
+      "pdfpage": 68
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-2 الكربوهيدرات",
+      "pdfpage": 70
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2-3 الدهون",
+      "pdfpage": 78
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "2-4 البروتينات",
+      "pdfpage": 81
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "2-5 الماء",
+      "pdfpage": 92
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1 ما هو الإنزيم؟",
+      "pdfpage": 107
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3-2 طريقة عمل الإنزيمات",
+      "pdfpage": 108
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3-3 استقصاء سير تفاعل محفّز بالإنزيم",
+      "pdfpage": 111
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "3-4 العوامل المؤثرة في عمل الإنزيم",
+      "pdfpage": 113
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "3-5 مقارنة ألفة (تلاؤم) الإنزيمات",
+      "pdfpage": 116
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "3-6 مثبّطات الإنزيم",
+      "pdfpage": 117
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "3-7 الإنزيمات المثبتة",
+      "pdfpage": 119
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4-1 النمو والتكاثر ودور الكروموسومات",
+      "pdfpage": 130
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4-2 دورة الخلية",
+      "pdfpage": 132
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "4-3 الانقسام المتساوي",
+      "pdfpage": 133
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "4-4 دور التيلوميرات",
+      "pdfpage": 139
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "4-5 دور الخلايا الجذعية",
+      "pdfpage": 140
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "4-6 السرطانات",
+      "pdfpage": 141
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "قائمة المصطلحات",
+      "pdfpage": 149
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "الملحق رقم 1",
+      "pdfpage": 155
+    }
+  ]
+}

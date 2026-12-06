@@ -1,7 +1,7 @@
 {
-  "version": 60,
+  "version": 61,
   "updated": "2026-12-06",
-  "count": 80,
+  "count": 81,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -882,6 +882,17 @@
       "readable": false,
       "lessons": 39,
       "file": "index_cls11_ArabicMunes_P2.json"
+    },
+    {
+      "id": "cls11_Bio_P1",
+      "grade": 11,
+      "subject": "biology",
+      "part": 1,
+      "kind": "student",
+      "pages": 160,
+      "readable": false,
+      "lessons": 26,
+      "file": "index_cls11_Bio_P1.json"
     }
   ]
 }
