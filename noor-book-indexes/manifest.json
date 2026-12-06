@@ -1,7 +1,7 @@
 {
- "version": 14,
+ "version": 15,
  "updated": "2026-12-06",
- "count": 34,
+ "count": 35,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -354,6 +354,17 @@
    "readable": false,
    "lessons": 38,
    "file": "index_cls9_math_ActivityBook_S1.json"
+  },
+  {
+   "id": "cls9_sb_9B",
+   "grade": 9,
+   "subject": "english",
+   "part": 2,
+   "kind": "skills",
+   "pages": 116,
+   "readable": false,
+   "lessons": 11,
+   "file": "index_cls9_sb_9B.json"
   },
   {
    "id": "lugati_jamila_g9p1_Classical",

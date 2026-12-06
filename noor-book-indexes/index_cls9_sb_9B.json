@@ -1,0 +1,106 @@
+{
+ "book": "cls9_sb_9B",
+ "name": "English for Me 9B Skills Book (Ministry of Education Oman, 2020)",
+ "grade": 9,
+ "subject": "english",
+ "part": 2,
+ "kind": "skills",
+ "pages": 116,
+ "readable": false,
+ "source": "ministry",
+ "note": "Image-only (no text layer). Contents pdf9 (map spread pdf10-12). Offset printed->pdf = +10 verified at 3 anchors (pdf24=printed14 Unit 2 opener, pdf25=printed15, pdf61=printed51). Units 1-4 + Club Corner + back matter.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "Tourism"
+  },
+  {
+   "unit": 2,
+   "title": "Life and Culture"
+  },
+  {
+   "unit": 3,
+   "title": "It's Showtime!"
+  },
+  {
+   "unit": 4,
+   "title": "Jobs"
+  },
+  {
+   "unit": 5,
+   "title": "Club Corner"
+  },
+  {
+   "unit": 6,
+   "title": "Reference"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "title": "Unit 1: Tourism",
+   "pdfpage": 12
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "title": "Unit 2: Life and Culture",
+   "pdfpage": 24
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "title": "Unit 3: It's Showtime!",
+   "pdfpage": 36
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "title": "Unit 4: Jobs",
+   "pdfpage": 48
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "title": "Club Corner",
+   "pdfpage": 60
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "title": "Self-study and Club Corner answer key",
+   "pdfpage": 70
+  },
+  {
+   "unit": 6,
+   "lesson": 2,
+   "title": "Grammar reference",
+   "pdfpage": 75
+  },
+  {
+   "unit": 6,
+   "lesson": 3,
+   "title": "List of irregular verbs",
+   "pdfpage": 85
+  },
+  {
+   "unit": 6,
+   "lesson": 4,
+   "title": "Word list",
+   "pdfpage": 87
+  },
+  {
+   "unit": 6,
+   "lesson": 5,
+   "title": "Learning Journal pages",
+   "pdfpage": 91
+  },
+  {
+   "unit": 6,
+   "lesson": 6,
+   "title": "Cut-out pages",
+   "pdfpage": 101
+  }
+ ]
+}
