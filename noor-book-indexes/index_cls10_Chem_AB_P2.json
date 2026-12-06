@@ -1,0 +1,224 @@
+{
+  "book": "cls10_Chem_AB_P2",
+  "name": "الكيمياء - كتاب النشاط - الصف العاشر - الفصل الدراسي الثاني",
+  "grade": 10,
+  "subject": "chemistry",
+  "part": 2,
+  "kind": "activity",
+  "pages": 88,
+  "readable": true,
+  "source": "ministry",
+  "note": "Cambridge-Oman activity book. Contents pdf13-14. Offset pdfpage = printed + 0, verified at 9 footer anchors (pdf18=18 ... pdf72=72). Units continue from part 1 (5-8).",
+  "units": [
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: الهالوجينات وتدرّج خصائص المجموعة"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: الكيمياء الكهربائية"
+    },
+    {
+      "unit": 7,
+      "title": "الوحدة السابعة: تطبيقات الكيمياء العضوية"
+    },
+    {
+      "unit": 8,
+      "title": "الوحدة الثامنة: الطاقة الكيميائية والاتزان"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "تدرُّج خصائص المجموعة",
+      "pdfpage": 15
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "أنماط تدرُّج خصائص الهالوجينات",
+      "pdfpage": 18
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "ترتيب النشاط الكيميائي للهالوجينات",
+      "pdfpage": 20
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "ورقة العمل 5-1 توقّع خصائص العناصر",
+      "pdfpage": 22
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "ورقة العمل 5-2 الهالوجينات",
+      "pdfpage": 25
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "ورقة العمل 5-3 تفاعُلات الهالوجينات",
+      "pdfpage": 27
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "الأكسدة والاختزال",
+      "pdfpage": 29
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "التحليل الكهربائي",
+      "pdfpage": 31
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "تفكُّك كلوريد النحاس (II)",
+      "pdfpage": 33
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "استخلاص الألومنيوم بالتحليل الكهربائي",
+      "pdfpage": 34
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "صناعة الكلور القلوي",
+      "pdfpage": 36
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "الطلاء الكهربائي",
+      "pdfpage": 37
+    },
+    {
+      "unit": 6,
+      "lesson": 7,
+      "title": "ورقة العمل 6-1 تفاعُلات أكسدة-اختزال حولنا",
+      "pdfpage": 39
+    },
+    {
+      "unit": 6,
+      "lesson": 8,
+      "title": "ورقة العمل 6-2 تفاعُلات أكسدة-اختزال",
+      "pdfpage": 41
+    },
+    {
+      "unit": 6,
+      "lesson": 9,
+      "title": "ورقة العمل 6-3 تحليل كهربائي بالألوان",
+      "pdfpage": 44
+    },
+    {
+      "unit": 6,
+      "lesson": 10,
+      "title": "ورقة العمل 6-4 استخلاص الألومنيوم",
+      "pdfpage": 46
+    },
+    {
+      "unit": 6,
+      "lesson": 11,
+      "title": "ورقة العمل 6-5 التحليل الكهربائي الصناعي لمحلول ملحي",
+      "pdfpage": 48
+    },
+    {
+      "unit": 6,
+      "lesson": 12,
+      "title": "ورقة العمل 6-6 تنقية النحاس",
+      "pdfpage": 50
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "تصنيع الإيثانول",
+      "pdfpage": 52
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "الكحولات كوقود",
+      "pdfpage": 54
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "البلمرة بالإضافة والبلمرة بالتكثيف",
+      "pdfpage": 56
+    },
+    {
+      "unit": 7,
+      "lesson": 4,
+      "title": "ورقة العمل 7-1 الكحولات",
+      "pdfpage": 58
+    },
+    {
+      "unit": 7,
+      "lesson": 5,
+      "title": "ورقة العمل 7-2 إنتاج الإيثانول",
+      "pdfpage": 60
+    },
+    {
+      "unit": 7,
+      "lesson": 6,
+      "title": "ورقة العمل 7-3 بوليمرات الإضافة واستخداماتها",
+      "pdfpage": 62
+    },
+    {
+      "unit": 7,
+      "lesson": 7,
+      "title": "ورقة العمل 7-4 البولي بروبين والنايلون",
+      "pdfpage": 64
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "مُخطَّطات الطاقة",
+      "pdfpage": 67
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "أهمِّية النيتروجين",
+      "pdfpage": 69
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "إنتاج حمض الكبريتيك صناعيًا",
+      "pdfpage": 72
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "ورقة العمل 8-1 تغيُّر الطاقة أثناء الاحتراق",
+      "pdfpage": 74
+    },
+    {
+      "unit": 8,
+      "lesson": 5,
+      "title": "ورقة العمل 8-2 تسخين بلَورات كبريتات النحاس (II) المائية",
+      "pdfpage": 76
+    },
+    {
+      "unit": 8,
+      "lesson": 6,
+      "title": "ورقة العمل 8-3 عملية هابر",
+      "pdfpage": 78
+    },
+    {
+      "unit": 8,
+      "lesson": 7,
+      "title": "ورقة العمل 8-4 فاعلية الأسمدة",
+      "pdfpage": 80
+    }
+  ]
+}
