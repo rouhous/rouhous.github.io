@@ -1,0 +1,80 @@
+{
+ "book": "cls9_Math_HearingP2",
+ "name": "الرياضيات (تربية خاصة - سمعية) - الصف التاسع - الفصل الدراسي الثاني",
+ "grade": 9,
+ "subject": "math",
+ "part": 2,
+ "kind": "workbook",
+ "pages": 55,
+ "readable": false,
+ "source": "ministry",
+ "note": "Special-education (hearing) worksheet pack, not a standard textbook: no contents page, no printed page numbers. Pages are مثال/نشاط/تمرين worksheets mirroring standard grade-9 math P2 lesson codes. Lesson codes verified visually (pdf7=10-1 percentages, pdf10=10-2 ratios, pdf27=11-3 quadratic equations, pdf48=16-1 perimeter/area of 2D shapes). Topic anchors without visible codes placed under unit 0.",
+ "units": [
+  {
+   "unit": 0,
+   "title": "موضوعات إضافية بلا ترقيم ظاهر"
+  },
+  {
+   "unit": 10,
+   "title": "الوحدة ١٠ (أوراق عمل)"
+  },
+  {
+   "unit": 11,
+   "title": "الوحدة ١١ (أوراق عمل)"
+  },
+  {
+   "unit": 16,
+   "title": "الوحدة ١٦ (أوراق عمل)"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 0,
+   "lesson": 1,
+   "title": "جدول الوسائل التعليمية",
+   "pdfpage": 5
+  },
+  {
+   "unit": 10,
+   "lesson": 1,
+   "title": "الدرس ١٠-١: النسبة المئوية للزيادة أو النقصان (ورقة عمل)",
+   "pdfpage": 7
+  },
+  {
+   "unit": 10,
+   "lesson": 2,
+   "title": "الدرس ١٠-٢: التعامل مع النسبة (ورقة عمل)",
+   "pdfpage": 10
+  },
+  {
+   "unit": 11,
+   "lesson": 1,
+   "title": "الدرس ١١-٣: حل المعادلات التربيعية (ورقة عمل)",
+   "pdfpage": 27
+  },
+  {
+   "unit": 0,
+   "lesson": 2,
+   "title": "حالات تطابق مثلثين (ورقة عمل)",
+   "pdfpage": 29
+  },
+  {
+   "unit": 0,
+   "lesson": 3,
+   "title": "المعدل (أمثلة وأنشطة)",
+   "pdfpage": 38
+  },
+  {
+   "unit": 16,
+   "lesson": 1,
+   "title": "الدرس ١٦-١: محيط ومساحة الأشكال ثنائية الأبعاد (ورقة عمل)",
+   "pdfpage": 48
+  },
+  {
+   "unit": 0,
+   "lesson": 4,
+   "title": "حجم ومساحة الكرة (تمرين ختامي)",
+   "pdfpage": 55
+  }
+ ]
+}
