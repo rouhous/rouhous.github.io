@@ -1,0 +1,100 @@
+{
+  "book": "cls10_Bio_Talib_P2",
+  "name": "الأحياء - كتاب الطالب - الصف العاشر - الفصل الدراسي الثاني",
+  "grade": 10,
+  "subject": "biology",
+  "part": 2,
+  "kind": "student",
+  "pages": 62,
+  "readable": false,
+  "source": "ministry",
+  "note": "Cambridge-Oman edition. Contents pdf11. Offset pdfpage = printed + 1, verified at 9 footer anchors (pdf16=15 ... pdf56=55). Legacy font, indexed visually.",
+  "units": [
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: الوراثة"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: التباين والتكاثر الانتقائي"
+    },
+    {
+      "unit": 7,
+      "title": "الوحدة السابعة: الكائنات الحية وبيئتها"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "5-1 الكروموسومات",
+      "pdfpage": 16
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "5-2 الانقسام الخلوي",
+      "pdfpage": 18
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "5-3 الوراثة",
+      "pdfpage": 20
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "5-4 تزاوج أحادي الهجين",
+      "pdfpage": 25
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "6-1 التباين",
+      "pdfpage": 31
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "6-2 التكاثر الانتقائي",
+      "pdfpage": 36
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "7-1 علم البيئة",
+      "pdfpage": 41
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "7-2 انتقال الطاقة (تدفق الطاقة)",
+      "pdfpage": 42
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "7-3 دورة الكربون",
+      "pdfpage": 46
+    },
+    {
+      "unit": 7,
+      "lesson": 4,
+      "title": "7-4 الوقود الأحفوري وإزالة الغابات",
+      "pdfpage": 47
+    },
+    {
+      "unit": 7,
+      "lesson": 5,
+      "title": "7-5 تلوث المياه والإثراء الغذائي",
+      "pdfpage": 50
+    },
+    {
+      "unit": 7,
+      "lesson": 6,
+      "title": "مصطلحات علمية",
+      "pdfpage": 57
+    }
+  ]
+}

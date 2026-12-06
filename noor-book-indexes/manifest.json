@@ -1,7 +1,7 @@
 {
-  "version": 37,
+  "version": 38,
   "updated": "2026-12-06",
-  "count": 57,
+  "count": 58,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -585,6 +585,17 @@
       "readable": false,
       "lessons": 14,
       "file": "index_cls10_Bio_SB_P1.json"
+    },
+    {
+      "id": "cls10_Bio_Talib_P2",
+      "grade": 10,
+      "subject": "biology",
+      "part": 2,
+      "kind": "student",
+      "pages": 62,
+      "readable": false,
+      "lessons": 12,
+      "file": "index_cls10_Bio_Talib_P2.json"
     },
     {
       "id": "Islamic_g10p1_Classical",
