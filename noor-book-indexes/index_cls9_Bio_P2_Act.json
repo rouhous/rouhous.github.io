@@ -1,0 +1,134 @@
+{
+ "book": "cls9_Bio_P2_Act",
+ "name": "علم الأحياء - كتاب النشاط - الصف التاسع - الفصل الدراسي الثاني",
+ "grade": 9,
+ "subject": "biology",
+ "part": 2,
+ "kind": "activity",
+ "pages": 47,
+ "readable": false,
+ "source": "ministry",
+ "note": "Arabic text layer without unicode mapping (unusable); indexed visually. Contents pdf13. Offset printed->pdf = +2 verified at 3 anchors (pdf16=printed14 ex 7-2, pdf40=printed38, pdf45=printed43). Units 7-10 with exercises and worksheets.",
+ "units": [
+  {
+   "unit": 7,
+   "title": "التغذية في النبات"
+  },
+  {
+   "unit": 8,
+   "title": "الهضم في الإنسان"
+  },
+  {
+   "unit": 9,
+   "title": "النقل في النبات"
+  },
+  {
+   "unit": 10,
+   "title": "التحكم والتنظيم في النبات"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 7,
+   "lesson": 1,
+   "title": "٧-١ كيفية حصول خلايا النسيج الوسطي العمادي على احتياجاتها",
+   "pdfpage": 15
+  },
+  {
+   "unit": 7,
+   "lesson": 2,
+   "title": "٧-٢ أوراق الشمس وأوراق الظل",
+   "pdfpage": 16
+  },
+  {
+   "unit": 7,
+   "lesson": 3,
+   "title": "٧-٣ تحليل البيانات حول معدل عملية التمثيل الضوئي",
+   "pdfpage": 18
+  },
+  {
+   "unit": 7,
+   "lesson": 4,
+   "title": "٧-٤ تأثير الحيوانات والنباتات على تركيز ثاني أكسيد الكربون في الماء",
+   "pdfpage": 22
+  },
+  {
+   "unit": 7,
+   "lesson": 5,
+   "title": "ورقة العمل ٧-١ معادلة عملية التمثيل الضوئي",
+   "pdfpage": 24
+  },
+  {
+   "unit": 7,
+   "lesson": 6,
+   "title": "ورقة العمل ٧-٢ أوراق النباتات كغذاء ومأوى",
+   "pdfpage": 26
+  },
+  {
+   "unit": 8,
+   "lesson": 1,
+   "title": "٨-١ وظائف الجهاز الهضمي",
+   "pdfpage": 29
+  },
+  {
+   "unit": 8,
+   "lesson": 2,
+   "title": "٨-٢ تكيّف الخملات",
+   "pdfpage": 30
+  },
+  {
+   "unit": 8,
+   "lesson": 3,
+   "title": "ورقة العمل ٨-١ مصطلحات علمية للهضم",
+   "pdfpage": 31
+  },
+  {
+   "unit": 8,
+   "lesson": 4,
+   "title": "ورقة العمل ٨-٢ تركيب الجهاز الهضمي",
+   "pdfpage": 32
+  },
+  {
+   "unit": 9,
+   "lesson": 1,
+   "title": "٩-١ تجربة حول عملية النتح",
+   "pdfpage": 33
+  },
+  {
+   "unit": 9,
+   "lesson": 2,
+   "title": "٩-٢ النباتات الهوائية وامتصاص الماء",
+   "pdfpage": 35
+  },
+  {
+   "unit": 9,
+   "lesson": 3,
+   "title": "ورقة العمل ٩-١ مسار انتقال الماء عبر النبات",
+   "pdfpage": 37
+  },
+  {
+   "unit": 9,
+   "lesson": 4,
+   "title": "ورقة العمل ٩-٢ آلية انتقال الماء عبر النبات",
+   "pdfpage": 38
+  },
+  {
+   "unit": 10,
+   "lesson": 1,
+   "title": "١٠-١ الأوكسين والانتحاء",
+   "pdfpage": 39
+  },
+  {
+   "unit": 10,
+   "lesson": 2,
+   "title": "١٠-٢ استخدام هرمون الأوكسين في البستنة",
+   "pdfpage": 41
+  },
+  {
+   "unit": 10,
+   "lesson": 3,
+   "title": "ورقة العمل ١٠-١ الانتحاءات في النباتات",
+   "pdfpage": 44
+  }
+ ]
+}
