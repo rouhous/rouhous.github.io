@@ -1,7 +1,7 @@
 {
-  "version": 42,
+  "version": 43,
   "updated": "2026-12-06",
-  "count": 62,
+  "count": 63,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -640,6 +640,17 @@
       "readable": true,
       "lessons": 13,
       "file": "index_cls10_Chem_SB_P2.json"
+    },
+    {
+      "id": "cls10_Chem_AB_P1",
+      "grade": 10,
+      "subject": "chemistry",
+      "part": 1,
+      "kind": "activity",
+      "pages": 76,
+      "readable": true,
+      "lessons": 29,
+      "file": "index_cls10_Chem_AB_P1.json"
     },
     {
       "id": "Islamic_g10p1_Classical",
