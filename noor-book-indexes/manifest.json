@@ -1,7 +1,7 @@
 {
-  "version": 45,
+  "version": 46,
   "updated": "2026-12-06",
-  "count": 65,
+  "count": 66,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -673,6 +673,17 @@
       "readable": true,
       "lessons": 31,
       "file": "index_cls10_Phys_SB_P1.json"
+    },
+    {
+      "id": "cls10_Physics_Talib_P2",
+      "grade": 10,
+      "subject": "physics",
+      "part": 2,
+      "kind": "student",
+      "pages": 90,
+      "readable": false,
+      "lessons": 19,
+      "file": "index_cls10_Physics_Talib_P2.json"
     },
     {
       "id": "Islamic_g10p1_Classical",
