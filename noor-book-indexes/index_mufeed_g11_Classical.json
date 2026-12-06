@@ -1,0 +1,280 @@
+{
+  "book": "mufeed_g11_Classical",
+  "name": "المفيد في اللغة العربية (النحو والصرف والبلاغة والعروض) - الصف الحادي عشر",
+  "grade": 11,
+  "subject": "arabic",
+  "part": 2,
+  "kind": "student",
+  "pages": 154,
+  "readable": false,
+  "source": "ministry",
+  "note": "Grammar, rhetoric and prosody book for both semesters. Contents pdf12-13. Offset pdfpage = printed + 4 (footers checked at pdf15,16,60,80,100,130,150). Some printed page numbers for semester 2 read from small contents text.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الفصل الأول: النحو والصرف"
+    },
+    {
+      "unit": 2,
+      "title": "الفصل الأول: البلاغة"
+    },
+    {
+      "unit": 3,
+      "title": "الفصل الأول: العروض"
+    },
+    {
+      "unit": 4,
+      "title": "الفصل الثاني: النحو والصرف"
+    },
+    {
+      "unit": 5,
+      "title": "الفصل الثاني: البلاغة"
+    },
+    {
+      "unit": 6,
+      "title": "الفصل الثاني: العروض"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "المقدمة",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "مراجعة",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "اسم الفاعل",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "صيغ المبالغة",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "عمل اسم الفاعل",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "اسم المفعول",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "عمل اسم المفعول",
+      "pdfpage": 34
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "الصفة المشبهة",
+      "pdfpage": 38
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "عمل الصفة المشبهة",
+      "pdfpage": 42
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "اسم التفضيل",
+      "pdfpage": 46
+    },
+    {
+      "unit": 1,
+      "lesson": 11,
+      "title": "عمل اسم التفضيل",
+      "pdfpage": 50
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "مراجعة",
+      "pdfpage": 57
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "تمهيد: علم البيان",
+      "pdfpage": 58
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "التشبيه: مفهومه وأركانه",
+      "pdfpage": 59
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "أقسام التشبيه",
+      "pdfpage": 62
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "التشبيه التمثيلي",
+      "pdfpage": 65
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "التشبيه الضمني",
+      "pdfpage": 69
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "التشبيه المقلوب",
+      "pdfpage": 72
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "تمهيد: المجاز",
+      "pdfpage": 75
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "الحقيقة والمجاز",
+      "pdfpage": 76
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "مراجعة",
+      "pdfpage": 81
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "بحر الطويل",
+      "pdfpage": 84
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "بحر البسيط",
+      "pdfpage": 87
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "نص تطبيقي: فوانيس الظلام",
+      "pdfpage": 90
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "كم الاستفهامية والخبرية",
+      "pdfpage": 95
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "جمع التكسير: جمع القلة",
+      "pdfpage": 100
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "جمع التكسير: جمع الكثرة",
+      "pdfpage": 103
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "إعراب الجمل (تمهيد)",
+      "pdfpage": 107
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "الجمل التي لها محل من الإعراب",
+      "pdfpage": 108
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "الجمل التي ليس لها محل من الإعراب",
+      "pdfpage": 111
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "اسما الزمان والمكان",
+      "pdfpage": 115
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "اسم الآلة",
+      "pdfpage": 119
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الاستعارة: تعريف الاستعارة",
+      "pdfpage": 125
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "الاستعارة التصريحية والمكنية",
+      "pdfpage": 127
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "الاستعارة التمثيلية",
+      "pdfpage": 131
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "علاقات المجاز المرسل",
+      "pdfpage": 133
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "الكناية",
+      "pdfpage": 136
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "بحر المتقارب",
+      "pdfpage": 141
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "بحر الكامل",
+      "pdfpage": 144
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "نص تطبيقي",
+      "pdfpage": 148
+    }
+  ]
+}

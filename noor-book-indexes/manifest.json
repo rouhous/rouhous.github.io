@@ -1,7 +1,7 @@
 {
-  "version": 56,
+  "version": 57,
   "updated": "2026-12-06",
-  "count": 76,
+  "count": 77,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -838,6 +838,17 @@
       "readable": false,
       "lessons": 36,
       "file": "index_muunis_g11p1_vol1_Classical.json"
+    },
+    {
+      "id": "mufeed_g11_Classical",
+      "grade": 11,
+      "subject": "arabic",
+      "part": 2,
+      "kind": "student",
+      "pages": 154,
+      "readable": false,
+      "lessons": 40,
+      "file": "index_mufeed_g11_Classical.json"
     }
   ]
 }
