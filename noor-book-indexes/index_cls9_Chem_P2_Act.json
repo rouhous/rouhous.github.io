@@ -1,0 +1,174 @@
+{
+ "book": "cls9_Chem_P2_Act",
+ "name": "الكيمياء - كتاب النشاط - الصف التاسع - الفصل الدراسي الثاني",
+ "grade": 9,
+ "subject": "chemistry",
+ "part": 2,
+ "kind": "activity",
+ "pages": 67,
+ "readable": false,
+ "source": "ministry",
+ "note": "Arabic text layer without unicode mapping (unusable); indexed visually. Contents pdf13. Offset printed->pdf = +2 verified at 3 anchors (pdf17=printed15 ex 6-1, pdf33=printed31 ex 8-1, pdf63=printed61 worksheet 10-4). Units 6-10 exercises + worksheets.",
+ "units": [
+  {
+   "unit": 6,
+   "title": "الأحماض والقواعد"
+  },
+  {
+   "unit": 7,
+   "title": "معادلات التفاعلات الكيميائية"
+  },
+  {
+   "unit": 8,
+   "title": "تكوين الأملاح"
+  },
+  {
+   "unit": 9,
+   "title": "التحليل الكيميائي"
+  },
+  {
+   "unit": 10,
+   "title": "الأرض والغلاف الجوي"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 6,
+   "lesson": 1,
+   "title": "تمرين ٦-١ حمض الهيدروكلوريك",
+   "pdfpage": 17
+  },
+  {
+   "unit": 6,
+   "lesson": 2,
+   "title": "تمرين ٦-٢ الأحماض والقواعد والقلويات",
+   "pdfpage": 18
+  },
+  {
+   "unit": 6,
+   "lesson": 3,
+   "title": "تمرين ٦-٣ أكاسيد الفلزات وأكاسيد اللافلزات",
+   "pdfpage": 20
+  },
+  {
+   "unit": 6,
+   "lesson": 4,
+   "title": "ورقة العمل ٦-١ حموضة المحاليل وقلويتها",
+   "pdfpage": 21
+  },
+  {
+   "unit": 6,
+   "lesson": 5,
+   "title": "ورقة العمل ٦-٢ مقياس الرقم الهيدروجيني pH",
+   "pdfpage": 24
+  },
+  {
+   "unit": 7,
+   "lesson": 1,
+   "title": "تمرين ٧-١ المعادلات اللفظية والرمزية",
+   "pdfpage": 26
+  },
+  {
+   "unit": 7,
+   "lesson": 2,
+   "title": "تمرين ٧-٢ التفاعلات في المحاليل",
+   "pdfpage": 27
+  },
+  {
+   "unit": 7,
+   "lesson": 3,
+   "title": "تمرين ٧-٣ مطافئ الحريق",
+   "pdfpage": 28
+  },
+  {
+   "unit": 7,
+   "lesson": 4,
+   "title": "ورقة العمل ٧-١ كتابة معادلات كيميائية موزونة",
+   "pdfpage": 30
+  },
+  {
+   "unit": 8,
+   "lesson": 1,
+   "title": "تمرين ٨-١ أنواع الأملاح",
+   "pdfpage": 33
+  },
+  {
+   "unit": 8,
+   "lesson": 2,
+   "title": "تمرين ٨-٢ تحضير الأملاح",
+   "pdfpage": 34
+  },
+  {
+   "unit": 8,
+   "lesson": 3,
+   "title": "تمرين ٨-٣ معايرة حمض وقاعدة",
+   "pdfpage": 35
+  },
+  {
+   "unit": 8,
+   "lesson": 4,
+   "title": "ورقة العمل ٨-١ تفاعلات الأحماض والقواعد",
+   "pdfpage": 38
+  },
+  {
+   "unit": 9,
+   "lesson": 1,
+   "title": "تمرين ٩-١ اختبار كيميائي نوعي",
+   "pdfpage": 41
+  },
+  {
+   "unit": 9,
+   "lesson": 2,
+   "title": "تمرين ٩-٢ التحليل الكيميائي",
+   "pdfpage": 43
+  },
+  {
+   "unit": 9,
+   "lesson": 3,
+   "title": "ورقة العمل ٩-١ تحديد ماهية بعض الأملاح",
+   "pdfpage": 47
+  },
+  {
+   "unit": 10,
+   "lesson": 1,
+   "title": "تمرين ١٠-١ الاحتباس الحراري وتأثير الدفيئة",
+   "pdfpage": 50
+  },
+  {
+   "unit": 10,
+   "lesson": 2,
+   "title": "تمرين ١٠-٢ تلوث الغلاف الجوي، الصناعة والنقل",
+   "pdfpage": 55
+  },
+  {
+   "unit": 10,
+   "lesson": 3,
+   "title": "تمرين ١٠-٣ تأثير الحرارة على كربونات الفلزات",
+   "pdfpage": 58
+  },
+  {
+   "unit": 10,
+   "lesson": 4,
+   "title": "ورقة العمل ١٠-١ الاحتراق",
+   "pdfpage": 59
+  },
+  {
+   "unit": 10,
+   "lesson": 5,
+   "title": "ورقة العمل ١٠-٢ خصائص الغازات النبيلة",
+   "pdfpage": 60
+  },
+  {
+   "unit": 10,
+   "lesson": 6,
+   "title": "ورقة العمل ١٠-٣ العوامل الحفازة في السيارات",
+   "pdfpage": 62
+  },
+  {
+   "unit": 10,
+   "lesson": 7,
+   "title": "ورقة العمل ١٠-٤ استخدامات الحجر الجيري",
+   "pdfpage": 63
+  }
+ ]
+}
