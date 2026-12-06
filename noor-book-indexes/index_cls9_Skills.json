@@ -1,0 +1,86 @@
+{
+ "book": "cls9_Skills",
+ "name": "المهارات الحياتية - الصف التاسع",
+ "grade": 9,
+ "subject": "skills",
+ "part": 0,
+ "kind": "student",
+ "pages": 102,
+ "readable": false,
+ "source": "ministry",
+ "note": "Scanned book with sparse partial text layer; indexed visually. Contents pdf8 (printed 5). Offset printed->pdf = +3 verified at 3 anchors (pdf14=printed11 U1 opener, pdf34=printed31 U2 opener, pdf84=printed81 U4 opener). Units contain مهارات (skills) instead of lessons.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "الانتخاب وممارسة الأنشطة في المدرسة وفي مؤسسات المجتمع"
+  },
+  {
+   "unit": 2,
+   "title": "الإسعافات الأولية"
+  },
+  {
+   "unit": 3,
+   "title": "التفكير الناقد"
+  },
+  {
+   "unit": 4,
+   "title": "إدارة الدخل الأسري"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "title": "المهارة الأولى: ممارسة الانتخاب في المدرسة",
+   "pdfpage": 15
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "title": "المهارة الثانية: ممارسة الانتخاب في بعض مؤسسات المجتمع",
+   "pdfpage": 21
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "title": "المهارة الأولى: التصرف الصحيح عند رؤية حادث",
+   "pdfpage": 35
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "title": "المهارة الثانية: إسعاف إصابات العضلات والمفاصل",
+   "pdfpage": 41
+  },
+  {
+   "unit": 2,
+   "lesson": 3,
+   "title": "المهارة الثالثة: نقل المصاب",
+   "pdfpage": 55
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "title": "المهارة الأولى: تعرف التفكير الناقد",
+   "pdfpage": 67
+  },
+  {
+   "unit": 3,
+   "lesson": 2,
+   "title": "المهارة الثانية: تطبيقات على التفكير الناقد",
+   "pdfpage": 75
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "title": "المهارة الأولى: تنظيم ميزانية الأسرة",
+   "pdfpage": 85
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "title": "المهارة الثانية: تطبيق أسس الشراء",
+   "pdfpage": 93
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "version": 22,
+ "version": 23,
  "updated": "2026-12-06",
- "count": 42,
+ "count": 43,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -343,6 +343,17 @@
    "readable": false,
    "lessons": 14,
    "file": "index_cls9_Phys_P2_Student.json"
+  },
+  {
+   "id": "cls9_Skills",
+   "grade": 9,
+   "subject": "skills",
+   "part": 0,
+   "kind": "student",
+   "pages": 102,
+   "readable": false,
+   "lessons": 9,
+   "file": "index_cls9_Skills.json"
   },
   {
    "id": "cls9_Social_Studies_P1",
