@@ -1,0 +1,280 @@
+{
+ "book": "cls9_math_ActivityBook_S1",
+ "name": "الرياضيات (كتاب النشاط) - الصف التاسع - الفصل الأول",
+ "grade": 9,
+ "subject": "math",
+ "part": 1,
+ "kind": "activity",
+ "pages": 174,
+ "readable": false,
+ "source": "ministry",
+ "note": "Image-only (garbage shaped text layer). TOC pdf10-11 (printed xi-xii). Offset printed->pdf = -1 verified at 4 anchors (pdf16=printed17, pdf30=printed31, pdf100=printed101, pdf162=printed163). Units 1-9 mirroring S1 student book; exercise pages.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "أنواع الأعداد والعمليات عليها"
+  },
+  {
+   "unit": 2,
+   "title": "الكسور والنسب المئوية"
+  },
+  {
+   "unit": 3,
+   "title": "فهم الجبر"
+  },
+  {
+   "unit": 4,
+   "title": "الدوائر والخطوط المستقيمة والزوايا والأشكال الهندسية"
+  },
+  {
+   "unit": 5,
+   "title": "التقدير والتقريب"
+  },
+  {
+   "unit": 6,
+   "title": "المعادلات والمتباينات والصيغ"
+  },
+  {
+   "unit": 7,
+   "title": "المستقيمات"
+  },
+  {
+   "unit": 8,
+   "title": "التماثل والتحويلات الهندسية"
+  },
+  {
+   "unit": 9,
+   "title": "المتتاليات والمجموعات"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "title": "الأنواع المختلفة من الأعداد",
+   "pdfpage": 14
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "title": "الأعداد الأولية",
+   "pdfpage": 16
+  },
+  {
+   "unit": 1,
+   "lesson": 3,
+   "title": "القوى والجذور",
+   "pdfpage": 20
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "title": "الأعداد الموجهة",
+   "pdfpage": 23
+  },
+  {
+   "unit": 1,
+   "lesson": 5,
+   "title": "ترتيب العمليات الحسابية",
+   "pdfpage": 24
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "title": "الكسور المكافئة",
+   "pdfpage": 28
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "title": "العمليات على الكسور",
+   "pdfpage": 30
+  },
+  {
+   "unit": 2,
+   "lesson": 3,
+   "title": "النسب المئوية",
+   "pdfpage": 35
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "title": "الصيغة العلمية",
+   "pdfpage": 38
+  },
+  {
+   "unit": 2,
+   "lesson": 5,
+   "title": "الأعداد النسبية والأعداد غير النسبية",
+   "pdfpage": 41
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "title": "استخدام الحروف (المتغيرات) لتمثيل القيم المجهولة",
+   "pdfpage": 46
+  },
+  {
+   "unit": 3,
+   "lesson": 2,
+   "title": "التعويض",
+   "pdfpage": 48
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "title": "تبسيط العبارات الجبرية",
+   "pdfpage": 53
+  },
+  {
+   "unit": 3,
+   "lesson": 4,
+   "title": "التعامل مع الأقواس",
+   "pdfpage": 55
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "title": "الأسس",
+   "pdfpage": 57
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "title": "الدائرة",
+   "pdfpage": 69
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "title": "الزوايا",
+   "pdfpage": 72
+  },
+  {
+   "unit": 4,
+   "lesson": 3,
+   "title": "الإنشاءات الهندسية",
+   "pdfpage": 77
+  },
+  {
+   "unit": 4,
+   "lesson": 4,
+   "title": "المثلثات",
+   "pdfpage": 80
+  },
+  {
+   "unit": 4,
+   "lesson": 5,
+   "title": "الأشكال الرباعية",
+   "pdfpage": 83
+  },
+  {
+   "unit": 4,
+   "lesson": 6,
+   "title": "مضلعات أخرى",
+   "pdfpage": 87
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "title": "تقريب الأعداد",
+   "pdfpage": 92
+  },
+  {
+   "unit": 5,
+   "lesson": 2,
+   "title": "التقدير",
+   "pdfpage": 94
+  },
+  {
+   "unit": 5,
+   "lesson": 3,
+   "title": "الحدود العليا والحدود الدنيا",
+   "pdfpage": 95
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "title": "فك الأقواس",
+   "pdfpage": 98
+  },
+  {
+   "unit": 6,
+   "lesson": 2,
+   "title": "تحليل العبارات الجبرية إلى عوامل",
+   "pdfpage": 101
+  },
+  {
+   "unit": 6,
+   "lesson": 3,
+   "title": "استخدام الصيغ وإعادة تنظيمها",
+   "pdfpage": 105
+  },
+  {
+   "unit": 6,
+   "lesson": 4,
+   "title": "حل المعادلات",
+   "pdfpage": 107
+  },
+  {
+   "unit": 6,
+   "lesson": 5,
+   "title": "المعادلات الخطية الآنية",
+   "pdfpage": 112
+  },
+  {
+   "unit": 6,
+   "lesson": 6,
+   "title": "كتابة المعادلات لحل المسائل",
+   "pdfpage": 120
+  },
+  {
+   "unit": 6,
+   "lesson": 7,
+   "title": "المتباينات الخطية",
+   "pdfpage": 122
+  },
+  {
+   "unit": 7,
+   "lesson": 1,
+   "title": "رسم المستقيمات",
+   "pdfpage": 129
+  },
+  {
+   "unit": 8,
+   "lesson": 1,
+   "title": "التماثل في الأشكال ثنائية الأبعاد",
+   "pdfpage": 145
+  },
+  {
+   "unit": 8,
+   "lesson": 2,
+   "title": "التماثل في الأشكال ثلاثية الأبعاد",
+   "pdfpage": 147
+  },
+  {
+   "unit": 8,
+   "lesson": 3,
+   "title": "التحويلات الهندسية",
+   "pdfpage": 149
+  },
+  {
+   "unit": 8,
+   "lesson": 4,
+   "title": "تركيب التحويلات الهندسية",
+   "pdfpage": 155
+  },
+  {
+   "unit": 9,
+   "lesson": 1,
+   "title": "المتتاليات",
+   "pdfpage": 162
+  },
+  {
+   "unit": 9,
+   "lesson": 2,
+   "title": "المجموعات",
+   "pdfpage": 165
+  }
+ ]
+}

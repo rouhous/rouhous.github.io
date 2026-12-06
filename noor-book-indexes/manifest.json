@@ -1,7 +1,7 @@
 {
- "version": 11,
+ "version": 12,
  "updated": "2026-12-06",
- "count": 31,
+ "count": 32,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -321,6 +321,17 @@
    "readable": true,
    "lessons": 26,
    "file": "index_cls9_Student_P1_physics.json"
+  },
+  {
+   "id": "cls9_math_ActivityBook_S1",
+   "grade": 9,
+   "subject": "math",
+   "part": 1,
+   "kind": "activity",
+   "pages": 174,
+   "readable": false,
+   "lessons": 38,
+   "file": "index_cls9_math_ActivityBook_S1.json"
   },
   {
    "id": "lugati_jamila_g9p1_Classical",
