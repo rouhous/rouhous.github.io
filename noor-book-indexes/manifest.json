@@ -1,7 +1,7 @@
 {
-  "version": 59,
+  "version": 60,
   "updated": "2026-12-06",
-  "count": 79,
+  "count": 80,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -871,6 +871,17 @@
       "readable": false,
       "lessons": 27,
       "file": "index_Islamic_g11p2_Classical.json"
+    },
+    {
+      "id": "cls11_ArabicMunes_P2",
+      "grade": 11,
+      "subject": "arabic",
+      "part": 2,
+      "kind": "student",
+      "pages": 127,
+      "readable": false,
+      "lessons": 39,
+      "file": "index_cls11_ArabicMunes_P2.json"
     }
   ]
 }
