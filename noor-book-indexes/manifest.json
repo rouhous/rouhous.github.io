@@ -1,7 +1,7 @@
 {
- "version": 17,
+ "version": 18,
  "updated": "2026-12-06",
- "count": 37,
+ "count": 38,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -244,6 +244,17 @@
    "readable": false,
    "lessons": 14,
    "file": "index_cls9_Bio_P2_Student.json"
+  },
+  {
+   "id": "cls9_Chem_P2_Student",
+   "grade": 9,
+   "subject": "chemistry",
+   "part": 2,
+   "kind": "student",
+   "pages": 91,
+   "readable": false,
+   "lessons": 17,
+   "file": "index_cls9_Chem_P2_Student.json"
   },
   {
    "id": "cls9_Islamic_S1_book",

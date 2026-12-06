@@ -1,0 +1,142 @@
+{
+ "book": "cls9_Chem_P2_Student",
+ "name": "الكيمياء - كتاب الطالب - الصف التاسع - الفصل الدراسي الثاني",
+ "grade": 9,
+ "subject": "chemistry",
+ "part": 2,
+ "kind": "student",
+ "pages": 91,
+ "readable": false,
+ "source": "ministry",
+ "note": "Arabic text layer without unicode mapping (unusable); indexed visually. Contents pdf12. Offset printed->pdf = +2 verified at 3 anchors (pdf17=printed15 unit 6 opener, pdf47=printed45, pdf83=printed81). Units 6-10 + scientific terms + periodic table.",
+ "units": [
+  {
+   "unit": 6,
+   "title": "الأحماض والقواعد"
+  },
+  {
+   "unit": 7,
+   "title": "معادلات التفاعلات الكيميائية"
+  },
+  {
+   "unit": 8,
+   "title": "تكوين الأملاح"
+  },
+  {
+   "unit": 9,
+   "title": "التحليل الكيميائي"
+  },
+  {
+   "unit": 10,
+   "title": "الأرض والغلاف الجوي"
+  },
+  {
+   "unit": 11,
+   "title": "مرجع"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 6,
+   "lesson": 1,
+   "title": "٦-١ الأحماض والقواعد والقلويات",
+   "pdfpage": 17
+  },
+  {
+   "unit": 6,
+   "lesson": 2,
+   "title": "٦-٢ الكواشف والرقم الهيدروجيني pH",
+   "pdfpage": 21
+  },
+  {
+   "unit": 6,
+   "lesson": 3,
+   "title": "٦-٣ تحديد الأحماض والقواعد",
+   "pdfpage": 26
+  },
+  {
+   "unit": 6,
+   "lesson": 4,
+   "title": "٦-٤ أكاسيد الفلزات وأكاسيد اللافلزات",
+   "pdfpage": 29
+  },
+  {
+   "unit": 7,
+   "lesson": 1,
+   "title": "٧-١ المعادلات الكيميائية",
+   "pdfpage": 34
+  },
+  {
+   "unit": 7,
+   "lesson": 2,
+   "title": "٧-٢ المزيد عن المعادلات الكيميائية",
+   "pdfpage": 39
+  },
+  {
+   "unit": 8,
+   "lesson": 1,
+   "title": "٨-١ تفاعلات تكوين الأملاح",
+   "pdfpage": 43
+  },
+  {
+   "unit": 8,
+   "lesson": 2,
+   "title": "٨-٢ الأملاح",
+   "pdfpage": 48
+  },
+  {
+   "unit": 9,
+   "lesson": 1,
+   "title": "٩-١ أهمية التحليل الكيميائي",
+   "pdfpage": 56
+  },
+  {
+   "unit": 9,
+   "lesson": 2,
+   "title": "٩-٢ اختبارات الكشف عن الماء",
+   "pdfpage": 57
+  },
+  {
+   "unit": 9,
+   "lesson": 3,
+   "title": "٩-٣ اختبارات الكشف عن الغازات",
+   "pdfpage": 57
+  },
+  {
+   "unit": 9,
+   "lesson": 4,
+   "title": "٩-٤ اختبارات الكشف عن الكاتيونات (الأيونات الموجبة)",
+   "pdfpage": 60
+  },
+  {
+   "unit": 9,
+   "lesson": 5,
+   "title": "٩-٥ اختبارات الكشف عن الأنيونات (الأيونات السالبة)",
+   "pdfpage": 64
+  },
+  {
+   "unit": 10,
+   "lesson": 1,
+   "title": "١٠-١ غازات الغلاف الجوي",
+   "pdfpage": 71
+  },
+  {
+   "unit": 10,
+   "lesson": 2,
+   "title": "١٠-٢ منتجات من الأرض: الحجر الجيري",
+   "pdfpage": 78
+  },
+  {
+   "unit": 11,
+   "lesson": 1,
+   "title": "مصطلحات علمية",
+   "pdfpage": 83
+  },
+  {
+   "unit": 11,
+   "lesson": 2,
+   "title": "الجدول الدوري للعناصر",
+   "pdfpage": 84
+  }
+ ]
+}
