@@ -1,0 +1,170 @@
+{
+ "book": "cls9_Islamic_S2_book",
+ "name": "التربية الإسلامية (ديني منهجي) - الصف التاسع - الفصل الثاني",
+ "grade": 9,
+ "subject": "islamic",
+ "part": 2,
+ "kind": "student",
+ "pages": 148,
+ "readable": false,
+ "source": "ministry",
+ "note": "Presentation-form text layer; indexed visually. Contents pdf15-16 (printed 13-14). Offset printed->pdf = +2, verified at 6 anchors (pdf24=printed22, pdf36=printed34, pdf60=printed58, pdf92=printed90, pdf122=printed120, pdf141=printed139). All lessons under one field (التلاوة والحفظ, pdf17). Units have no distinct titles; each lesson carries its subject track (تجويد/تفسير/حديث/عقيدة/فقه/سيرة/قيم).",
+ "units": [
+  {
+   "unit": 1,
+   "title": null
+  },
+  {
+   "unit": 2,
+   "title": null
+  },
+  {
+   "unit": 3,
+   "title": null
+  },
+  {
+   "unit": 4,
+   "title": null
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "title": "علم التفسير / علوم القرآن",
+   "pdfpage": 24
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "title": "سورة الفتح (٢٨-٢٩) / تفسير",
+   "pdfpage": 30
+  },
+  {
+   "unit": 1,
+   "lesson": 3,
+   "title": "العدل في الخصومة / حديث شريف",
+   "pdfpage": 36
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "title": "الله المحيي / عقيدة",
+   "pdfpage": 42
+  },
+  {
+   "unit": 1,
+   "lesson": 5,
+   "title": "يوم العسرة / سيرة",
+   "pdfpage": 46
+  },
+  {
+   "unit": 1,
+   "lesson": 6,
+   "title": "الأمن الفكري / قيم وأخلاق",
+   "pdfpage": 53
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "title": "الرسم القرآني / تجويد",
+   "pdfpage": 60
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "title": "سورة الشعراء (١٧٦-١٩٠) / تفسير",
+   "pdfpage": 66
+  },
+  {
+   "unit": 2,
+   "lesson": 3,
+   "title": "التفقه في الدين / حديث شريف",
+   "pdfpage": 71
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "title": "دعوة هود / عقيدة",
+   "pdfpage": 76
+  },
+  {
+   "unit": 2,
+   "lesson": 5,
+   "title": "أحكام اللقطة والضالة / فقه",
+   "pdfpage": 80
+  },
+  {
+   "unit": 2,
+   "lesson": 6,
+   "title": "الإخلاص للوطن / قيم وأخلاق",
+   "pdfpage": 86
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "title": "ما يراعى لحفص / تجويد",
+   "pdfpage": 92
+  },
+  {
+   "unit": 3,
+   "lesson": 2,
+   "title": "سورة الأعراف (٥٥-٥٨) / تفسير",
+   "pdfpage": 96
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "title": "مكانة المؤمن عند الله / حديث قدسي",
+   "pdfpage": 102
+  },
+  {
+   "unit": 3,
+   "lesson": 4,
+   "title": "أحكام الوديعة / فقه",
+   "pdfpage": 107
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "title": "رملة بنت أبي سفيان / سيرة",
+   "pdfpage": 111
+  },
+  {
+   "unit": 3,
+   "lesson": 6,
+   "title": "الترويح عن النفس / قيم وأخلاق",
+   "pdfpage": 115
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "title": "سورة النور (٣٥-٣٨) / تفسير",
+   "pdfpage": 122
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "title": "المجاهرة بالمعصية / حديث شريف",
+   "pdfpage": 128
+  },
+  {
+   "unit": 4,
+   "lesson": 3,
+   "title": "دعوة يونس / عقيدة",
+   "pdfpage": 132
+  },
+  {
+   "unit": 4,
+   "lesson": 4,
+   "title": "صلاة الجنازة / فقه",
+   "pdfpage": 137
+  },
+  {
+   "unit": 4,
+   "lesson": 5,
+   "title": "البيت النبوي / سيرة",
+   "pdfpage": 141
+  }
+ ]
+}

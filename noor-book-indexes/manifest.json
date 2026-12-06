@@ -1,7 +1,7 @@
 {
- "version": 8,
+ "version": 9,
  "updated": "2026-12-06",
- "count": 29,
+ "count": 30,
  "books": [
   "index_Gold_Gxperience_Oman_StudentBook_9A.json",
   "index_Gold_Gxperience_Oman_WorkBook_9A.json",
@@ -24,6 +24,7 @@
   "index_cls9_Activity_P1_chemistry.json",
   "index_cls9_Activity_P1_physics.json",
   "index_cls9_Islamic_S1_book.json",
+  "index_cls9_Islamic_S2_book.json",
   "index_cls9_Math_Student_S1_book.json",
   "index_cls9_Social_Studies_P1.json",
   "index_cls9_Social_Studies_P2.json",
