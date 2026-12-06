@@ -1,0 +1,50 @@
+{
+  "book": "cls10_IT_P2",
+  "name": "تقنية المعلومات - الصف العاشر - الفصل الدراسي الثاني",
+  "grade": 10,
+  "subject": "it",
+  "part": 2,
+  "kind": "student",
+  "pages": 84,
+  "readable": false,
+  "source": "ministry",
+  "note": "Unit 2 only (3D modeling, Blender). Contents pdf15. Offset pdfpage = printed + 2, verified at 6 footer anchors (pdf19=17 ... pdf83=81). cls10_IT_P1 on ministry site is a 1-page placeholder.",
+  "units": [
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: النمذجة ثلاثية الأبعاد"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "مقدمة إلى النمذجة ثلاثية الأبعاد",
+      "pdfpage": 19
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "إنتاج نموذج ثلاثي الأبعاد",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "إضافة حركة إلى النموذج",
+      "pdfpage": 49
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الطباعة ثلاثية الأبعاد",
+      "pdfpage": 65
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "المراجع والمصادر",
+      "pdfpage": 82
+    }
+  ]
+}
