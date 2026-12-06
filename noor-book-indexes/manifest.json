@@ -1,7 +1,7 @@
 {
-  "version": 53,
+  "version": 54,
   "updated": "2026-12-06",
-  "count": 73,
+  "count": 74,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -772,6 +772,17 @@
       "readable": false,
       "lessons": 12,
       "file": "index_cls10_Art.json"
+    },
+    {
+      "id": "cls10_Tawjeh",
+      "grade": 10,
+      "subject": "tawjeh",
+      "part": 1,
+      "kind": "student",
+      "pages": 32,
+      "readable": false,
+      "lessons": 15,
+      "file": "index_cls10_Tawjeh.json"
     },
     {
       "id": "lugati_jamila_g10p2_Classical",

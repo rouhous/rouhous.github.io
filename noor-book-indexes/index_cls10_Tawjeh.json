@@ -1,0 +1,122 @@
+{
+  "book": "cls10_Tawjeh",
+  "name": "خطواتي لاختيار المواد الدراسية - دليل التوجيه المهني - الصف العاشر",
+  "grade": 10,
+  "subject": "tawjeh",
+  "part": 1,
+  "kind": "student",
+  "pages": 32,
+  "readable": false,
+  "source": "ministry",
+  "note": "Short career-guidance guide, no printed contents. pdfpage = printed page (offset 0, checked at pdf11, 14, 18, 30, 31). Entries are sections, not lessons.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الأولياء: خطوات دعم الأبناء"
+    },
+    {
+      "unit": 2,
+      "title": "الطلبة: خطوات اختيار المواد الدراسية"
+    },
+    {
+      "unit": 3,
+      "title": "استمارات خياراتي مستقبلي"
+    },
+    {
+      "unit": 4,
+      "title": "تواريخ ومعلومات مهمة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "عزيزي ولي الأمر: خطوات الدعم والمساندة",
+      "pdfpage": 8
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "أعزائي الطلبة",
+      "pdfpage": 13
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "الخطوة الأولى: خطط",
+      "pdfpage": 14
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الخطوة الثانية: قيّم نفسك",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الخطوة الثالثة: تعرف وتأكد",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "الخطوة الرابعة: نفّذ",
+      "pdfpage": 18
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "الخطوة الخامسة: شارك",
+      "pdfpage": 19
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "استمارة خيارات الطلبة للصف الحادي عشر",
+      "pdfpage": 20
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "استمارة خيارات الطلبة للصف الثاني عشر",
+      "pdfpage": 22
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "استمارة المدارس الخاصة (الحادي عشر)",
+      "pdfpage": 24
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "استمارة المدارس الخاصة (الثاني عشر)",
+      "pdfpage": 26
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "تواريخ مهمة",
+      "pdfpage": 28
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "عزيزي ولي الأمر: الحرص على اللقاء",
+      "pdfpage": 29
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "معلومات تهمني: قارئ الكود",
+      "pdfpage": 30
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "روابط الاستمارات والقنوات",
+      "pdfpage": 31
+    }
+  ]
+}
