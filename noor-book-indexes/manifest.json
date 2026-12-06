@@ -1,7 +1,7 @@
 {
-  "version": 52,
+  "version": 53,
   "updated": "2026-12-06",
-  "count": 72,
+  "count": 73,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -761,6 +761,17 @@
       "readable": false,
       "lessons": 8,
       "file": "index_cls10_Skills_SB.json"
+    },
+    {
+      "id": "cls10_Art",
+      "grade": 10,
+      "subject": "art",
+      "part": 1,
+      "kind": "student",
+      "pages": 106,
+      "readable": false,
+      "lessons": 12,
+      "file": "index_cls10_Art.json"
     },
     {
       "id": "lugati_jamila_g10p2_Classical",

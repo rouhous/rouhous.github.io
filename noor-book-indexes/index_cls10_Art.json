@@ -1,0 +1,108 @@
+{
+  "book": "cls10_Art",
+  "name": "الفنون التشكيلية - الصف العاشر",
+  "grade": 10,
+  "subject": "art",
+  "part": 1,
+  "kind": "student",
+  "pages": 106,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf14. Offset pdfpage = printed + 1, read at 10 footer anchors (pdf20=19 ... pdf102=101). Units 1-4.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: البيئة تلهم الفنان"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: تشكيلات فنية"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: منظر من الطبيعة بألوان الباستيل"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: فن الجرافيك"
+    },
+    {
+      "unit": 5,
+      "title": "المصادر والمراجع"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التحوير طريق للإبداع",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "أسس بناء العمل الفني",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "اللون في بناء العمل الفني",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "عمل تجريدي بالخامات المختلفة",
+      "pdfpage": 47
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "تشكيل منتج زخرفي مجسم بالكرتون",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "أساسيات الرسم والتلوين بألوان الباستيل",
+      "pdfpage": 63
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الطبيعة الصامتة",
+      "pdfpage": 71
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "منظر من الطبيعة الحية",
+      "pdfpage": 76
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "تصميم وحدات تراثية",
+      "pdfpage": 85
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "تشكيل قالب الطباعة",
+      "pdfpage": 89
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "المنتج الطباعي",
+      "pdfpage": 95
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "المصادر والمراجع",
+      "pdfpage": 101
+    }
+  ]
+}
