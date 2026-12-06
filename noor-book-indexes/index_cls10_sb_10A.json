@@ -1,0 +1,56 @@
+{
+  "book": "cls10_sb_10A",
+  "name": "Skills Book 10A (English for Me, Semester A, Ministry of Education Oman)",
+  "grade": 10,
+  "subject": "english",
+  "part": 1,
+  "kind": "skills",
+  "pages": 84,
+  "readable": false,
+  "source": "ministry",
+  "note": "English for Me Skills Book 10A, 2026 edition. Text layer holds only InDesign slugs; indexed visually. Contents pdf10. Offset printed->pdf = +11 verified at 4 anchors (pdf13=printed2 unit 1 opener, pdf23=printed12, pdf33=printed22, pdf43=printed32). 4 units; back matter: Writing Plans printed44=pdf55, Word Lists printed48=pdf59, Writing Reference printed50=pdf61, Grammar Reference printed62=pdf73.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "New Media"
+    },
+    {
+      "unit": 2,
+      "title": "Climate Change"
+    },
+    {
+      "unit": 3,
+      "title": "Renewable Energy"
+    },
+    {
+      "unit": 4,
+      "title": "Civilisation"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Unit 1: New Media",
+      "pdfpage": 13
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 2: Climate Change",
+      "pdfpage": 23
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 3: Renewable Energy",
+      "pdfpage": 33
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Unit 4: Civilisation",
+      "pdfpage": 43
+    }
+  ]
+}

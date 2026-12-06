@@ -1,7 +1,7 @@
 {
-  "version": 28,
+  "version": 29,
   "updated": "2026-12-06",
-  "count": 48,
+  "count": 49,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -486,6 +486,17 @@
       "readable": true,
       "lessons": 4,
       "file": "index_cls10_cb_10A.json"
+    },
+    {
+      "id": "cls10_sb_10A",
+      "grade": 10,
+      "subject": "english",
+      "part": 1,
+      "kind": "skills",
+      "pages": 84,
+      "readable": false,
+      "lessons": 4,
+      "file": "index_cls10_sb_10A.json"
     },
     {
       "id": "Islamic_g10p1_Classical",
