@@ -1,0 +1,56 @@
+{
+  "book": "cls10_cb_10A",
+  "name": "Classbook 10A (English for Me, Semester A, Ministry of Education Oman)",
+  "grade": 10,
+  "subject": "english",
+  "part": 1,
+  "kind": "student",
+  "pages": 64,
+  "readable": true,
+  "source": "ministry",
+  "note": "English for Me Classbook 10A, 2026 edition. Contents pdf11, Learning Outcomes pdf12 (printed ii). Offset printed->pdf = +14 verified at 4 unit openers (pdf15=printed1 New Media, pdf27=printed13 Climate Change, pdf39=printed25 Renewable Energy, pdf51=printed37 Civilisation). 4 units x 15 lessons each; unit-level entries as with other English classbooks.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "New Media"
+    },
+    {
+      "unit": 2,
+      "title": "Climate Change"
+    },
+    {
+      "unit": 3,
+      "title": "Renewable Energy"
+    },
+    {
+      "unit": 4,
+      "title": "Civilisation"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Unit 1: New Media",
+      "pdfpage": 15
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 2: Climate Change",
+      "pdfpage": 27
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 3: Renewable Energy",
+      "pdfpage": 39
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Unit 4: Civilisation",
+      "pdfpage": 51
+    }
+  ]
+}
