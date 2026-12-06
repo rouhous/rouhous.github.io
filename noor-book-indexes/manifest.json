@@ -1,7 +1,7 @@
 {
- "version": 21,
+ "version": 22,
  "updated": "2026-12-06",
- "count": 41,
+ "count": 42,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -409,6 +409,17 @@
    "readable": true,
    "lessons": 5,
    "file": "index_cls9_cb_9B.json"
+  },
+  {
+   "id": "cls9_it_p1",
+   "grade": 9,
+   "subject": "it",
+   "part": 2,
+   "kind": "student",
+   "pages": 116,
+   "readable": false,
+   "lessons": 13,
+   "file": "index_cls9_it_p1.json"
   },
   {
    "id": "cls9_math_ActivityBook_S1",
