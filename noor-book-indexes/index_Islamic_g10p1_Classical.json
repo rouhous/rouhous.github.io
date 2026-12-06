@@ -1,0 +1,184 @@
+{
+  "book": "Islamic_g10p1_Classical",
+  "name": "التربية الإسلامية - الصف العاشر - الفصل الدراسي الأول",
+  "grade": 10,
+  "subject": "islamic",
+  "part": 1,
+  "kind": "student",
+  "pages": 146,
+  "readable": false,
+  "source": "ministry",
+  "note": "Image-only book (no usable text layer); indexed visually. Contents pdf12-13 (read at 110dpi for numerals). Offset printed->pdf = +3 verified at 4 anchors (pdf16=printed13 surat al-Hashr, pdf42=printed39 khatam al-nabiyyin, pdf106=printed103 umrat al-qada, pdf143=printed140 inside references). Printed content ends at 142; pdf146 is back cover. 6 units.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: التلاوة والتجويد"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: العقيدة"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: الفقه"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: الحقوق والواجبات"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: السيرة النبوية"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: تاريخ التشريع الإسلامي"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التلاوة والحفظ: سورة الحشر",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الدرس الأول: أحكام الميم والنون الساكنتين والتنوين (١) الإدغام والإخفاء",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "الدرس الثاني: أحكام الميم والنون الساكنتين والتنوين (٢) الإظهار والقلب",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "الدرس الثالث: التفخيم والترقيق (١)",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "الدرس الرابع: التفخيم والترقيق (٢)",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الدرس الأول: خاتم النبيين (حديث شريف)",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "الدرس الثاني: قيم رسلها الأنبياء والرسل - قصة يوسف عليه السلام أسوة حسنة",
+      "pdfpage": 46
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الدرس الثالث: الرسالة الخاتمة (المائدة ٤٨-٥٠)",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "الدرس الأول: الذكاة الشرعية (المائدة ٣-٤)",
+      "pdfpage": 58
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الدرس الثاني: النذر (حديث شريف)",
+      "pdfpage": 64
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "الدرس الثالث: الهدية",
+      "pdfpage": 69
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "الدرس الرابع: القرض الحسن",
+      "pdfpage": 74
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الدرس الأول: الحقوق والواجبات في ميزان الإسلام",
+      "pdfpage": 82
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "الدرس الثاني: حق الحياة (النساء ٩٢-٩٣)",
+      "pdfpage": 88
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "الدرس الثالث: حقوق ذوي الإعاقة",
+      "pdfpage": 92
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الدرس الرابع: حق التملك (حديث شريف)",
+      "pdfpage": 99
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الدرس الأول: عمرة القضاء (حديث شريف)",
+      "pdfpage": 106
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "الدرس الثاني: فتح مكة",
+      "pdfpage": 110
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "الدرس الثالث: وصايا نبوية من حجة الوداع",
+      "pdfpage": 115
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "الدرس الرابع: وفاة الرسول صلى الله عليه وسلم (آل عمران ١٤٤-١٤٥)",
+      "pdfpage": 119
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "الدرس الأول: التشريع في عهد الرسول صلى الله عليه وسلم (حديث شريف)",
+      "pdfpage": 126
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "الدرس الثاني: من مقاصد الشريعة",
+      "pdfpage": 131
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "الدرس الثالث: صور من فقه النوازل",
+      "pdfpage": 137
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "المراجع",
+      "pdfpage": 142
+    }
+  ]
+}
