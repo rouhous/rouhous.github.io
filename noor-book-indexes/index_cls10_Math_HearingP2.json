@@ -1,0 +1,154 @@
+{
+  "book": "cls10_Math_HearingP2",
+  "name": "الرياضيات للإعاقة السمعية - الصف العاشر - الفصل الدراسي الثاني",
+  "grade": 10,
+  "subject": "math",
+  "part": 2,
+  "kind": "workbook",
+  "pages": 56,
+  "readable": false,
+  "source": "ministry",
+  "note": "Hearing-impaired workbook, abridged (no contents page, no printed page numbers, so pdfpage is the actual PDF page; indexed visually page by page). Covers only part of each unit: 9-1..9-4, 10-1..10-3, 11-1..11-4, 12-1, 13-1..13-4, 14-1..14-3. Page 5 is an e-resources QR table.",
+  "units": [
+    {
+      "unit": 9,
+      "title": "الوحدة التاسعة: المزيد من المعادلات"
+    },
+    {
+      "unit": 10,
+      "title": "الوحدة العاشرة: الاحتمال البسيط"
+    },
+    {
+      "unit": 11,
+      "title": "الوحدة الحادية عشرة: المثلث القائم الزاوية"
+    },
+    {
+      "unit": 12,
+      "title": "الوحدة الثانية عشرة: الاحتمالات ومخطط الشجرة ومخطط فن"
+    },
+    {
+      "unit": 13,
+      "title": "الوحدة الثالثة عشرة: النسب المثلثية لزوايا قياسها أكبر من 90°"
+    },
+    {
+      "unit": 14,
+      "title": "الوحدة الرابعة عشرة: هندسة المتجهات"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "9-1 الإكمال إلى مربع",
+      "pdfpage": 8
+    },
+    {
+      "unit": 9,
+      "lesson": 2,
+      "title": "9-2 الصيغة التربيعية",
+      "pdfpage": 10
+    },
+    {
+      "unit": 9,
+      "lesson": 3,
+      "title": "9-3 حل المعادلات الآنية",
+      "pdfpage": 13
+    },
+    {
+      "unit": 9,
+      "lesson": 4,
+      "title": "9-4 رسم الدوال التربيعية",
+      "pdfpage": 15
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "10-1 مقدمة في الاحتمال",
+      "pdfpage": 18
+    },
+    {
+      "unit": 10,
+      "lesson": 2,
+      "title": "10-2 مخطط الفضاء الاحتمالي",
+      "pdfpage": 21
+    },
+    {
+      "unit": 10,
+      "lesson": 3,
+      "title": "10-3 تجميع الأحداث المستقلة والمتنافية",
+      "pdfpage": 23
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "11-1 نظرية فيثاغورث",
+      "pdfpage": 25
+    },
+    {
+      "unit": 11,
+      "lesson": 2,
+      "title": "11-2 تطبيقات على نظرية فيثاغورث",
+      "pdfpage": 28
+    },
+    {
+      "unit": 11,
+      "lesson": 3,
+      "title": "11-3 النسب المثلثية",
+      "pdfpage": 30
+    },
+    {
+      "unit": 11,
+      "lesson": 4,
+      "title": "11-4 حل مسائل باستخدام حساب المثلثات",
+      "pdfpage": 35
+    },
+    {
+      "unit": 12,
+      "lesson": 1,
+      "title": "12-1 مخطط الشجرة لتمثيل النواتج الممكنة للحدث",
+      "pdfpage": 37
+    },
+    {
+      "unit": 13,
+      "lesson": 1,
+      "title": "13-1 الجيب وجيب التمام والظل لزوايا قياسها أكبر من 90°",
+      "pdfpage": 40
+    },
+    {
+      "unit": 13,
+      "lesson": 2,
+      "title": "13-2 قانون الجيب",
+      "pdfpage": 43
+    },
+    {
+      "unit": 13,
+      "lesson": 3,
+      "title": "13-3 قانون جيب التمام",
+      "pdfpage": 44
+    },
+    {
+      "unit": 13,
+      "lesson": 4,
+      "title": "13-4 مساحة المثلث",
+      "pdfpage": 47
+    },
+    {
+      "unit": 14,
+      "lesson": 1,
+      "title": "14-1 المتجهات",
+      "pdfpage": 50
+    },
+    {
+      "unit": 14,
+      "lesson": 2,
+      "title": "14-2 المتجهات المتساوية والمتوازية",
+      "pdfpage": 52
+    },
+    {
+      "unit": 14,
+      "lesson": 3,
+      "title": "14-3 حساب المتجهات",
+      "pdfpage": 54
+    }
+  ]
+}
