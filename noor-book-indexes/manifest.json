@@ -1,7 +1,7 @@
 {
-  "version": 54,
+  "version": 55,
   "updated": "2026-12-06",
-  "count": 74,
+  "count": 75,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -783,6 +783,17 @@
       "readable": false,
       "lessons": 15,
       "file": "index_cls10_Tawjeh.json"
+    },
+    {
+      "id": "cls10_msarakAlmehani",
+      "grade": 10,
+      "subject": "tawjeh",
+      "part": 2,
+      "kind": "student",
+      "pages": 66,
+      "readable": false,
+      "lessons": 11,
+      "file": "index_cls10_msarakAlmehani.json"
     },
     {
       "id": "lugati_jamila_g10p2_Classical",

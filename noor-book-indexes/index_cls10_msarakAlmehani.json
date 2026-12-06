@@ -1,0 +1,86 @@
+{
+  "book": "cls10_msarakAlmehani",
+  "name": "مساري المهني - الصف العاشر",
+  "grade": 10,
+  "subject": "tawjeh",
+  "part": 2,
+  "kind": "student",
+  "pages": 66,
+  "readable": false,
+  "source": "ministry",
+  "note": "Career guidance book, 10 activities. Contents pdf14. Offset pdfpage = printed + 5, verified at 7 footer anchors (pdf20=15 ... pdf61=56).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "مساري المهني - الصف العاشر"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "النشاط الأول: كُن معي",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "النشاط الثاني: هدفي المهني",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "النشاط الثالث: مستقبلي المهني",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "النشاط الرابع: مستقبلي التعليمي",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "النشاط الخامس: خياراتي الدراسية",
+      "pdfpage": 34
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "النشاط السادس: خطتي المهنية",
+      "pdfpage": 39
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "النشاط السابع: أنا متطوع",
+      "pdfpage": 43
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "النشاط الثامن: أنا رائد أعمال",
+      "pdfpage": 48
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "النشاط التاسع: مهاراتي في سوق العمل (1)",
+      "pdfpage": 52
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "النشاط العاشر: مهاراتي في سوق العمل (2)",
+      "pdfpage": 56
+    },
+    {
+      "unit": 1,
+      "lesson": 11,
+      "title": "قائمة المراجع",
+      "pdfpage": 61
+    }
+  ]
+}
