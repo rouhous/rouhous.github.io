@@ -1,0 +1,66 @@
+{
+ "book": "cls9_cb_9B",
+ "name": "Classbook 9B (English, Basic Education, Ministry of Education Oman)",
+ "grade": 9,
+ "subject": "english",
+ "part": 2,
+ "kind": "student",
+ "pages": 62,
+ "readable": true,
+ "source": "ministry",
+ "note": "Clean English text layer, readable:true. Contents spread pdf9-11. 4 teaching units + Club Corner. Offset printed->pdf = +12 verified at 5 anchors: pdf13=page1 (Unit 1), pdf23=page11 (Unit 2), pdf33=page21 (Unit 3), pdf43=page31 (Unit 4), pdf53=page41 (Club Corner). Club Corner restart page numbering (Issue no. 4).",
+ "units": [
+  {
+   "unit": 1,
+   "title": "Tourism"
+  },
+  {
+   "unit": 2,
+   "title": "Life and Culture"
+  },
+  {
+   "unit": 3,
+   "title": "It's Showtime!"
+  },
+  {
+   "unit": 4,
+   "title": "Jobs"
+  },
+  {
+   "unit": 5,
+   "title": "Club Corner"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "title": "Unit 1: Tourism",
+   "pdfpage": 13
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "title": "Unit 2: Life and Culture",
+   "pdfpage": 23
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "title": "Unit 3: It's Showtime!",
+   "pdfpage": 33
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "title": "Unit 4: Jobs",
+   "pdfpage": 43
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "title": "Club Corner (Issue no. 4)",
+   "pdfpage": 53
+  }
+ ]
+}
