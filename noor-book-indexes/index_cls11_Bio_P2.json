@@ -1,0 +1,122 @@
+{
+  "book": "cls11_Bio_P2",
+  "name": "الأحياء - الصف الحادي عشر - الفصل الثاني - كتاب الطالب",
+  "grade": 11,
+  "subject": "biology",
+  "part": 2,
+  "kind": "student",
+  "pages": 146,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf9. Offset pdfpage = printed - 1 (pdf17=printed 18), checked at 8 footers (pdf17..140).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الخامسة: أغشية الخلية والنقل"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة السادسة: النقل في النباتات"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة السابعة: النقل في الثدييات"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثامنة: تبادل الغازات"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "5-1 وظائف الأغشية وتركيبها",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "5-2 وظائف الجزيئات الموجودة في الأغشية",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "5-3 التأشير الخلوي",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "5-4 حركة المواد عبر الأغشية",
+      "pdfpage": 26
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "6-1 تركيب السيقان والجذور والأوراق وتوزيع نسيجي الخشب واللحاء",
+      "pdfpage": 51
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "6-2 نقل الماء",
+      "pdfpage": 58
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "6-3 نقل نواتج التمثيل الغذائي",
+      "pdfpage": 70
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "7-1 الأوعية الدموية",
+      "pdfpage": 87
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "7-2 السائل النسيجي",
+      "pdfpage": 93
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "7-3 الدم",
+      "pdfpage": 95
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "7-4 القلب",
+      "pdfpage": 104
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "8-1 الرئتان",
+      "pdfpage": 123
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "8-2 تدفئة وتنظيف الهواء",
+      "pdfpage": 126
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "8-3 الحويصلات الهوائية",
+      "pdfpage": 128
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "قائمة المصطلحات",
+      "pdfpage": 137
+    }
+  ]
+}
