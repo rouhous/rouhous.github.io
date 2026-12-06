@@ -1,0 +1,282 @@
+{
+  "book": "cls10_Phys_AB_P1",
+  "name": "الفيزياء - كتاب النشاط - الصف العاشر - الفصل الدراسي الأول",
+  "grade": 10,
+  "subject": "physics",
+  "part": 1,
+  "kind": "activity",
+  "pages": 86,
+  "readable": true,
+  "source": "ministry",
+  "note": "Cambridge-Oman activity book. Contents pdf13-14. Offset pdfpage = printed + 2, verified at 9 footer anchors (pdf19=17 ... pdf80=78). Units 1-11.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: الشحنة الكهربائية"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: مُخطّطات الدوائر الكهربائية"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: مخاطر الكهرباء"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: تأثيرات القوى"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: عزم القوّة ومركز الكتلة"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: الشغل والقُدرة"
+    },
+    {
+      "unit": 7,
+      "title": "الوحدة السابعة: الضغط"
+    },
+    {
+      "unit": 8,
+      "title": "الوحدة الثامنة: فيزياء النواة"
+    },
+    {
+      "unit": 9,
+      "title": "الوحدة التاسعة: النشاط الإشعاعيّ"
+    },
+    {
+      "unit": 10,
+      "title": "الوحدة العاشرة: الاضمحلال الإشعاعيّ وعُمر النصف"
+    },
+    {
+      "unit": 11,
+      "title": "الوحدة الحادية عشرة: احتياطات السلامة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التجاذُب والتنافُر",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الكهرباء الساكنة في المنزل",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "الموصِّلات الكهربائية والعوازل",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "ورقة العمل 1-1 الشحنات الكهربائية",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "ورقة العمل 1-2 المجالات الكهربائية",
+      "pdfpage": 23
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "مُكوِّنات الدائرة الكهربائية ورموزها",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "مُحوِّلات إدخال الطاقة",
+      "pdfpage": 26
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "توصيل المقاومات",
+      "pdfpage": 27
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "المزيد عن توصيل المقاومات",
+      "pdfpage": 29
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "السلامة الكهربائية: الأسلاك والمُنصهرات",
+      "pdfpage": 30
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "المخاطر الكهربائية",
+      "pdfpage": 31
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "تحديد القوى",
+      "pdfpage": 32
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "تأثيرات القوى",
+      "pdfpage": 34
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "محصّلة القوى",
+      "pdfpage": 35
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "القوّة والكتلة والتسارُع",
+      "pdfpage": 37
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "استطالة زُنبرك",
+      "pdfpage": 39
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "ورقة العمل 4-1 القوى المُتَزنة",
+      "pdfpage": 43
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "تأثير دوران قوّة ما",
+      "pdfpage": 45
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "حساب العزم",
+      "pdfpage": 46
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "الاستقرار ومركز الكتلة",
+      "pdfpage": 47
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "بناء مُجسَّم محمول",
+      "pdfpage": 48
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "ورقة العمل 5-1 الاتّزان",
+      "pdfpage": 50
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "قوى تبذل شغلاً وتنقل طاقة",
+      "pdfpage": 54
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "حساب شغل مبذول",
+      "pdfpage": 56
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "قياس الشغل المبذول",
+      "pdfpage": 58
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "القُدرة",
+      "pdfpage": 59
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "ورقة العمل 6-1 حساب الشغل والقُدرة",
+      "pdfpage": 61
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "الضغط",
+      "pdfpage": 63
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "الجُسيمات المُكوِّنة للذرّة",
+      "pdfpage": 65
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "النظائر",
+      "pdfpage": 67
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "ورقة العمل 8-1 بُنية النواة",
+      "pdfpage": 68
+    },
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "طبيعة الإشعاع",
+      "pdfpage": 71
+    },
+    {
+      "unit": 9,
+      "lesson": 2,
+      "title": "استخدام المواد المُشعّة",
+      "pdfpage": 73
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "مُعادَلات الاضمحلال الإشعاعي",
+      "pdfpage": 74
+    },
+    {
+      "unit": 10,
+      "lesson": 2,
+      "title": "الاضمحلال الإشعاعي",
+      "pdfpage": 76
+    },
+    {
+      "unit": 10,
+      "lesson": 3,
+      "title": "ورقة العمل 10-1 عُمر النصف",
+      "pdfpage": 79
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "احتياطات السلامة مع النشاط الإشعاعي",
+      "pdfpage": 82
+    }
+  ]
+}
