@@ -1,0 +1,94 @@
+{
+ "book": "cls9_Social_Studies_P2",
+ "name": "الدراسات الاجتماعية - الصف التاسع - الجزء الثاني",
+ "grade": 9,
+ "subject": "social",
+ "part": 2,
+ "kind": "student",
+ "pages": 120,
+ "readable": false,
+ "source": "ministry",
+ "note": "Shaped presentation-form text layer (not searchable as normal Arabic); indexing done visually. Contents page pdf 10 (printed 6). Offset printed->pdf = +4 confirmed at 11 anchors (pdf12=printed8 ... pdf106=printed102). Foreword pdf 9. Unit openers list lessons. 3 units (numbered 4-6, continuing Part 1).",
+ "units": [
+  {
+   "unit": 4,
+   "title": "التربية السكانية"
+  },
+  {
+   "unit": 5,
+   "title": "التواصل الحضاري البحري العماني"
+  },
+  {
+   "unit": 6,
+   "title": "تاريخ آسيا الحديث والمعاصر"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 4,
+   "lesson": 1,
+   "title": "الانفجار السكاني",
+   "pdfpage": 12
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "title": "تنظيم الأسرة وعلاقته بتحسين الوضع الاجتماعي",
+   "pdfpage": 25
+  },
+  {
+   "unit": 4,
+   "lesson": 3,
+   "title": "الاقتصاد والموارد البشرية",
+   "pdfpage": 32
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "title": "التطور التاريخي، والتميز العماني",
+   "pdfpage": 44
+  },
+  {
+   "unit": 5,
+   "lesson": 2,
+   "title": "شبكة الطرق والموانئ والسلع",
+   "pdfpage": 54
+  },
+  {
+   "unit": 5,
+   "lesson": 3,
+   "title": "السفن ونظم الإبحار ومخاطرها",
+   "pdfpage": 62
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "title": "الجمهورية الإسلامية الإيرانية",
+   "pdfpage": 76
+  },
+  {
+   "unit": 6,
+   "lesson": 2,
+   "title": "جمهورية الهند",
+   "pdfpage": 82
+  },
+  {
+   "unit": 6,
+   "lesson": 3,
+   "title": "جمهورية الصين الشعبية",
+   "pdfpage": 89
+  },
+  {
+   "unit": 6,
+   "lesson": 4,
+   "title": "اليابان",
+   "pdfpage": 99
+  },
+  {
+   "unit": 6,
+   "lesson": 5,
+   "title": "دول جنوب شرقي آسيا (ماليزيا: دراسة حالة)",
+   "pdfpage": 106
+  }
+ ]
+}
