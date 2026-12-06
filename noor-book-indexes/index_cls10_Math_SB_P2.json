@@ -1,0 +1,208 @@
+{
+  "book": "cls10_Math_SB_P2",
+  "name": "الرياضيات - الصف العاشر - الفصل الدراسي الثاني",
+  "grade": 10,
+  "subject": "math",
+  "part": 2,
+  "kind": "student",
+  "pages": 171,
+  "readable": false,
+  "source": "ministry",
+  "note": "Garbage text layer, indexed visually. Contents pdf13 (roman xi). Printed->pdf offset +2 verified at 8 anchors (pdf17=p15, 18=16, 19=17, 20=18, 41=39, 100=98, 102=100, 147=145). Units numbered 9-14 continuing semester 1; lesson titles use unit-lesson numbering. Experimental edition 2026.",
+  "units": [
+    {
+      "unit": 9,
+      "title": "الوحدة التاسعة: المزيد من المعادلات"
+    },
+    {
+      "unit": 10,
+      "title": "الوحدة العاشرة: الاحتمال البسيط"
+    },
+    {
+      "unit": 11,
+      "title": "الوحدة الحادية عشرة: المثلث القائم الزاوية"
+    },
+    {
+      "unit": 12,
+      "title": "الوحدة الثانية عشرة: الاحتمالات ومخطط الشجرة ومخطط فن"
+    },
+    {
+      "unit": 13,
+      "title": "الوحدة الثالثة عشرة: النسب المثلثية لزوايا أكبر من 90°"
+    },
+    {
+      "unit": 14,
+      "title": "الوحدة الرابعة عشرة: هندسة المتجهات"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "9-1 الإكمال إلى مربّع",
+      "pdfpage": 18
+    },
+    {
+      "unit": 9,
+      "lesson": 2,
+      "title": "9-2 الصيغة التربيعية",
+      "pdfpage": 20
+    },
+    {
+      "unit": 9,
+      "lesson": 3,
+      "title": "9-3 حل المعادلات الآنية",
+      "pdfpage": 24
+    },
+    {
+      "unit": 9,
+      "lesson": 4,
+      "title": "9-4 رسم الدوال التربيعية",
+      "pdfpage": 28
+    },
+    {
+      "unit": 9,
+      "lesson": 5,
+      "title": "9-5 التمثيلات البيانية لدوال أخرى",
+      "pdfpage": 33
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "10-1 مقدمة في الاحتمال",
+      "pdfpage": 44
+    },
+    {
+      "unit": 10,
+      "lesson": 2,
+      "title": "10-2 مخطّطات الفضاء الاحتمالي",
+      "pdfpage": 49
+    },
+    {
+      "unit": 10,
+      "lesson": 3,
+      "title": "10-3 تجميع الأحداث المستقلة والأحداث المتنافية",
+      "pdfpage": 53
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "11-1 نظرية فيثاغورث",
+      "pdfpage": 60
+    },
+    {
+      "unit": 11,
+      "lesson": 2,
+      "title": "11-2 تطبيقات على نظرية فيثاغورث",
+      "pdfpage": 63
+    },
+    {
+      "unit": 11,
+      "lesson": 3,
+      "title": "11-3 النسب المثلثية",
+      "pdfpage": 65
+    },
+    {
+      "unit": 11,
+      "lesson": 4,
+      "title": "11-4 حل مسائل باستخدام حساب المثلثات",
+      "pdfpage": 84
+    },
+    {
+      "unit": 11,
+      "lesson": 5,
+      "title": "11-5 زاوية الاتجاه من الشمال",
+      "pdfpage": 89
+    },
+    {
+      "unit": 11,
+      "lesson": 6,
+      "title": "11-6 زاوية الارتفاع وزاوية الانخفاض",
+      "pdfpage": 93
+    },
+    {
+      "unit": 12,
+      "lesson": 1,
+      "title": "12-1 استخدام مخطط الشجرة لتمثيل النواتج الممكنة للحدث",
+      "pdfpage": 100
+    },
+    {
+      "unit": 12,
+      "lesson": 2,
+      "title": "12-2 حساب الاحتمال في مخطط الشجرة",
+      "pdfpage": 102
+    },
+    {
+      "unit": 12,
+      "lesson": 3,
+      "title": "12-3 حساب الاحتمال من مخطط فن",
+      "pdfpage": 106
+    },
+    {
+      "unit": 12,
+      "lesson": 4,
+      "title": "12-4 الاحتمال الشرطي",
+      "pdfpage": 111
+    },
+    {
+      "unit": 13,
+      "lesson": 1,
+      "title": "13-1 الجيب وجيب التمام وظل قياسها أكبر من 90°",
+      "pdfpage": 122
+    },
+    {
+      "unit": 13,
+      "lesson": 2,
+      "title": "13-2 قانون الجيب",
+      "pdfpage": 127
+    },
+    {
+      "unit": 13,
+      "lesson": 3,
+      "title": "13-3 قانون جيب التمام",
+      "pdfpage": 132
+    },
+    {
+      "unit": 13,
+      "lesson": 4,
+      "title": "13-4 مساحة المثلث",
+      "pdfpage": 137
+    },
+    {
+      "unit": 13,
+      "lesson": 5,
+      "title": "13-5 النسب المثلثية في المجسمات",
+      "pdfpage": 141
+    },
+    {
+      "unit": 14,
+      "lesson": 1,
+      "title": "14-1 المتجهات",
+      "pdfpage": 149
+    },
+    {
+      "unit": 14,
+      "lesson": 2,
+      "title": "14-2 المتجهات المتوازية",
+      "pdfpage": 152
+    },
+    {
+      "unit": 14,
+      "lesson": 3,
+      "title": "14-3 حساب المتجهات",
+      "pdfpage": 154
+    },
+    {
+      "unit": 14,
+      "lesson": 4,
+      "title": "14-4 حسابات أكثر تعقيدا في المتجهات",
+      "pdfpage": 158
+    },
+    {
+      "unit": 14,
+      "lesson": 5,
+      "title": "مصطلحات علمية",
+      "pdfpage": 164
+    }
+  ]
+}
