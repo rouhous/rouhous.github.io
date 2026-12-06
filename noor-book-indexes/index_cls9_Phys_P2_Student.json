@@ -1,0 +1,128 @@
+{
+ "book": "cls9_Phys_P2_Student",
+ "name": "الفيزياء - كتاب الطالب - الصف التاسع - الفصل الدراسي الثاني",
+ "grade": 9,
+ "subject": "physics",
+ "part": 2,
+ "kind": "student",
+ "pages": 87,
+ "readable": false,
+ "source": "ministry",
+ "note": "Arabic text layer without unicode mapping (unusable); indexed visually. Contents pdf12. Offset printed->pdf = +2 verified at 3 anchors (pdf17=printed15 U11 opener, pdf39=printed37 U13 opener, pdf80=printed78 scientific terms). Units 11-16 + scientific terms + appendix.",
+ "units": [
+  {
+   "unit": 11,
+   "title": "مصادر الطاقة"
+  },
+  {
+   "unit": 12,
+   "title": "انعكاس الضوء"
+  },
+  {
+   "unit": 13,
+   "title": "انكسار الضوء"
+  },
+  {
+   "unit": 14,
+   "title": "العدسات المحدبة الرقيقة"
+  },
+  {
+   "unit": 15,
+   "title": "التيار وفرق الجهد والقوة الدافعة الكهربائية"
+  },
+  {
+   "unit": 16,
+   "title": "المقاومة"
+  },
+  {
+   "unit": 17,
+   "title": "مرجع"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 11,
+   "lesson": 1,
+   "title": "١١-١ الطاقة التي نستخدمها",
+   "pdfpage": 17
+  },
+  {
+   "unit": 11,
+   "lesson": 2,
+   "title": "١١-٢ الشمس كمصدر للطاقة",
+   "pdfpage": 25
+  },
+  {
+   "unit": 11,
+   "lesson": 3,
+   "title": "١١-٣ الكفاءة",
+   "pdfpage": 26
+  },
+  {
+   "unit": 12,
+   "lesson": 1,
+   "title": "١٢-١ انعكاس الضوء",
+   "pdfpage": 32
+  },
+  {
+   "unit": 13,
+   "lesson": 1,
+   "title": "١٣-١ انكسار الضوء",
+   "pdfpage": 39
+  },
+  {
+   "unit": 13,
+   "lesson": 2,
+   "title": "١٣-٢ الانعكاس الداخلي الكلي",
+   "pdfpage": 44
+  },
+  {
+   "unit": 14,
+   "lesson": 1,
+   "title": "١٤-١ العدسات",
+   "pdfpage": 51
+  },
+  {
+   "unit": 15,
+   "lesson": 1,
+   "title": "١٥-١ التيار الكهربائي في الدوائر الكهربائية",
+   "pdfpage": 60
+  },
+  {
+   "unit": 15,
+   "lesson": 2,
+   "title": "١٥-٢ فرق الجهد والقوة الدافعة الكهربائية",
+   "pdfpage": 65
+  },
+  {
+   "unit": 15,
+   "lesson": 3,
+   "title": "١٥-٣ الكهرباء والطاقة",
+   "pdfpage": 66
+  },
+  {
+   "unit": 16,
+   "lesson": 1,
+   "title": "١٦-١ المقاومة الكهربائية",
+   "pdfpage": 72
+  },
+  {
+   "unit": 16,
+   "lesson": 2,
+   "title": "١٦-٢ المزيد عن المقاومة الكهربائية",
+   "pdfpage": 76
+  },
+  {
+   "unit": 17,
+   "lesson": 1,
+   "title": "مصطلحات علمية",
+   "pdfpage": 80
+  },
+  {
+   "unit": 17,
+   "lesson": 2,
+   "title": "ملحق",
+   "pdfpage": 82
+  }
+ ]
+}
