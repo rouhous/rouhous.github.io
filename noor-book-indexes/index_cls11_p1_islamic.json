@@ -1,0 +1,214 @@
+{
+  "book": "cls11_p1_islamic",
+  "name": "التربية الإسلامية - الصف الحادي عشر - الجزء الأول",
+  "grade": 11,
+  "subject": "islamic",
+  "part": 1,
+  "kind": "student",
+  "pages": 184,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf15-16. Offset pdfpage = printed + 4, checked at 6 footers (pdf20,24,100,125,142,176).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: قيمنا"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: من أحكام التلاوة (صفات الحروف)"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: عقيدتنا"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: أسوتنا الحسنة"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: عبادتنا"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: مجتمعنا المسلم"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "القيم وأهميتها",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "قيم حث عليها القرآن الكريم",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "ثواب الشاكر الصابر",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "من القيم الروحية",
+      "pdfpage": 34
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "من القيم الشخصية",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "صفات الحروف",
+      "pdfpage": 50
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "الهمس والجهر",
+      "pdfpage": 54
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الشدة والرخاوة",
+      "pdfpage": 58
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الاستعلاء والإطباق وما يضادهما",
+      "pdfpage": 63
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "أدلة وجود الله تعالى",
+      "pdfpage": 72
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "من دلائل وحدانية الله تعالى",
+      "pdfpage": 79
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "أسماء الله الحسنى",
+      "pdfpage": 85
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "صفات الله تعالى",
+      "pdfpage": 90
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "حب الله وتعظيمه",
+      "pdfpage": 96
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "السراج المنير",
+      "pdfpage": 104
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "الرسول ﷺ الداعية",
+      "pdfpage": 109
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "الرسول ﷺ المربي",
+      "pdfpage": 114
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الرسول ﷺ الإنسان",
+      "pdfpage": 118
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "حق الرسول ﷺ على أمته",
+      "pdfpage": 123
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "العبادة في الإسلام",
+      "pdfpage": 132
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "مكانة الصلاة في الإسلام",
+      "pdfpage": 136
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "فضل المحافظة على الصلاة",
+      "pdfpage": 141
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "من أحكام الإمامة في الصلاة",
+      "pdfpage": 144
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "من أحكام الصيام",
+      "pdfpage": 149
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "أسس بناء المجتمع المسلم",
+      "pdfpage": 158
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "أهداف المجتمع المسلم",
+      "pdfpage": 162
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "صفات المجتمع المسلم",
+      "pdfpage": 165
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "العلاقات بين أفراد المجتمع المسلم",
+      "pdfpage": 170
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "آفات تهدد المجتمع المسلم",
+      "pdfpage": 175
+    }
+  ]
+}
