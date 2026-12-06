@@ -1,7 +1,7 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-06",
- "count": 26,
+ "count": 27,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -13,6 +13,17 @@
    "readable": true,
    "lessons": 9,
    "file": "index_Gold_Gxperience_Oman_StudentBook_9A.json"
+  },
+  {
+   "id": "Gold_Gxperience_Oman_WorkBook_9A",
+   "grade": 9,
+   "subject": "english",
+   "part": 1,
+   "kind": "workbook",
+   "pages": 42,
+   "readable": false,
+   "lessons": 4,
+   "file": "index_Gold_Gxperience_Oman_WorkBook_9A.json"
   },
   {
    "id": "cls8_Arabic_P1",
