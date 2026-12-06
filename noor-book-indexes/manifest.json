@@ -1,7 +1,7 @@
 {
-  "version": 50,
+  "version": 51,
   "updated": "2026-12-06",
-  "count": 70,
+  "count": 71,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -739,6 +739,17 @@
       "readable": false,
       "lessons": 24,
       "file": "index_Islamic_g10p2.json"
+    },
+    {
+      "id": "cls10_Skills",
+      "grade": 10,
+      "subject": "skills",
+      "part": 1,
+      "kind": "activity",
+      "pages": 106,
+      "readable": false,
+      "lessons": 9,
+      "file": "index_cls10_Skills.json"
     },
     {
       "id": "lugati_jamila_g10p2_Classical",
