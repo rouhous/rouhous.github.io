@@ -1,0 +1,166 @@
+{
+ "book": "cls9_Phys_P2_Act",
+ "name": "الفيزياء - كتاب النشاط - الصف التاسع - الفصل الدراسي الثاني",
+ "grade": 9,
+ "subject": "physics",
+ "part": 2,
+ "kind": "activity",
+ "pages": 59,
+ "readable": false,
+ "source": "ministry",
+ "note": "Arabic text layer without unicode mapping (unusable); indexed visually. Contents pdf13. Offset printed->pdf = +2 verified at 3 anchors (pdf18=printed16 ex 11-1, pdf50=printed48 ex 16-3, pdf54=printed52 ws 16-2). Units 11-16 exercises + worksheets.",
+ "units": [
+  {
+   "unit": 11,
+   "title": "مصادر الطاقة"
+  },
+  {
+   "unit": 12,
+   "title": "انعكاس الضوء"
+  },
+  {
+   "unit": 13,
+   "title": "انكسار الضوء"
+  },
+  {
+   "unit": 14,
+   "title": "العدسات المحدبة الرقيقة"
+  },
+  {
+   "unit": 15,
+   "title": "التيار وفرق الجهد والقوة الدافعة الكهربائية"
+  },
+  {
+   "unit": 16,
+   "title": "المقاومة"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 11,
+   "lesson": 1,
+   "title": "تمرين ١١-١ مصادر الطاقة المتجددة وغير المتجددة",
+   "pdfpage": 18
+  },
+  {
+   "unit": 11,
+   "lesson": 2,
+   "title": "تمرين ١١-٢ مصادر الطاقة من أجل الكهرباء",
+   "pdfpage": 19
+  },
+  {
+   "unit": 11,
+   "lesson": 3,
+   "title": "تمرين ١١-٣ الطاقة من الشمس",
+   "pdfpage": 20
+  },
+  {
+   "unit": 11,
+   "lesson": 4,
+   "title": "تمرين ١١-٤ الكفاءة",
+   "pdfpage": 21
+  },
+  {
+   "unit": 11,
+   "lesson": 5,
+   "title": "ورقة العمل ١١-١ الخلايا الشمسية",
+   "pdfpage": 24
+  },
+  {
+   "unit": 11,
+   "lesson": 6,
+   "title": "ورقة العمل ١١-٢ مصادر الطاقة المتجددة وغير المتجددة",
+   "pdfpage": 26
+  },
+  {
+   "unit": 11,
+   "lesson": 7,
+   "title": "ورقة العمل ١١-٣ طاقة المستقبل",
+   "pdfpage": 28
+  },
+  {
+   "unit": 12,
+   "lesson": 1,
+   "title": "تمرين ١٢-١ عند الانعكاس",
+   "pdfpage": 30
+  },
+  {
+   "unit": 13,
+   "lesson": 1,
+   "title": "تمرين ١٣-١ انكسار الضوء",
+   "pdfpage": 32
+  },
+  {
+   "unit": 13,
+   "lesson": 2,
+   "title": "تمرين ١٣-٢ التغير في سرعة الضوء",
+   "pdfpage": 33
+  },
+  {
+   "unit": 13,
+   "lesson": 3,
+   "title": "تمرين ١٣-٣ مرآة مثالية",
+   "pdfpage": 35
+  },
+  {
+   "unit": 13,
+   "lesson": 4,
+   "title": "ورقة العمل ١٣-١ مخططات الأشعة",
+   "pdfpage": 37
+  },
+  {
+   "unit": 14,
+   "lesson": 1,
+   "title": "تمرين ١٤-١ صورة في العدسة",
+   "pdfpage": 38
+  },
+  {
+   "unit": 15,
+   "lesson": 1,
+   "title": "تمرين ١٥-١ شدة التيار الكهربائي والشحنة الكهربائية",
+   "pdfpage": 41
+  },
+  {
+   "unit": 15,
+   "lesson": 2,
+   "title": "تمرين ١٥-٢ قياس شدة التيار الكهربائي والجهد",
+   "pdfpage": 43
+  },
+  {
+   "unit": 15,
+   "lesson": 3,
+   "title": "تمرين ١٥-٣ الطاقة والقدرة الكهربائية",
+   "pdfpage": 44
+  },
+  {
+   "unit": 16,
+   "lesson": 1,
+   "title": "تمرين ١٦-١ المقاومة الكهربائية",
+   "pdfpage": 46
+  },
+  {
+   "unit": 16,
+   "lesson": 2,
+   "title": "تمرين ١٦-٢ خاصية (التيار-الجهد)",
+   "pdfpage": 48
+  },
+  {
+   "unit": 16,
+   "lesson": 3,
+   "title": "تمرين ١٦-٣ المقاومة والقدرة في الدوائر الكهربائية",
+   "pdfpage": 50
+  },
+  {
+   "unit": 16,
+   "lesson": 4,
+   "title": "ورقة العمل ١٦-١ المقاومة الكهربائية",
+   "pdfpage": 52
+  },
+  {
+   "unit": 16,
+   "lesson": 5,
+   "title": "ورقة العمل ١٦-٢ مقاومة سلك",
+   "pdfpage": 54
+  }
+ ]
+}

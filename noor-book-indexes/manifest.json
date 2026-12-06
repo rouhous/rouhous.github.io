@@ -1,7 +1,7 @@
 {
- "version": 20,
+ "version": 21,
  "updated": "2026-12-06",
- "count": 40,
+ "count": 41,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -321,6 +321,17 @@
    "readable": true,
    "lessons": 29,
    "file": "index_cls9_Math_Student_S2_book.json"
+  },
+  {
+   "id": "cls9_Phys_P2_Act",
+   "grade": 9,
+   "subject": "physics",
+   "part": 2,
+   "kind": "activity",
+   "pages": 59,
+   "readable": false,
+   "lessons": 21,
+   "file": "index_cls9_Phys_P2_Act.json"
   },
   {
    "id": "cls9_Phys_P2_Student",
