@@ -1,0 +1,110 @@
+{
+  "book": "cls10_Chem_SB_P2",
+  "name": "الكيمياء - كتاب الطالب - الصف العاشر - الفصل الدراسي الثاني",
+  "grade": 10,
+  "subject": "chemistry",
+  "part": 2,
+  "kind": "student",
+  "pages": 110,
+  "readable": true,
+  "source": "ministry",
+  "note": "Cambridge-Oman edition. Contents pdf12. Offset pdfpage = printed + 0 in the body (verified at 17 footer anchors, pdf17=17 ... pdf100=100). Units continue numbering from part 1 (5-8).",
+  "units": [
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: الهالوجينات وتدرّج خصائص المجموعة"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: الكيمياء الكهربائية"
+    },
+    {
+      "unit": 7,
+      "title": "الوحدة السابعة: تطبيقات الكيمياء العضوية"
+    },
+    {
+      "unit": 8,
+      "title": "الوحدة الثامنة: الطاقة الكيميائية والاتزان"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "5-1 التدرُّج في خصائص مجموعات الجدول الدوري",
+      "pdfpage": 15
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "5-2 الهالوجينات (عناصر المجموعة VII)",
+      "pdfpage": 17
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "6-1 تفاعُلات الأكسدة والاختزال",
+      "pdfpage": 25
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "6-2 التحليل الكهربائي",
+      "pdfpage": 30
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "6-3 تطبيقات على التحليل الكهربائي",
+      "pdfpage": 41
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "7-1 الكحولات",
+      "pdfpage": 50
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "7-2 البوليمرات",
+      "pdfpage": 57
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "8-1 تغيّرات الطاقة في التفاعُلات الماصّة والطاردة للحرارة",
+      "pdfpage": 68
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "8-2 التفاعُلات المنعكسة والاتزان الديناميكي",
+      "pdfpage": 77
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "8-3 العمليات الصناعية",
+      "pdfpage": 83
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "مصطلحات علمية",
+      "pdfpage": 98
+    },
+    {
+      "unit": 8,
+      "lesson": 5,
+      "title": "ملحق",
+      "pdfpage": 100
+    },
+    {
+      "unit": 8,
+      "lesson": 6,
+      "title": "الجدول الدوري",
+      "pdfpage": 102
+    }
+  ]
+}
