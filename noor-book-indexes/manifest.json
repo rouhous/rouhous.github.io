@@ -1,7 +1,7 @@
 {
-  "version": 47,
+  "version": 48,
   "updated": "2026-12-06",
-  "count": 67,
+  "count": 68,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -695,6 +695,17 @@
       "readable": true,
       "lessons": 37,
       "file": "index_cls10_Phys_AB_P1.json"
+    },
+    {
+      "id": "cls10_Physics_Nshat_P2",
+      "grade": 10,
+      "subject": "physics",
+      "part": 2,
+      "kind": "activity",
+      "pages": 54,
+      "readable": true,
+      "lessons": 20,
+      "file": "index_cls10_Physics_Nshat_P2.json"
     },
     {
       "id": "Islamic_g10p1_Classical",
