@@ -1,0 +1,222 @@
+{
+ "book": "cls9_MathSkills_P2",
+ "name": "الرياضيات (كتاب النشاط) - الصف التاسع - الفصل الثاني",
+ "grade": 9,
+ "subject": "math",
+ "part": 2,
+ "kind": "activity",
+ "pages": 154,
+ "readable": false,
+ "source": "ministry",
+ "note": "Image-only (garbage text layer). TOC pdf12-13 (printed xi-xii). Offset printed->pdf = +1 verified at 4 anchors (pdf16=printed15 unit10 opener, pdf62=printed61, pdf64=printed63 unit13 opener, pdf133=printed132). Units 10-17 mirroring S2 student book; exercise pages.",
+ "units": [
+  {
+   "unit": 10,
+   "title": "النسب المئوية والنسبة والتناسب"
+  },
+  {
+   "unit": 11,
+   "title": "التحليل وحل المعادلات التربيعية"
+  },
+  {
+   "unit": 12,
+   "title": "التطابق والتشابه"
+  },
+  {
+   "unit": 13,
+   "title": "الزمن والمعدلات"
+  },
+  {
+   "unit": 14,
+   "title": "التمثيل البياني للدوال"
+  },
+  {
+   "unit": 15,
+   "title": "النمو الأسي والاضمحلال الأسي"
+  },
+  {
+   "unit": 16,
+   "title": "المساحة والحجم"
+  },
+  {
+   "unit": 17,
+   "title": "النقود"
+  }
+ ],
+ "lessons": [
+  {
+   "unit": 10,
+   "lesson": 1,
+   "title": "النسب المئوية",
+   "pdfpage": 16
+  },
+  {
+   "unit": 10,
+   "lesson": 2,
+   "title": "التعامل مع النسبة",
+   "pdfpage": 21
+  },
+  {
+   "unit": 10,
+   "lesson": 3,
+   "title": "النسبة ومقياس الرسم",
+   "pdfpage": 24
+  },
+  {
+   "unit": 10,
+   "lesson": 4,
+   "title": "التناسب",
+   "pdfpage": 27
+  },
+  {
+   "unit": 10,
+   "lesson": 5,
+   "title": "زيادة أو نقصان الكمية بنسبة معطاة",
+   "pdfpage": 31
+  },
+  {
+   "unit": 11,
+   "lesson": 1,
+   "title": "فك أكثر من مجموعتي أقواس",
+   "pdfpage": 35
+  },
+  {
+   "unit": 11,
+   "lesson": 2,
+   "title": "تحليل العبارات الجبرية إلى عوامل",
+   "pdfpage": 37
+  },
+  {
+   "unit": 11,
+   "lesson": 3,
+   "title": "حل المعادلات التربيعية",
+   "pdfpage": 42
+  },
+  {
+   "unit": 11,
+   "lesson": 4,
+   "title": "مسائل تطبيقية على حل المعادلات التربيعية",
+   "pdfpage": 44
+  },
+  {
+   "unit": 12,
+   "lesson": 1,
+   "title": "التطابق",
+   "pdfpage": 49
+  },
+  {
+   "unit": 12,
+   "lesson": 2,
+   "title": "التشابه",
+   "pdfpage": 53
+  },
+  {
+   "unit": 12,
+   "lesson": 3,
+   "title": "تطبيقات على التشابه",
+   "pdfpage": 58
+  },
+  {
+   "unit": 13,
+   "lesson": 1,
+   "title": "الزمن",
+   "pdfpage": 64
+  },
+  {
+   "unit": 13,
+   "lesson": 2,
+   "title": "المعدلات",
+   "pdfpage": 69
+  },
+  {
+   "unit": 14,
+   "lesson": 1,
+   "title": "التمثيل البياني للدوال التربيعية",
+   "pdfpage": 73
+  },
+  {
+   "unit": 14,
+   "lesson": 2,
+   "title": "رسم التمثيل البياني للدوال التي تأتي في صورة ص = أ/س",
+   "pdfpage": 78
+  },
+  {
+   "unit": 14,
+   "lesson": 3,
+   "title": "حل المعادلات التربيعية بيانيا",
+   "pdfpage": 83
+  },
+  {
+   "unit": 14,
+   "lesson": 4,
+   "title": "استخدام التمثيلات البيانية للدوال لحل معادلات خطية ومعادلات غير خطية آنيا",
+   "pdfpage": 86
+  },
+  {
+   "unit": 14,
+   "lesson": 5,
+   "title": "المزيد من التمثيلات البيانية غير الخطية",
+   "pdfpage": 92
+  },
+  {
+   "unit": 15,
+   "lesson": 1,
+   "title": "فهم النمو الأسي والاضمحلال الأسي",
+   "pdfpage": 102
+  },
+  {
+   "unit": 15,
+   "lesson": 2,
+   "title": "التمثيلات البيانية للنمو الأسي والاضمحلال الأسي",
+   "pdfpage": 104
+  },
+  {
+   "unit": 15,
+   "lesson": 3,
+   "title": "تطبيقات حياتية على النمو الأسي والاضمحلال الأسي",
+   "pdfpage": 109
+  },
+  {
+   "unit": 16,
+   "lesson": 1,
+   "title": "محيط ومساحة الأشكال ثنائية الأبعاد",
+   "pdfpage": 113
+  },
+  {
+   "unit": 16,
+   "lesson": 2,
+   "title": "محيط الدائرة ومساحتها",
+   "pdfpage": 118
+  },
+  {
+   "unit": 16,
+   "lesson": 3,
+   "title": "مساحة الأشكال ثلاثية الأبعاد وحجمها",
+   "pdfpage": 124
+  },
+  {
+   "unit": 17,
+   "lesson": 1,
+   "title": "سعر الصرف",
+   "pdfpage": 135
+  },
+  {
+   "unit": 17,
+   "lesson": 2,
+   "title": "المكسب",
+   "pdfpage": 137
+  },
+  {
+   "unit": 17,
+   "lesson": 3,
+   "title": "اقتراض النقود واستثمارها",
+   "pdfpage": 138
+  },
+  {
+   "unit": 17,
+   "lesson": 4,
+   "title": "البيع والشراء",
+   "pdfpage": 143
+  }
+ ]
+}
