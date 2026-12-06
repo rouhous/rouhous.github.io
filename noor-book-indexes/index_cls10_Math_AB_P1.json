@@ -1,0 +1,204 @@
+{
+  "book": "cls10_Math_AB_P1",
+  "name": "الرياضيات - كتاب النشاط - الصف العاشر - الفصل الدراسي الأول",
+  "grade": 10,
+  "subject": "math",
+  "part": 1,
+  "kind": "activity",
+  "pages": 108,
+  "readable": false,
+  "source": "ministry",
+  "note": "Activity book (Cambridge-Oman). Contents pdf8 (roman xi). NEGATIVE offset: pdfpage = printed - 5, verified at 7 anchors (pdf10=p15, 11=16, 12=17, 30=35, 60=65, 80=85, 100=105). Unit-final entries are 'تمارين متنوعة' pages. Text layer exists but is visual-order.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: استخدام التمثيلات البيانية"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: جمع البيانات وتمثيلها"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: المعالجة الجبرية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: الدوائر"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الخامسة: المقاييس الإحصائية والانتشار"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة السادسة: التناسب"
+    },
+    {
+      "unit": 7,
+      "title": "الوحدة السابعة: المزيد من التمثيلات الإحصائية"
+    },
+    {
+      "unit": 8,
+      "title": "الوحدة الثامنة: الدوال"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 التمثيلات البيانية للتحويل",
+      "pdfpage": 10
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-2 تمثيل المناطق في المستوى الإحداثي",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-3 البرمجة الخطية",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1-4 الميل",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "1-5 التمثيلات البيانية للحركة",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "تمارين متنوعة",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1 جمع البيانات وتصنيفها",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-2 تنظيم البيانات",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2-3 استخدام الجداول لعرض البيانات",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "تمارين متنوعة",
+      "pdfpage": 44
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1 الكسور الجبرية",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "تمارين متنوعة",
+      "pdfpage": 52
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4-1 خصائص التماثل في الدائرة",
+      "pdfpage": 53
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4-2 العلاقات بين الزوايا في الدائرة",
+      "pdfpage": 55
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "تمارين متنوعة",
+      "pdfpage": 60
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "5-1 المقاييس الإحصائية",
+      "pdfpage": 62
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "5-2 الجداول التكرارية",
+      "pdfpage": 68
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "5-3 المئينات والربيعات والمخطط الصندوقي",
+      "pdfpage": 74
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "تمارين متنوعة",
+      "pdfpage": 78
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "6-1 التناسب الطردي والتناسب العكسي في الحدود الجبرية",
+      "pdfpage": 82
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "7-1 بيانات بمتغيرين",
+      "pdfpage": 85
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "7-2 المدرج التكراري",
+      "pdfpage": 90
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "7-3 التكرار التراكمي",
+      "pdfpage": 94
+    },
+    {
+      "unit": 7,
+      "lesson": 4,
+      "title": "تمارين متنوعة",
+      "pdfpage": 96
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "8-1 الدوال وصيغة الدالة",
+      "pdfpage": 101
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "تمارين متنوعة",
+      "pdfpage": 105
+    }
+  ]
+}
