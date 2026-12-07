@@ -1,0 +1,196 @@
+{
+  "book": "cls12_Insights3_SB",
+  "name": "English Insights 3 Student Book (Grade 12)",
+  "grade": 12,
+  "subject": "english",
+  "part": 1,
+  "kind": "student",
+  "pages": 162,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +6 verified at 5 footer anchors. Unit-level only; lesson letters 1A-1E etc. not indexed.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Starter"
+    },
+    {
+      "unit": 2,
+      "title": "Units 1-2"
+    },
+    {
+      "unit": 3,
+      "title": "Units 3-4"
+    },
+    {
+      "unit": 4,
+      "title": "Units 5-6"
+    },
+    {
+      "unit": 5,
+      "title": "Units 7-8"
+    },
+    {
+      "unit": 6,
+      "title": "Back matter"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Starter unit",
+      "pdfpage": 10
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 1 The arts",
+      "pdfpage": 11
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Unit 2 Doing the right thing",
+      "pdfpage": 25
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "True story: The rise of China",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "Grammar consolidation Units 1 and 2",
+      "pdfpage": 39
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Review Units 1 and 2",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 3 Living in a changing world",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Unit 4 Higher education",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "True story: Universities old and new",
+      "pdfpage": 68
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "Grammar consolidation Units 3 and 4",
+      "pdfpage": 71
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "Review Units 3 and 4",
+      "pdfpage": 73
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Unit 5 Important events",
+      "pdfpage": 75
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Unit 6 Get to work",
+      "pdfpage": 89
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "True story: Celebrations and customs",
+      "pdfpage": 100
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Grammar consolidation Units 5 and 6",
+      "pdfpage": 103
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Review Units 5 and 6",
+      "pdfpage": 105
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Unit 7 The economy",
+      "pdfpage": 107
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Unit 8 Crossing borders",
+      "pdfpage": 121
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "True story: Making a difference",
+      "pdfpage": 132
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "Grammar consolidation Units 7 and 8",
+      "pdfpage": 135
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Review Units 7 and 8",
+      "pdfpage": 137
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "Communication activities",
+      "pdfpage": 139
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "Working with words",
+      "pdfpage": 143
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "Grammar GPS",
+      "pdfpage": 151
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "Irregular verbs",
+      "pdfpage": 159
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "Pronunciation guide",
+      "pdfpage": 160
+    }
+  ]
+}
