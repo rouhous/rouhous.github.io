@@ -1,0 +1,164 @@
+{
+  "book": "cls5_Islamic_P1",
+  "name": "التربية الإسلامية للصف الخامس - الجزء الأول",
+  "grade": 5,
+  "subject": "islamic",
+  "part": 1,
+  "kind": "student",
+  "pages": 164,
+  "readable": false,
+  "source": "ministry",
+  "note": "Offset +2 at 12 footer anchors. Unit titles ordinal (not printed in contents).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "التلاوة والحفظ"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الأولى"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثانية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثالثة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التلاوة والحفظ",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "أجود تلاوتي",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "آية الكرسي",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "فضل العلم",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الإيمان بالله تعالى",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "أقوال الصلاة",
+      "pdfpage": 47
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "دعوة الرسول ﷺ أهل الطائف",
+      "pdfpage": 52
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "من آداب طالب العلم",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "من أحكام الميم الساكنة: الإدغام",
+      "pdfpage": 62
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "سورة المرسلات (20-28)",
+      "pdfpage": 66
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "فضل الصلاة",
+      "pdfpage": 70
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "الله تعالى الهادي",
+      "pdfpage": 74
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "أفعال الصلاة",
+      "pdfpage": 78
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "الإسراء والمعراج",
+      "pdfpage": 83
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "الثقة بالنفس",
+      "pdfpage": 88
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "من أحكام الميم الساكنة: الإخفاء",
+      "pdfpage": 94
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "سورة الإسراء (78-82)",
+      "pdfpage": 98
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "أجتنب أمراض القلوب",
+      "pdfpage": 103
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "صفات الرسل",
+      "pdfpage": 109
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "صلاتي في سفري",
+      "pdfpage": 114
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "أسماء بنت أبي بكر",
+      "pdfpage": 121
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "ابتسامتي صدقة",
+      "pdfpage": 125
+    }
+  ]
+}
