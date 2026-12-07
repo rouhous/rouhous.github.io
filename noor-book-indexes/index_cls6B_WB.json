@@ -1,0 +1,92 @@
+{
+  "book": "cls6B_WB",
+  "name": "Team Together 6B Activity Book - Grade 6",
+  "grade": "6",
+  "subject": "English",
+  "part": "2",
+  "kind": "activity",
+  "pages": 74,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +1, unit level",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 4 Happy homes"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 5 Favourite clothes"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 6 Adventures"
+    },
+    {
+      "unit": 4,
+      "title": "Reference"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Unit 4: Happy homes",
+      "pdfpage": 9
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 5: Favourite clothes",
+      "pdfpage": 25
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 6: Adventures",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "WOW! Learning Club 2",
+      "pdfpage": 57
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Grammar practice",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Word list",
+      "pdfpage": 62
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "Writing models",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Irregular verbs",
+      "pdfpage": 67
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Progress path",
+      "pdfpage": 69
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "Dictation",
+      "pdfpage": 71
+    }
+  ]
+}
