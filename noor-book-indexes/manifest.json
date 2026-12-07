@@ -1,7 +1,7 @@
 {
-  "version": 67,
+  "version": 68,
   "updated": "2026-12-06",
-  "count": 87,
+  "count": 88,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -959,6 +959,17 @@
       "readable": true,
       "lessons": 20,
       "file": "index_cls11_ChemCB_P2.json"
+    },
+    {
+      "id": "cls11_ChemWB_P2",
+      "grade": 11,
+      "subject": "chemistry",
+      "part": 2,
+      "kind": "workbook",
+      "pages": 122,
+      "readable": true,
+      "lessons": 28,
+      "file": "index_cls11_ChemWB_P2.json"
     }
   ]
 }
