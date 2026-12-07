@@ -1,0 +1,126 @@
+{
+  "book": "cls6_cb_6A",
+  "name": "Team Together 6A Class Book - Grade 6",
+  "grade": "6",
+  "subject": "English",
+  "part": "1",
+  "kind": "student",
+  "pages": 112,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +2, unit level (contents)",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Welcome"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 1 Free-time fun"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 2 Technology"
+    },
+    {
+      "unit": 4,
+      "title": "Unit 3 Places"
+    },
+    {
+      "unit": 5,
+      "title": "Reference"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Welcome: The WOW! Team",
+      "pdfpage": 12
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 1: Free-time fun",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Unit 1 graded readers",
+      "pdfpage": 34
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 2: Technology",
+      "pdfpage": 42
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Unit 2 graded readers",
+      "pdfpage": 60
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Unit 3: Places",
+      "pdfpage": 68
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Unit 3 graded readers",
+      "pdfpage": 86
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "WOW! Learning Club 1 (Science: How can we classify living things?)",
+      "pdfpage": 94
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Science: How can we classify...",
+      "pdfpage": 96
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Fun corners",
+      "pdfpage": 98
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Grammar reference",
+      "pdfpage": 101
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "How to write... and English in action reference",
+      "pdfpage": 102
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "Get ready for...",
+      "pdfpage": 103
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Progress path",
+      "pdfpage": 104
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "Word list",
+      "pdfpage": 106
+    }
+  ]
+}
