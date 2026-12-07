@@ -1,7 +1,7 @@
 {
-  "version": 76,
+  "version": 77,
   "updated": "2026-12-06",
-  "count": 96,
+  "count": 97,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1058,6 +1058,17 @@
       "readable": true,
       "lessons": 17,
       "file": "index_cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book.json"
+    },
+    {
+      "id": "cls11_MathBasicStd_P1",
+      "grade": 11,
+      "subject": "math",
+      "part": 1,
+      "kind": "student",
+      "pages": 196,
+      "readable": true,
+      "lessons": 30,
+      "file": "index_cls11_MathBasicStd_P1.json"
     }
   ]
 }
