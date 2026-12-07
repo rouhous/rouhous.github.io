@@ -1,0 +1,152 @@
+{
+  "book": "cls11_ChemCB_P2",
+  "name": "Chemistry Student Book Grade 11 Semester 2",
+  "grade": 11,
+  "subject": "chemistry",
+  "part": 2,
+  "kind": "student",
+  "pages": 162,
+  "readable": true,
+  "source": "ministry",
+  "note": "Units numbered 6-9 (continues from semester 1). Offset +2.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الدورية في خصائص العناصر"
+    },
+    {
+      "unit": 2,
+      "title": "التغيرات في المحتوى الحراري"
+    },
+    {
+      "unit": 3,
+      "title": "مبادئ الكيمياء العضوية"
+    },
+    {
+      "unit": 4,
+      "title": "الهيدروكربونات والهالوجينوألكانات"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "6-1 دورية الخصائص الفيزيائية",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "6-2 دورية الخصائص الكيميائية",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "6-3 أكاسيد عناصر الدورة الثالثة",
+      "pdfpage": 32
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "6-4 كلوريدات عناصر الدورة الثالثة",
+      "pdfpage": 37
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "6-5 التنبؤ بخصائص العناصر واستنتاج موقع عنصر ما في الجدول الدوري",
+      "pdfpage": 39
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "7-1 التغير في المحتوى الحراري (ΔH)",
+      "pdfpage": 49
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "7-2 التغيرات في المحتوى الحراري القياسية",
+      "pdfpage": 52
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "7-3 قياس التغيرات في المحتوى الحراري",
+      "pdfpage": 55
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "7-4 قانون هس",
+      "pdfpage": 58
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "7-5 طاقات الروابط والتغيرات في المحتوى الحراري",
+      "pdfpage": 65
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "8-1 تمثيل الجزيئات العضوية",
+      "pdfpage": 80
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "8-2 تسمية المركبات العضوية",
+      "pdfpage": 83
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "8-3 الترابط في الجزيئات العضوية",
+      "pdfpage": 92
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "8-4 التشاكل في المركبات العضوية",
+      "pdfpage": 95
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "8-5 أنواع تفاعلات المركبات العضوية وآلية حدوثها",
+      "pdfpage": 104
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "9-1 الألكانات وتفاعلاتها",
+      "pdfpage": 121
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "9-2 الألكينات وتفاعلاتها",
+      "pdfpage": 128
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "9-3 الهالوجينوألكانات",
+      "pdfpage": 138
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "المصطلحات العلمية",
+      "pdfpage": 154
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "الجدول الدوري للعناصر",
+      "pdfpage": 157
+    }
+  ]
+}
