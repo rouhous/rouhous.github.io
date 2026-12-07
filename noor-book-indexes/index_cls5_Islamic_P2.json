@@ -1,0 +1,204 @@
+{
+  "book": "cls5_Islamic_P2",
+  "name": "التربية الإسلامية للصف الخامس - الجزء الثاني",
+  "grade": 5,
+  "subject": "islamic",
+  "part": 2,
+  "kind": "student",
+  "pages": 156,
+  "readable": false,
+  "source": "ministry",
+  "note": "Offset +1 at 12 footer anchors. Unit titles ordinal. Unit1 lesson 'سجود الشكر' read from contents image (sub-title uncertain).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "التلاوة والحفظ"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الأولى"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثانية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثالثة"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الرابعة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التلاوة والحفظ",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "القلقلة (1)",
+      "pdfpage": 25
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "سورة لقمان (19-17)",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "أحب العمل إلى الله تعالى",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "بديع خلق الله تعالى في النبات",
+      "pdfpage": 43
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "سجود الشكر",
+      "pdfpage": 48
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "بيعة العقبة الأولى",
+      "pdfpage": 52
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "آداب الحوار",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "القلقلة (2)",
+      "pdfpage": 63
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "سورة الإنسان (23-31)",
+      "pdfpage": 67
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "معاملة العاملين",
+      "pdfpage": 72
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "بديع خلق الله تعالى في الحيوان",
+      "pdfpage": 77
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "سجود التلاوة",
+      "pdfpage": 82
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "مصعب بن عمير",
+      "pdfpage": 86
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "زيارة المريض",
+      "pdfpage": 90
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "القلقلة (3)",
+      "pdfpage": 97
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "سورة ص (41-44)",
+      "pdfpage": 100
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "مساجد مقدسة",
+      "pdfpage": 104
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الله تعالى السلام",
+      "pdfpage": 108
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "من أحكام صلاة الجماعة",
+      "pdfpage": 112
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "بيعة العقبة الثانية",
+      "pdfpage": 116
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "التهنئة",
+      "pdfpage": 120
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "سورة القيامة (1-19)",
+      "pdfpage": 125
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "التناجي المنهي عنه",
+      "pdfpage": 130
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "الإحسان",
+      "pdfpage": 135
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "الزكاة",
+      "pdfpage": 139
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "الاستعداد للهجرة إلى يثرب",
+      "pdfpage": 144
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "أذكر الله تعالى",
+      "pdfpage": 149
+    }
+  ]
+}
