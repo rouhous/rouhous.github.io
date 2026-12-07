@@ -1,0 +1,258 @@
+{
+  "book": "cls11_MathAdvanceStd_P2",
+  "name": "Advanced Mathematics Student Book Grade 11 Semester 2",
+  "grade": 11,
+  "subject": "math",
+  "part": 2,
+  "kind": "student",
+  "pages": 174,
+  "readable": true,
+  "source": "ministry",
+  "note": "Advanced track, units 7-11. Printed number = pdf page minus 2 (offset +2); verified on anchors.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "المزيد من الدوال"
+    },
+    {
+      "unit": 2,
+      "title": "التباديل والتوافيق"
+    },
+    {
+      "unit": 3,
+      "title": "التوزيع الاحتمالي"
+    },
+    {
+      "unit": 4,
+      "title": "توزيع ذي الحدين والتوزيع الهندسي"
+    },
+    {
+      "unit": 5,
+      "title": "الهندسة ثلاثية الأبعاد"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "7-1 دالة المطلق",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "7-2 دالة الصحيح",
+      "pdfpage": 31
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "7-3 الدالة اللوغاريتمية",
+      "pdfpage": 36
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "7-3 أ اللوغاريتم للأساس أ",
+      "pdfpage": 37
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "7-3 ب قوانين اللوغاريتمات",
+      "pdfpage": 40
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "7-3 ج اللوغاريتم الاعتيادي (اللوغاريتم للأساس 10)",
+      "pdfpage": 43
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "7-3 د اللوغاريتم الطبيعي (اللوغاريتم للأساس هـ)",
+      "pdfpage": 46
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "7-4 حل المعادلات الأسية",
+      "pdfpage": 48
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "7-5 حل المعادلات اللوغاريتمية",
+      "pdfpage": 51
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "تمارين مراجعة نهاية الوحدة السابعة",
+      "pdfpage": 56
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "8-1 مضروب العدد",
+      "pdfpage": 59
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "8-2 التباديل",
+      "pdfpage": 62
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "8-2 أ تباديل ن من العناصر المختلفة",
+      "pdfpage": 62
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "8-2 ب تباديل ن عنصرا مع السماح بالتكرار",
+      "pdfpage": 64
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "8-2 ج تباديل ن من العناصر المختلفة بوجود القيود",
+      "pdfpage": 66
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "8-2 د تباديل ن من العناصر مأخوذة ر في كل مرة",
+      "pdfpage": 71
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "8-3 التوافيق",
+      "pdfpage": 75
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "8-4 نظرية ذات الحدين",
+      "pdfpage": 78
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "8-4 أ مثلث باسكال",
+      "pdfpage": 78
+    },
+    {
+      "unit": 2,
+      "lesson": 10,
+      "title": "8-4 ب مفكوك ذات الحدين",
+      "pdfpage": 81
+    },
+    {
+      "unit": 2,
+      "lesson": 11,
+      "title": "8-4 ج الحد العام في مفكوك ذات الحدين",
+      "pdfpage": 84
+    },
+    {
+      "unit": 2,
+      "lesson": 12,
+      "title": "تمارين مراجعة نهاية الوحدة الثامنة",
+      "pdfpage": 89
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "9-1 استخدام التباديل والتوافيق في الاحتمالات",
+      "pdfpage": 93
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "9-2 المتغير العشوائي المنفصل (المتقطع)",
+      "pdfpage": 97
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "9-3 القيمة المتوقعة والتباين للمتغير العشوائي المنفصل",
+      "pdfpage": 102
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "تمارين مراجعة نهاية الوحدة التاسعة",
+      "pdfpage": 108
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "10-1 توزيع ذي الحدين",
+      "pdfpage": 111
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "10-2 التوقع والتباين لتوزيع ذي الحدين",
+      "pdfpage": 116
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "10-3 التوزيع الهندسي",
+      "pdfpage": 119
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "10-4 التوقع للتوزيع الهندسي",
+      "pdfpage": 124
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "تمارين مراجعة نهاية الوحدة العاشرة",
+      "pdfpage": 129
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "11-1 النظام الإحداثي ثلاثي الأبعاد",
+      "pdfpage": 134
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "11-2 نقطة المنتصف والمسافة بين نقطتين في الفضاء",
+      "pdfpage": 146
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "11-3 الزوايا والمساحات في الفضاء",
+      "pdfpage": 153
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "11-4 المسلمات والنظريات",
+      "pdfpage": 160
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "تمارين مراجعة نهاية الوحدة الحادية عشرة",
+      "pdfpage": 167
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "مصطلحات علمية",
+      "pdfpage": 169
+    }
+  ]
+}

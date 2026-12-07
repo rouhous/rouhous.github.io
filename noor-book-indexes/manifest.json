@@ -1,7 +1,7 @@
 {
-  "version": 82,
+  "version": 83,
   "updated": "2026-12-06",
-  "count": 102,
+  "count": 103,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1124,6 +1124,17 @@
       "readable": true,
       "lessons": 38,
       "file": "index_cls11_MathAdvanceWB_P1.json"
+    },
+    {
+      "id": "cls11_MathAdvanceStd_P2",
+      "grade": 11,
+      "subject": "math",
+      "part": 2,
+      "kind": "student",
+      "pages": 174,
+      "readable": true,
+      "lessons": 37,
+      "file": "index_cls11_MathAdvanceStd_P2.json"
     }
   ]
 }
