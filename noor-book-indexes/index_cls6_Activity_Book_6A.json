@@ -1,0 +1,108 @@
+{
+  "book": "cls6_Activity_Book_6A",
+  "name": "Team Together 6A Activity Book - Grade 6",
+  "grade": "6",
+  "subject": "English",
+  "part": "1",
+  "kind": "activity",
+  "pages": 82,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +1, unit level (contents)",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Welcome"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 1 Free-time fun"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 2 Technology"
+    },
+    {
+      "unit": 4,
+      "title": "Unit 3 Places"
+    },
+    {
+      "unit": 5,
+      "title": "Reference"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Welcome: The WOW! Team",
+      "pdfpage": 9
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 1: Free-time fun",
+      "pdfpage": 11
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 2: Technology",
+      "pdfpage": 27
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Unit 3: Places",
+      "pdfpage": 43
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "WOW! Learning Club 1",
+      "pdfpage": 59
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Grammar practice",
+      "pdfpage": 61
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Word list",
+      "pdfpage": 64
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "Writing models",
+      "pdfpage": 66
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "Irregular verbs",
+      "pdfpage": 69
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Progress path",
+      "pdfpage": 71
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "Dictation",
+      "pdfpage": 73
+    },
+    {
+      "unit": 5,
+      "lesson": 7,
+      "title": "Graded readers activities",
+      "pdfpage": 75
+    }
+  ]
+}
