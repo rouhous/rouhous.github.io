@@ -1,7 +1,7 @@
 {
-  "version": 127,
+  "version": 128,
   "updated": "2026-12-06",
-  "count": 145,
+  "count": 146,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1597,6 +1597,17 @@
       "readable": true,
       "lessons": 18,
       "file": "index_cls12_Bio_P2.json"
+    },
+    {
+      "id": "cls12_BioWB_P2",
+      "grade": 12,
+      "subject": "biology",
+      "part": 2,
+      "kind": "workbook",
+      "pages": 226,
+      "readable": true,
+      "lessons": 30,
+      "file": "index_cls12_BioWB_P2.json"
     }
   ]
 }
