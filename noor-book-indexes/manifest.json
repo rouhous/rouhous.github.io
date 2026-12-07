@@ -1,7 +1,7 @@
 {
-  "version": 159,
+  "version": 160,
   "updated": "2026-12-06",
-  "count": 177,
+  "count": 178,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1949,6 +1949,17 @@
       "readable": false,
       "lessons": 28,
       "file": "index_cls6_IslamicP2.json"
+    },
+    {
+      "id": "cls6_Arabic_P1",
+      "grade": "6",
+      "subject": "اللغة العربية",
+      "part": "1",
+      "kind": "student",
+      "pages": 218,
+      "readable": true,
+      "lessons": 51,
+      "file": "index_cls6_Arabic_P1.json"
     }
   ]
 }
