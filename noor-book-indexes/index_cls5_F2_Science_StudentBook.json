@@ -1,0 +1,182 @@
+{
+  "book": "cls5_F2_Science_StudentBook",
+  "name": "العلوم الصف الخامس كتاب الطالب الفصل الثاني",
+  "grade": 5,
+  "subject": "science",
+  "part": 2,
+  "kind": "student",
+  "pages": 74,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf 12 (read as image). Offset +1 verified at 10 footer anchors pdf15-66. Units 4-6 (semester 2 numbering).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "4 الطريقة التي نرى بها الأشياء"
+    },
+    {
+      "unit": 2,
+      "title": "5 الظلال"
+    },
+    {
+      "unit": 3,
+      "title": "6 حركات الأرض"
+    },
+    {
+      "unit": 4,
+      "title": "ملاحق"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "4-1 انتقال الضوء من مصدر",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "4-2 المرايا",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "4-3 رؤية ما خلفك",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "4-4 ما الأسطح التي تعكس الضوء بشكل أفضل؟",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "4-5 تغير اتجاه الضوء",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "4-6 تحقق من تقدمك",
+      "pdfpage": 27
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "5-1 انتقال الضوء في خطوط مستقيمة",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "5-2 ما المواد التي تسمح بمرور الضوء؟",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "5-3 الصور الظلية ودمى الظل",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "5-4 ما الذي يؤثر على حجم الظل؟",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "5-5 استقصاء أطوال الظل",
+      "pdfpage": 37
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "5-6 قياس شدة الضوء",
+      "pdfpage": 39
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "5-7 العلماء والضوء",
+      "pdfpage": 41
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "5-8 تحقق من تقدمك",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "6-1 الشمس والأرض والقمر",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "6-2 هل تتحرك الشمس؟",
+      "pdfpage": 47
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "6-3 دوران الأرض حول محورها",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "6-4 شروق الشمس وغروبها",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "6-5 دوران الأرض حول الشمس",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "6-6 استكشاف النظام الشمسي",
+      "pdfpage": 55
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "6-7 استكشاف النجوم",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "6-8 تحقق من تقدمك",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "مهارات الاستقصاء العلمي",
+      "pdfpage": 61
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "قاموس المصطلحات",
+      "pdfpage": 65
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "قائمة رموز QR للمواد الإثرائية",
+      "pdfpage": 69
+    }
+  ]
+}
