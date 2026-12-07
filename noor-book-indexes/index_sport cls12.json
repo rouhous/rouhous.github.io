@@ -1,0 +1,180 @@
+{
+  "book": "sport cls12",
+  "name": "التربية الرياضية للصف الثاني عشر",
+  "grade": 12,
+  "subject": "pe",
+  "part": 1,
+  "kind": "student",
+  "pages": 122,
+  "readable": false,
+  "source": "ministry",
+  "note": "Offset +13 (pdf=printed+13) at 10 footer anchors. 8 units. Book id has a space.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "اللياقة البدنية"
+    },
+    {
+      "unit": 2,
+      "title": "مسابقات الميدان"
+    },
+    {
+      "unit": 3,
+      "title": "كرة القدم والتمرينات الفنية الإيقاعية"
+    },
+    {
+      "unit": 4,
+      "title": "التنظيم والإدارة في الرياضة المدرسية"
+    },
+    {
+      "unit": 5,
+      "title": "الكرة الطائرة"
+    },
+    {
+      "unit": 6,
+      "title": "كرة السلة"
+    },
+    {
+      "unit": 7,
+      "title": "كرة اليد"
+    },
+    {
+      "unit": 8,
+      "title": "الثقافة والوعي الصحي"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "مراجعة لعناصر اللياقة البدنية وتدريباتها",
+      "pdfpage": 14
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الجلد العضلي (تحمل القوة)",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "الجلد (التحمل) الدوري التنفسي",
+      "pdfpage": 21
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "دفع الجلة بطريقة الزحف",
+      "pdfpage": 26
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "تدريبات دفع الجلة",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "تنظيم وإدارة مسابقة دفع الجلة",
+      "pdfpage": 35
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "خطط اللعب في كرة القدم",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "طرق اللعب في كرة القدم",
+      "pdfpage": 48
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "التمرينات بالشريط مع الإيقاع الموسيقي",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "جملة حركية باستخدام الشريط مع الإيقاع الموسيقي",
+      "pdfpage": 60
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "تنظيم مسابقة الدوري من مرحلة واحدة",
+      "pdfpage": 63
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "تنظيم مسابقة الدوري من مرحلتين",
+      "pdfpage": 65
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "حائط الصد",
+      "pdfpage": 68
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "خطة العداء",
+      "pdfpage": 73
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "ألعاب الستار",
+      "pdfpage": 78
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "خطة دفاع المنطقة",
+      "pdfpage": 82
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "المهارات الدفاعية",
+      "pdfpage": 91
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "دفاع المنطقة (6/0)",
+      "pdfpage": 95
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "خطة الهجوم الخاطف",
+      "pdfpage": 97
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "تغذية الرياضيين",
+      "pdfpage": 102
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "الرياضة وبعض الأمراض المزمنة",
+      "pdfpage": 106
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "الإسعافات الأولية",
+      "pdfpage": 113
+    }
+  ]
+}
