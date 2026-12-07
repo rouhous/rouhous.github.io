@@ -1,0 +1,204 @@
+{
+  "book": "cls6_IslamicP2",
+  "name": "التربية الإسلامية الصف السادس الفصل الثاني",
+  "grade": 6,
+  "subject": "islamic",
+  "part": 2,
+  "kind": "student",
+  "pages": 165,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf13-14 read as image. Offset +2 verified at 9 footer anchors pdf24-160.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "التلاوة والحفظ"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الأولى"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثانية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثالثة"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الرابعة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التلاوة والحفظ",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الإخفاء الحقيقي في النون الساكنة والتنوين",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "سورة الفرقان (63-67) تلاوة وفهم",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "ضبط النفس عند الغضب",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الإيمان بالكتب",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "صلاة الخسوف والكسوف",
+      "pdfpage": 45
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "المؤاخاة بين المهاجرين والأنصار",
+      "pdfpage": 50
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "أنا مبادر",
+      "pdfpage": 55
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "القلب في النون الساكنة والتنوين",
+      "pdfpage": 62
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "سورة الكهف (60-70) تلاوة وفهم",
+      "pdfpage": 69
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "من صفات المنافقين",
+      "pdfpage": 75
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "الله اللطيف",
+      "pdfpage": 80
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "صلاة المريض",
+      "pdfpage": 85
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "وثيقة المدينة المنورة",
+      "pdfpage": 90
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "إتقان العمل عبادة",
+      "pdfpage": 94
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "إدغام المتماثلين",
+      "pdfpage": 100
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "سورة المائدة الآيات (110-115) تلاوة وفهم",
+      "pdfpage": 104
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "من وجوه البر بالوالدين",
+      "pdfpage": 110
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الله الصمد",
+      "pdfpage": 115
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "صلاة الاستسقاء",
+      "pdfpage": 120
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "بناء سوق المدينة",
+      "pdfpage": 125
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "الحياء من الإيمان",
+      "pdfpage": 129
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "سورة نوح الآيات (1-12) تلاوة وفهم",
+      "pdfpage": 134
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "من آداب الدعاء",
+      "pdfpage": 139
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "أثر العقيدة في السلوك",
+      "pdfpage": 145
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "من الأطعمة المحرمة",
+      "pdfpage": 149
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "أم المؤمنين السيدة أم سلمة رضي الله عنها",
+      "pdfpage": 154
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "جبر الخواطر",
+      "pdfpage": 159
+    }
+  ]
+}
