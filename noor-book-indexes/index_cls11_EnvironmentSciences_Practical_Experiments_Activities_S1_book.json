@@ -1,0 +1,164 @@
+{
+  "book": "cls11_EnvironmentSciences_Practical_Experiments_Activities_S1_book",
+  "name": "Environmental Science Practical Experiments and Activities Grade 11 Semester 1",
+  "grade": 11,
+  "subject": "environmental_science",
+  "part": 1,
+  "kind": "workbook",
+  "pages": 164,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +1.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "مقدمة في الإدارة البيئية"
+    },
+    {
+      "unit": 2,
+      "title": "البحوث البيئية وجمع البيانات"
+    },
+    {
+      "unit": 3,
+      "title": "التفاعلات في النظم البيئية البحرية"
+    },
+    {
+      "unit": 4,
+      "title": "التصنيف"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "نشاط 1-1 الاستدامة في المناطق المحلية",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "نشاط 1-2 دورة الماء",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "نشاط 1-3 السلاسل الغذائية والمستويات الغذائية",
+      "pdfpage": 36
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "استقصاء عملي 1-1 تجربة التمثيل الضوئي (إجرائي)",
+      "pdfpage": 39
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "استقصاء عملي 1-2 استقصاء دورة الكربون (إجرائي)",
+      "pdfpage": 44
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "نشاط 2-1 بدء استقصاء",
+      "pdfpage": 57
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "نشاط 2-2 فهم المتغيرات المختلفة والتخطيط للاستقصاءات العلمية",
+      "pdfpage": 60
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "نشاط 2-3 التخطيط لاستقصاء بيئي",
+      "pdfpage": 64
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "نشاط 2-4 تحليل البيانات",
+      "pdfpage": 66
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "نشاط 2-5 مهارات: الرياضيات البيولوجية",
+      "pdfpage": 69
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "استقصاء عملي 2-1 حساب كثافة جماعة أحيائية باستخدام تقنيات العمل الميداني",
+      "pdfpage": 76
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "استقصاء عملي 2-2 استقصاء الارتباط المحتمل بين توزيع الأنواع وعامل غير حيوي",
+      "pdfpage": 82
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "استقصاء عملي 2-3 استخدام تقنيات جمع العينات لمقارنة التنوع البيولوجي",
+      "pdfpage": 87
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "نشاط 3-1 التفاعلات البحرية والكيمياء الحيوية",
+      "pdfpage": 102
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "نشاط 3-2 علاقات التغذية",
+      "pdfpage": 106
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "نشاط 3-3 حسابات التغذية والأهرامات",
+      "pdfpage": 115
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "نشاط 3-4 دورات المغذيات",
+      "pdfpage": 121
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "استقصاء عملي 3-1 أهرامات الأعداد والكتلة الحيوية",
+      "pdfpage": 126
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "استقصاء عملي 3-2 التخطيط لإجراء استقصاء لتقدير إنتاجية منظومة مائية (إجرائي)",
+      "pdfpage": 130
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "نشاط 4-1 التصنيف",
+      "pdfpage": 141
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "نشاط 4-2 الكائنات الحية البحرية",
+      "pdfpage": 147
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "استقصاء عملي 4-1 تصميم مفتاح شعيبي ثنائي",
+      "pdfpage": 155
+    }
+  ]
+}
