@@ -1,7 +1,7 @@
 {
-  "version": 170,
+  "version": 171,
   "updated": "2026-12-06",
-  "count": 188,
+  "count": 189,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2070,6 +2070,17 @@
       "readable": true,
       "lessons": 12,
       "file": "index_cls6_Social_P1.json"
+    },
+    {
+      "id": "cls6_Social_P2",
+      "grade": "6",
+      "subject": "الدراسات الاجتماعية",
+      "part": "2",
+      "kind": "student",
+      "pages": 106,
+      "readable": true,
+      "lessons": 13,
+      "file": "index_cls6_Social_P2.json"
     }
   ]
 }
