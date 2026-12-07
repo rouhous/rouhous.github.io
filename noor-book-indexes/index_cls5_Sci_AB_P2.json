@@ -1,0 +1,328 @@
+{
+  "book": "cls5_Sci_AB_P2",
+  "name": "العلوم الصف الخامس كتاب النشاط الفصل الثاني",
+  "grade": 5,
+  "subject": "science",
+  "part": 2,
+  "kind": "activity",
+  "pages": 70,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf 12-13 (read as images). Offset +1 verified at 9 footer anchors pdf15-66. Worksheet titles lightly abbreviated from the printed contents.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "مفردات مفيدة"
+    },
+    {
+      "unit": 2,
+      "title": "4 الطريقة التي نرى بها الأشياء"
+    },
+    {
+      "unit": 3,
+      "title": "5 الظلال"
+    },
+    {
+      "unit": 4,
+      "title": "6 حركات الأرض"
+    },
+    {
+      "unit": 5,
+      "title": "أوراق المصادر"
+    },
+    {
+      "unit": 6,
+      "title": "أوراق العمل"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "مفردات مفيدة",
+      "pdfpage": 14
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "4-1 انتقال الضوء من مصدر",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "4-2 المرايا",
+      "pdfpage": 18
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "4-3 رؤية ما خلفك",
+      "pdfpage": 19
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "4-4 ما الأسطح التي تعكس الضوء بشكل أفضل؟",
+      "pdfpage": 20
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "4-5 تغير اتجاه الضوء",
+      "pdfpage": 21
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "المراجعة اللغوية",
+      "pdfpage": 22
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "5-1 انتقال الضوء في خطوط مستقيمة",
+      "pdfpage": 23
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "5-2 ما المواد التي تسمح بمرور الضوء؟",
+      "pdfpage": 24
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "5-3 الصور الظلية ودمى الظل",
+      "pdfpage": 25
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "5-4 ما الذي يؤثر في حجم الظل؟",
+      "pdfpage": 26
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "5-5 استقصاء أطوال الظل",
+      "pdfpage": 27
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "5-6 قياس شدة الضوء",
+      "pdfpage": 28
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "5-7 العلماء والضوء",
+      "pdfpage": 29
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "المراجعة اللغوية",
+      "pdfpage": 30
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "6-1 الشمس والأرض والقمر",
+      "pdfpage": 31
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "6-2 هل تتحرك الشمس؟",
+      "pdfpage": 32
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "6-3 دوران الأرض حول محورها",
+      "pdfpage": 33
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "6-4 شروق الشمس وغروبها",
+      "pdfpage": 34
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "6-5 دوران الأرض حول الشمس",
+      "pdfpage": 35
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "6-6 استكشاف النظام الشمسي",
+      "pdfpage": 36
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "6-7 استكشاف النجوم",
+      "pdfpage": 37
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "المراجعة اللغوية",
+      "pdfpage": 38
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "6-6 (أ) نيكولاس كوبرنيكوس",
+      "pdfpage": 40
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "6-6 (ب) غاليليو غاليلي",
+      "pdfpage": 41
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "6-6 (ج) إدموند هالي",
+      "pdfpage": 42
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "6-6 (د) أبو عبد الله محمد بن جابر بن سنان البتاني",
+      "pdfpage": 43
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "7-6 حقائق عن تلسكوب هابل الفضائي",
+      "pdfpage": 44
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "4-2 صنع بيريسكوب",
+      "pdfpage": 46
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "4-4 (أ) الداعمة للنشاط 4-4 ما الأسطح التي تعكس الضوء بصورة أفضل؟",
+      "pdfpage": 47
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "4-4 (ب) الداعمة للنشاط 4-4 ما الأسطح التي تعكس الضوء بصورة أفضل؟",
+      "pdfpage": 48
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "4-5 (أ) النظر في الانعكاسات",
+      "pdfpage": 49
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "4-5 (ب) قياس الزوايا والانعكاسات",
+      "pdfpage": 51
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "5-2 (أ) الداعمة للنشاط 5-2 ما المواد التي تسمح بمرور الضوء؟",
+      "pdfpage": 53
+    },
+    {
+      "unit": 6,
+      "lesson": 7,
+      "title": "5-2 (ب) الداعمة للنشاط 5-2 رسم تمثيل بياني بالأعمدة",
+      "pdfpage": 54
+    },
+    {
+      "unit": 6,
+      "lesson": 8,
+      "title": "5-2 ما مواد التكليف التي تسمح بمرور الضوء؟",
+      "pdfpage": 55
+    },
+    {
+      "unit": 6,
+      "lesson": 9,
+      "title": "5-3 اصنع دمى الظل بيديك",
+      "pdfpage": 56
+    },
+    {
+      "unit": 6,
+      "lesson": 10,
+      "title": "5-4 (أ) الداعمة للنشاط 5-4 ما الذي يؤثر في حجم الظل؟",
+      "pdfpage": 57
+    },
+    {
+      "unit": 6,
+      "lesson": 11,
+      "title": "5-4 (ب) الداعمة للنشاط 5-4 استخدام رسم بياني",
+      "pdfpage": 58
+    },
+    {
+      "unit": 6,
+      "lesson": 12,
+      "title": "5-5 الداعمة للنشاط 5-5 استقصاء أطوال الظل",
+      "pdfpage": 59
+    },
+    {
+      "unit": 6,
+      "lesson": 13,
+      "title": "5-5 صنع الساعة الشمسية (المزولة) الخاصة بك",
+      "pdfpage": 60
+    },
+    {
+      "unit": 6,
+      "lesson": 14,
+      "title": "6-1 إعداد نموذج للشمس والأرض والقمر",
+      "pdfpage": 62
+    },
+    {
+      "unit": 6,
+      "lesson": 15,
+      "title": "6-2 تتبع حركة الشمس الظاهرية بواسطة عصا ظل",
+      "pdfpage": 63
+    },
+    {
+      "unit": 6,
+      "lesson": 16,
+      "title": "6-3 إعداد نموذج لدوران الأرض",
+      "pdfpage": 64
+    },
+    {
+      "unit": 6,
+      "lesson": 17,
+      "title": "6-4 (أ) الداعمة للنشاط 6-4 بيانات شروق الشمس وغروبها",
+      "pdfpage": 65
+    },
+    {
+      "unit": 6,
+      "lesson": 18,
+      "title": "6-4 (ب) الداعمة للنشاط 6-4 رسم بياني لشروق الشمس وغروبها",
+      "pdfpage": 66
+    },
+    {
+      "unit": 6,
+      "lesson": 19,
+      "title": "6-4 شروق الشمس وغروبها لمدينة مسقط",
+      "pdfpage": 67
+    },
+    {
+      "unit": 6,
+      "lesson": 20,
+      "title": "6-6 ابحث عن عالم فلكي",
+      "pdfpage": 68
+    }
+  ]
+}
