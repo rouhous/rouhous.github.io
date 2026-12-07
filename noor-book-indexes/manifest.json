@@ -1,7 +1,7 @@
 {
-  "version": 157,
+  "version": 158,
   "updated": "2026-12-06",
-  "count": 175,
+  "count": 176,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1927,6 +1927,17 @@
       "readable": false,
       "lessons": 9,
       "file": "index_maharat_g5_Classical.json"
+    },
+    {
+      "id": "cls6_Islamic_P1",
+      "grade": 6,
+      "subject": "islamic",
+      "part": 1,
+      "kind": "student",
+      "pages": 182,
+      "readable": false,
+      "lessons": 28,
+      "file": "index_cls6_Islamic_P1.json"
     }
   ]
 }

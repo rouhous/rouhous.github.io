@@ -1,0 +1,204 @@
+{
+  "book": "cls6_Islamic_P1",
+  "name": "التربية الإسلامية الصف السادس الفصل الأول",
+  "grade": 6,
+  "subject": "islamic",
+  "part": 1,
+  "kind": "student",
+  "pages": 182,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf14-15 read as image. Offset +1 verified at 10 footer anchors pdf24-180. Lesson titles lightly normalized (diacritics removed).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "التلاوة والحفظ"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الأولى"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثانية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثالثة"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الرابعة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التلاوة والحفظ",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "مخارج الحروف",
+      "pdfpage": 23
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "سورة البقرة (183-185) تلاوة وفهم",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "ثواب العمل الصالح (حديث شريف)",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "من دلائل وحدانية الله تعالى",
+      "pdfpage": 41
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "أنواع الصيام",
+      "pdfpage": 46
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "التخطيط للهجرة النبوية",
+      "pdfpage": 51
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "من آداب الأسواق",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "مقدمة في أحكام النون الساكنة والتنوين",
+      "pdfpage": 65
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "سورة المدثر (11-27) تلاوة وفهم",
+      "pdfpage": 70
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "اترك ما لا يعنيك (حديث شريف)",
+      "pdfpage": 74
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "معجزات الرسل عليهم السلام",
+      "pdfpage": 80
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "زكاة الفطر",
+      "pdfpage": 84
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "الهجرة المباركة",
+      "pdfpage": 90
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "الاعتداد منهجي في الحياة",
+      "pdfpage": 96
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الإظهار الحلقي في النون الساكنة والتنوين",
+      "pdfpage": 103
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "سورة الحجرات (10-13) تلاوة وفهم",
+      "pdfpage": 108
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "من فضائل الأعمال (حديث شريف)",
+      "pdfpage": 115
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الله الحليم",
+      "pdfpage": 121
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "من أحكام صلاة الجمعة",
+      "pdfpage": 126
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "بناء المسجد",
+      "pdfpage": 132
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "التزم الحق",
+      "pdfpage": 138
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الإدغام في النون الساكنة والتنوين",
+      "pdfpage": 145
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "سورة المزمل الآية (20) تلاوة وفهم",
+      "pdfpage": 150
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "هجر المسلم حرام (حديث شريف)",
+      "pdfpage": 158
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "القرآن الكريم معجزة خالدة",
+      "pdfpage": 165
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "الاستدراك في الصلاة",
+      "pdfpage": 171
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "الصحابي عبد الله بن عمر رضي الله عنهما",
+      "pdfpage": 176
+    }
+  ]
+}
