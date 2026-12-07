@@ -1,7 +1,7 @@
 {
-  "version": 171,
+  "version": 172,
   "updated": "2026-12-06",
-  "count": 189,
+  "count": 190,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2081,6 +2081,17 @@
       "readable": true,
       "lessons": 13,
       "file": "index_cls6_Social_P2.json"
+    },
+    {
+      "id": "maharat_g6_Classical",
+      "grade": "6",
+      "subject": "المهارات الحياتية",
+      "part": "1",
+      "kind": "student",
+      "pages": 136,
+      "readable": true,
+      "lessons": 15,
+      "file": "index_maharat_g6_Classical.json"
     }
   ]
 }
