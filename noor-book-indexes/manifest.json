@@ -1,7 +1,7 @@
 {
-  "version": 137,
+  "version": 138,
   "updated": "2026-12-06",
-  "count": 155,
+  "count": 156,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1707,6 +1707,17 @@
       "readable": false,
       "lessons": 22,
       "file": "index_sport cls12.json"
+    },
+    {
+      "id": "cls12_IT_P2",
+      "grade": 12,
+      "subject": "it",
+      "part": 2,
+      "kind": "student",
+      "pages": 206,
+      "readable": false,
+      "lessons": 13,
+      "file": "index_cls12_IT_P2.json"
     }
   ]
 }

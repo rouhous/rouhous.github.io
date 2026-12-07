@@ -1,0 +1,106 @@
+{
+  "book": "cls12_IT_P2",
+  "name": "تقنية المعلومات للصف الثاني عشر - الجزء الثاني",
+  "grade": 12,
+  "subject": "it",
+  "part": 2,
+  "kind": "student",
+  "pages": 206,
+  "readable": false,
+  "source": "ministry",
+  "note": "Offset +2 (pdf=printed+2) at 10 footer anchors (tiny digits read from strips, consistent).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الشبكات المتقدمة"
+    },
+    {
+      "unit": 2,
+      "title": "تطوير تطبيقات الهواتف الذكية"
+    },
+    {
+      "unit": 3,
+      "title": "المشاريع"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الشبكات السلكية واللاسلكية",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "محاكاة شبكة الهاتف المحمول",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "محاكاة الاتصال بالإنترنت",
+      "pdfpage": 41
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "إنترنت الأشياء",
+      "pdfpage": 64
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "تصميم ونمذجة التطبيقات",
+      "pdfpage": 82
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "تنفيذ التطبيق",
+      "pdfpage": 103
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "برمجة تطبيق الهاتف الذكي",
+      "pdfpage": 130
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "اختبار التطبيق",
+      "pdfpage": 158
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "التقييم والصيانة",
+      "pdfpage": 165
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "التخطيط لشبكة نظام بيئي ذكي",
+      "pdfpage": 189
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "محاكاة شبكة نظام بيئي ذكي",
+      "pdfpage": 193
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "التخطيط لإنشاء تطبيق",
+      "pdfpage": 197
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "إنشاء تطبيق",
+      "pdfpage": 201
+    }
+  ]
+}
