@@ -1,7 +1,7 @@
 {
-  "version": 94,
+  "version": 95,
   "updated": "2026-12-06",
-  "count": 114,
+  "count": 115,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1256,6 +1256,17 @@
       "readable": true,
       "lessons": 16,
       "file": "index_geograp_iktisad_g11_Classical.json"
+    },
+    {
+      "id": "cls11_Art",
+      "grade": 11,
+      "subject": "art",
+      "part": 1,
+      "kind": "student",
+      "pages": 90,
+      "readable": false,
+      "lessons": 18,
+      "file": "index_cls11_Art.json"
     }
   ]
 }
