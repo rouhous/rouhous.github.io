@@ -1,0 +1,80 @@
+{
+  "book": "cls12_Masarak",
+  "name": "مسارك المهني للصف الثاني عشر",
+  "grade": 12,
+  "subject": "tawjeh",
+  "part": 1,
+  "kind": "student",
+  "pages": 58,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +1 (pdf=printed+1) at 11 footer anchors (pdf 8..50). One unit of 10 activities.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "أنشطة مسارك المهني"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "النشاط الأول: أنا أستطيع",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "النشاط الثاني: سوّق نفسك",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "النشاط الثالث: خطتي لتطوير مهاراتي",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "النشاط الرابع: التقانة والمستقبل المهني",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "النشاط الخامس: الريادة المجتمعية",
+      "pdfpage": 32
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "النشاط السادس: ريادة الأعمال: تحديات وحلول",
+      "pdfpage": 35
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "النشاط السابع: قراءة من سوق العمل",
+      "pdfpage": 38
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "النشاط الثامن: أخلاقيات العمل",
+      "pdfpage": 42
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "النشاط التاسع: أنا طالب جامعي",
+      "pdfpage": 45
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "النشاط العاشر: التسجيل والقبول في مؤسسات التعليم العالي",
+      "pdfpage": 49
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "version": 134,
+  "version": 135,
   "updated": "2026-12-06",
-  "count": 152,
+  "count": 153,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1674,6 +1674,17 @@
       "readable": true,
       "lessons": 12,
       "file": "index_cls12_Watani.json"
+    },
+    {
+      "id": "cls12_Masarak",
+      "grade": 12,
+      "subject": "tawjeh",
+      "part": 1,
+      "kind": "student",
+      "pages": 58,
+      "readable": true,
+      "lessons": 10,
+      "file": "index_cls12_Masarak.json"
     }
   ]
 }
