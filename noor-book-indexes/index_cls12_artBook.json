@@ -1,0 +1,178 @@
+{
+  "book": "cls12_artBook",
+  "name": "التربية التشكيلية (الفنون التشكيلية) للصف الثاني عشر",
+  "grade": 12,
+  "subject": "art",
+  "part": 1,
+  "kind": "student",
+  "pages": 146,
+  "readable": false,
+  "source": "ministry",
+  "note": "Offset +1 (pdf=printed+1) at 13 footer anchors (pdf 20..130). Units 6, 23 lessons.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "فن الكاريكاتير والكارتون"
+    },
+    {
+      "unit": 2,
+      "title": "فن الفُسيفساء"
+    },
+    {
+      "unit": 3,
+      "title": "الفن الحديث"
+    },
+    {
+      "unit": 4,
+      "title": "مجسمات ورقية"
+    },
+    {
+      "unit": 5,
+      "title": "منتجات حرفية عُمانية"
+    },
+    {
+      "unit": 6,
+      "title": "تشكيلات حُروفيّة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الرسم الكاريكاتيري",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "تلوين الرسم الكاريكاتيري",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "الرسومات الكارتونية المصورة",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "تلوين الرسم الكارتوني",
+      "pdfpage": 32
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "لوحة بأسلوب تأثيري",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "التحليل اللوني",
+      "pdfpage": 44
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "تشكيل منتج الفُسيفساء",
+      "pdfpage": 46
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "إخراج منتج الفُسيفساء",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "من الواقعية إلى التأثيرية",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "من التكعيبية إلى السُريالية",
+      "pdfpage": 66
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "من المستقبلية إلى التجريدية",
+      "pdfpage": 72
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "من الوحشية إلى التعبيرية",
+      "pdfpage": 78
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "أسس تصميم المجسمات",
+      "pdfpage": 88
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "المساقط الهندسية",
+      "pdfpage": 93
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "الإفرادات الهندسية",
+      "pdfpage": 95
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "النسبة الذهبية للمجسمات",
+      "pdfpage": 97
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "تجارب تشكيلية",
+      "pdfpage": 108
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "تصميم منتج حِرفي",
+      "pdfpage": 113
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "تشكيل وإخراج المنتج الحِرفي",
+      "pdfpage": 115
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "حُروفيّات",
+      "pdfpage": 123
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "وحدات حُروفيّة",
+      "pdfpage": 128
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "خلفيات لونية",
+      "pdfpage": 134
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "طباعة الحُروفيّات",
+      "pdfpage": 137
+    }
+  ]
+}

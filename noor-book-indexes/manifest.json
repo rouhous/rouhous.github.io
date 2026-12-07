@@ -1,7 +1,7 @@
 {
-  "version": 135,
+  "version": 136,
   "updated": "2026-12-06",
-  "count": 153,
+  "count": 154,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1685,6 +1685,17 @@
       "readable": true,
       "lessons": 10,
       "file": "index_cls12_Masarak.json"
+    },
+    {
+      "id": "cls12_artBook",
+      "grade": 12,
+      "subject": "art",
+      "part": 1,
+      "kind": "student",
+      "pages": 146,
+      "readable": false,
+      "lessons": 23,
+      "file": "index_cls12_artBook.json"
     }
   ]
 }
