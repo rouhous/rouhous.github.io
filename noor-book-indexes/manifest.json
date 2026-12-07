@@ -1,7 +1,7 @@
 {
-  "version": 93,
+  "version": 94,
   "updated": "2026-12-06",
-  "count": 113,
+  "count": 114,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1245,6 +1245,17 @@
       "readable": true,
       "lessons": 15,
       "file": "index_cls11_hadhara_Alislamia.json"
+    },
+    {
+      "id": "geograp_iktisad_g11_Classical",
+      "grade": 11,
+      "subject": "social",
+      "part": 3,
+      "kind": "student",
+      "pages": 206,
+      "readable": true,
+      "lessons": 16,
+      "file": "index_geograp_iktisad_g11_Classical.json"
     }
   ]
 }
