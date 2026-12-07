@@ -1,0 +1,358 @@
+{
+  "book": "cls5_Math_AB_P1",
+  "name": "الرياضيات الصف الخامس كتاب النشاط الفصل الأول",
+  "grade": 5,
+  "subject": "math",
+  "part": 1,
+  "kind": "activity",
+  "pages": 123,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf 14-15 (read as images). Offset +6 verified at footer anchors pdf16-80 (resource pages 85-113 also verified). Lesson codes are those printed in the contents.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الأعداد: الوحدة 1"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة 2"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة 3"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة 4"
+    },
+    {
+      "unit": 5,
+      "title": "الهندسة: الوحدة 5"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة 6"
+    },
+    {
+      "unit": 7,
+      "title": "القياس: الوحدة 8"
+    },
+    {
+      "unit": 8,
+      "title": "الأعداد (2): الوحدات 10-13"
+    },
+    {
+      "unit": 9,
+      "title": "المصادر"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1أ القيمة المكانية",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-1ب القيمة المكانية والترتيب",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-2أ الترتيب والتقريب",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1-2ب التقريب",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "1-3أ المتتاليات والعبارات العامة",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "1-3ب أنماط الأعداد",
+      "pdfpage": 27
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1أ الجمع والطرح",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-1ب الجمع والطرح",
+      "pdfpage": 29
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1أ الضرب في رقم واحد",
+      "pdfpage": 31
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3-1ب الضرب",
+      "pdfpage": 33
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3-1ج الضرب والقسمة",
+      "pdfpage": 34
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "3-2 الطرق الكتابية للضرب",
+      "pdfpage": 36
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "3-3 الضرب - الدومينو",
+      "pdfpage": 38
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "3-4أ القسمة",
+      "pdfpage": 39
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "3-4ب القسمة: أعداد لغز البنتومينو",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "3-4ج القسمة",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "3-4د استقصاء القسمة",
+      "pdfpage": 44
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4-1أ الجمع والطرح والضرب والقسمة",
+      "pdfpage": 45
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4-1ب المضاعفات والأعداد المربعة",
+      "pdfpage": 47
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "4-2 العوامل وقابلية القسمة",
+      "pdfpage": 49
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "4-3 المضاعفات والأعداد المربعة والعوامل",
+      "pdfpage": 51
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "5-1أ الأشكال الثنائية الأبعاد والمجسمات الثلاثية الأبعاد",
+      "pdfpage": 53
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "5-1ب امتدادات الأشكال",
+      "pdfpage": 54
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "5-2 المثلثات المنطقية",
+      "pdfpage": 56
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "5-3أ الشبكات والأشكال الثلاثية الأبعاد",
+      "pdfpage": 57
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "5-3ب متوازي المستطيلات",
+      "pdfpage": 59
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "5-3ج الخطوط المتوازية والمتعامدة ومتوازي المستطيلات",
+      "pdfpage": 60
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "6-2أ الانسحاب والانعكاس",
+      "pdfpage": 62
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "6-2ب التماثل",
+      "pdfpage": 64
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "8-1 الوقت",
+      "pdfpage": 66
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "8-2 الجداول الزمنية",
+      "pdfpage": 68
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "10-3 الأعداد الموجبة والأعداد السالبة",
+      "pdfpage": 71
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "11-1 النظام العشري",
+      "pdfpage": 73
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "12-1أ حقائق الأعداد العشرية",
+      "pdfpage": 76
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "12-1ب الكسور والأعداد العشرية",
+      "pdfpage": 78
+    },
+    {
+      "unit": 8,
+      "lesson": 5,
+      "title": "12-2 استراتيجيات عمليات الضرب",
+      "pdfpage": 79
+    },
+    {
+      "unit": 8,
+      "lesson": 6,
+      "title": "12-3 المضاعفة والتصنيف",
+      "pdfpage": 81
+    },
+    {
+      "unit": 8,
+      "lesson": 7,
+      "title": "13-1 الحساب الذهني للجمع والطرح",
+      "pdfpage": 84
+    },
+    {
+      "unit": 8,
+      "lesson": 8,
+      "title": "13-2 الاستراتيجيات الذهنية",
+      "pdfpage": 86
+    },
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "المصدر 1: بطاقات الأرقام 0-9",
+      "pdfpage": 91
+    },
+    {
+      "unit": 9,
+      "lesson": 2,
+      "title": "المصدر 2: بطاقات الدومينو",
+      "pdfpage": 93
+    },
+    {
+      "unit": 9,
+      "lesson": 3,
+      "title": "المصدر 3: خصائص المثلث - ألعاب يشارك فيها لاعبان",
+      "pdfpage": 95
+    },
+    {
+      "unit": 9,
+      "lesson": 4,
+      "title": "المصدر 4: شبكات من المكعبات المفتوحة",
+      "pdfpage": 97
+    },
+    {
+      "unit": 9,
+      "lesson": 5,
+      "title": "المصدر 5: شبكات من المكعبات",
+      "pdfpage": 99
+    },
+    {
+      "unit": 9,
+      "lesson": 6,
+      "title": "المصدر 6: بطاقات درجات الحرارة",
+      "pdfpage": 105
+    },
+    {
+      "unit": 9,
+      "lesson": 7,
+      "title": "المصدر 7: مطابقة قيمة المنزلة العشرية",
+      "pdfpage": 109
+    },
+    {
+      "unit": 9,
+      "lesson": 8,
+      "title": "المصدر 8: أحجمة المضاعفة والتصنيف",
+      "pdfpage": 111
+    },
+    {
+      "unit": 9,
+      "lesson": 9,
+      "title": "المصدر 9: جدول القيمة المكانية",
+      "pdfpage": 113
+    },
+    {
+      "unit": 9,
+      "lesson": 10,
+      "title": "المصدر 10: شبكة مربعات المائة",
+      "pdfpage": 115
+    },
+    {
+      "unit": 9,
+      "lesson": 11,
+      "title": "المصدر 11: قطع البنتومينو",
+      "pdfpage": 117
+    },
+    {
+      "unit": 9,
+      "lesson": 12,
+      "title": "المصدر 12: بطاقات الأرقام",
+      "pdfpage": 119
+    }
+  ]
+}
