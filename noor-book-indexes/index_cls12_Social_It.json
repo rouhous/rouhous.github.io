@@ -1,0 +1,128 @@
+{
+  "book": "cls12_Social_It",
+  "name": "الجغرافيا والتقنيات الحديثة للصف الثاني عشر",
+  "grade": 12,
+  "subject": "social",
+  "part": 1,
+  "kind": "student",
+  "pages": 170,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +5 (pdf=printed+5) at 13 footer anchors (pdf 20..160). Units 4.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "علم الخرائط"
+    },
+    {
+      "unit": 2,
+      "title": "علم المساحة وتطبيقاته"
+    },
+    {
+      "unit": 3,
+      "title": "الاستشعار عن بعد"
+    },
+    {
+      "unit": 4,
+      "title": "نظم المعلومات الجغرافية"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "تطور الجغرافيا والخرائط",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الخريطة: عناصرها وأنواعها",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "إنتاج الخرائط",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "مدخل إلى علم المساحة",
+      "pdfpage": 53
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "المسح الأرضي",
+      "pdfpage": 59
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "نظام تحديد المواقع العالمي",
+      "pdfpage": 67
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "المسح الجوي التصويري",
+      "pdfpage": 74
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "تطور الاستشعار عن بعد",
+      "pdfpage": 85
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "أقمار الاستشعار عن بعد ومصادر البيانات",
+      "pdfpage": 92
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "تحليل الصور الفضائية وتفسيرها",
+      "pdfpage": 99
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "تطبيقات الاستشعار عن بعد",
+      "pdfpage": 105
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "مقدمة في نظم المعلومات الجغرافية",
+      "pdfpage": 113
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "عناصر نظم المعلومات الجغرافية",
+      "pdfpage": 119
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "البيانات في نظم المعلومات الجغرافية",
+      "pdfpage": 125
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "تمثيل البيانات المكانية",
+      "pdfpage": 134
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "وظائف نظم المعلومات الجغرافية وتطبيقاتها",
+      "pdfpage": 141
+    }
+  ]
+}
