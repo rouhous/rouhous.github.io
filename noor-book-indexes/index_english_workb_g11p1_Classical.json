@@ -1,0 +1,264 @@
+{
+  "book": "english_workb_g11p1_Classical",
+  "name": "Engage with English Workbook Grade 11 Semester A (Post-Basic)",
+  "grade": 11,
+  "subject": "english",
+  "part": 1,
+  "kind": "workbook",
+  "pages": 96,
+  "readable": false,
+  "source": "ministry",
+  "note": "Image-only; unit starts read from page tops, titles approximate.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Theme 1: Communication"
+    },
+    {
+      "unit": 2,
+      "title": "Theme 2: Those Teenage Things"
+    },
+    {
+      "unit": 3,
+      "title": "Theme 3: Travellers and Tourists"
+    },
+    {
+      "unit": 4,
+      "title": "Theme 4: Innovation"
+    },
+    {
+      "unit": 5,
+      "title": "Back matter"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Unit 1 Body Language",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "Unit 2 The Internet",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "Unit 3 Mobile Phones",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "Unit 4 Communication Skills",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "Unit 5 E-Mail",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "Across Cultures United Kingdom",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "Reading for Pleasure Romeo and Juliet",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 25
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 1 Goodbye to Childhood",
+      "pdfpage": 27
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Unit 2 Teens and Adults",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "Unit 3 Teenage Friendships",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "Unit 4 Western Influence",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Unit 5 Teenage Angst",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "Across Cultures United States of America",
+      "pdfpage": 37
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "Reading for Pleasure Louis Braille",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 39
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 1 Types of Tourism",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Unit 2 Getting There",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "Unit 3 Destinations",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "Unit 4 Tourist Information",
+      "pdfpage": 47
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "Unit 5 Designing a Tour",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "Across Cultures New Zealand",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "Reading for Pleasure Interview with Mohsin Al Busaidi",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 53
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Unit 1 Smart Homes",
+      "pdfpage": 55
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Unit 2 Questions and Answers",
+      "pdfpage": 57
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "Unit 3 The Best and the Worst",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Unit 4 Virtual Reality",
+      "pdfpage": 61
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Unit 5 E-Shopping",
+      "pdfpage": 63
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "Across Cultures Malaysia",
+      "pdfpage": 65
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "Reading for Pleasure The Imagine Cup Competition",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 67
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Communication Activities",
+      "pdfpage": 69
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Grammar Practice",
+      "pdfpage": 73
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "Reference Section",
+      "pdfpage": 80
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "Writing Guide",
+      "pdfpage": 81
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Word List",
+      "pdfpage": 89
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "Answers",
+      "pdfpage": 91
+    }
+  ]
+}

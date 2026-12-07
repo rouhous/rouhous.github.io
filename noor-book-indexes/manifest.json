@@ -1,7 +1,7 @@
 {
-  "version": 86,
+  "version": 87,
   "updated": "2026-12-06",
-  "count": 106,
+  "count": 107,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1168,6 +1168,17 @@
       "readable": true,
       "lessons": 38,
       "file": "index_english_courseb_g11p2_Classical.json"
+    },
+    {
+      "id": "english_workb_g11p1_Classical",
+      "grade": 11,
+      "subject": "english",
+      "part": 1,
+      "kind": "workbook",
+      "pages": 96,
+      "readable": false,
+      "lessons": 38,
+      "file": "index_english_workb_g11p1_Classical.json"
     }
   ]
 }
