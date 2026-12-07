@@ -1,0 +1,268 @@
+{
+  "book": "cls11_MathAdvanceWB_P1",
+  "name": "Advanced Mathematics Workbook Grade 11 Semester 1",
+  "grade": 11,
+  "subject": "math",
+  "part": 1,
+  "kind": "workbook",
+  "pages": 157,
+  "readable": true,
+  "source": "ministry",
+  "note": "Advanced track. Printed number = pdf page minus 1 (offset +1); verified on anchors.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "المعادلات والمتباينات والدوال التربيعية"
+    },
+    {
+      "unit": 2,
+      "title": "الدوال"
+    },
+    {
+      "unit": 3,
+      "title": "المتتاليات والمتسلسلات"
+    },
+    {
+      "unit": 4,
+      "title": "تحليل البيانات"
+    },
+    {
+      "unit": 5,
+      "title": "الهندسة الإحداثية"
+    },
+    {
+      "unit": 6,
+      "title": "المصفوفات"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 أ كتابة العبارة الجبرية بطريقة الإكمال إلى مربع",
+      "pdfpage": 14
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-1 ب استخدام الإكمال إلى مربع لحل المعادلات التربيعية",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-2 التمثيل البياني للدالة التربيعية",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1-3 جذور المعادلة التربيعية",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "1-4 الصيغة التربيعية",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "1-5 حل المعادلات الآنية (خطية وتربيعية)",
+      "pdfpage": 28
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "1-6 حل معادلات تربيعية أكثر تعقيدا",
+      "pdfpage": 33
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "1-7 حل المتباينات التربيعية",
+      "pdfpage": 37
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "1-8 التقاطع بين المستقيم ومنحنى الدالة التربيعية",
+      "pdfpage": 44
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "تمارين مراجعة نهاية الوحدة الأولى",
+      "pdfpage": 47
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1 تعريف الدالة",
+      "pdfpage": 54
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-2 الدوال المركبة",
+      "pdfpage": 60
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2-3 الدوال العكسية",
+      "pdfpage": 63
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "2-4 منحنى الدالة ومنحنى دالتها العكسية",
+      "pdfpage": 66
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "2-5 أ الانسحاب",
+      "pdfpage": 71
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "2-5 ب الانعكاس",
+      "pdfpage": 74
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "2-5 ج التمدد",
+      "pdfpage": 77
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "2-6 تركيب التحويلات الهندسية",
+      "pdfpage": 81
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "تمارين مراجعة نهاية الوحدة الثانية",
+      "pdfpage": 87
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1 المتتاليات الحسابية",
+      "pdfpage": 91
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3-2 المتتاليات الهندسية",
+      "pdfpage": 95
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3-3 المتسلسلات الهندسية غير المنتهية",
+      "pdfpage": 99
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "3-4 المزيد من المتتاليات الحسابية والهندسية",
+      "pdfpage": 104
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "تمارين مراجعة نهاية الوحدة الثالثة",
+      "pdfpage": 107
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4-1 الوسط الحسابي (المعدل)",
+      "pdfpage": 108
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4-2 التباين والانحراف المعياري",
+      "pdfpage": 112
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "تمارين مراجعة نهاية الوحدة الرابعة",
+      "pdfpage": 117
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "5-1 طول القطعة المستقيمة وإحداثيات نقطة منتصفها",
+      "pdfpage": 119
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "5-2 المستقيمات المتوازية والمستقيمات المتعامدة",
+      "pdfpage": 123
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "5-3 معادلة الخط المستقيم",
+      "pdfpage": 128
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "5-4 معادلة الدائرة",
+      "pdfpage": 131
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "5-5 علاقة المستقيم بالدائرة",
+      "pdfpage": 134
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "تمارين مراجعة نهاية الوحدة الخامسة",
+      "pdfpage": 137
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "6-1 المصفوفات والعمليات عليها",
+      "pdfpage": 141
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "6-2 محدد المصفوفة",
+      "pdfpage": 144
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "6-3 معكوس المصفوفة",
+      "pdfpage": 147
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "6-4 استخدام المصفوفات في حل أنظمة المعادلات",
+      "pdfpage": 149
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "تمارين مراجعة نهاية الوحدة السادسة",
+      "pdfpage": 153
+    }
+  ]
+}
