@@ -1,7 +1,7 @@
 {
-  "version": 166,
+  "version": 167,
   "updated": "2026-12-06",
-  "count": 184,
+  "count": 185,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2026,6 +2026,17 @@
       "readable": true,
       "lessons": 35,
       "file": "index_cls6_MathStudent_P1.json"
+    },
+    {
+      "id": "cls6_F2_Math_StudentBook",
+      "grade": "6",
+      "subject": "الرياضيات",
+      "part": "2",
+      "kind": "student",
+      "pages": 82,
+      "readable": true,
+      "lessons": 33,
+      "file": "index_cls6_F2_Math_StudentBook.json"
     }
   ]
 }

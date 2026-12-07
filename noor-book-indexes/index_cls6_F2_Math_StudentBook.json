@@ -1,0 +1,234 @@
+{
+  "book": "cls6_F2_Math_StudentBook",
+  "name": "كتاب الطالب - الرياضيات - الصف السادس - الفصل الثاني",
+  "grade": "6",
+  "subject": "الرياضيات",
+  "part": "2",
+  "kind": "student",
+  "pages": 82,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +1; lesson numbers as in contents; a few titles read from low-res contents",
+  "units": [
+    {
+      "unit": 1,
+      "title": "القياس (1)"
+    },
+    {
+      "unit": 2,
+      "title": "معالجة البيانات"
+    },
+    {
+      "unit": 3,
+      "title": "العدد"
+    },
+    {
+      "unit": 4,
+      "title": "القياس (2)"
+    },
+    {
+      "unit": 5,
+      "title": "الهندسة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "17-1 قياس الكتلة والسعة (1)",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "17-2 قياس الكتلة والسعة (2)",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "18-1 تحويل الوقت",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "18-2 المناطق الزمنية (1)",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "19-1 حساب المساحة والمحيط",
+      "pdfpage": 23
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "20-1 الجداول والرسوم البيانية الخطية",
+      "pdfpage": 25
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "20-2 المخططات الدائرية",
+      "pdfpage": 27
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "21-1 المقاييس الإحصائية",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "21-2 استخدام الإحصاء",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "22-1 لغة الاحتمال",
+      "pdfpage": 33
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "23-1 نظام الأعداد (2)",
+      "pdfpage": 37
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "23-2 تاريخ الأعداد (2)",
+      "pdfpage": 39
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "24-1 الجمع والطرح (1)",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "24-2 الضرب والقسمة",
+      "pdfpage": 42
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "25-1 الجمع والطرح (2)",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "26-1 قوانين الحساب",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "26-2 الكسور والقسمة",
+      "pdfpage": 47
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "27-1 الكسور",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "27-2 الأعداد الكسرية والكسور غير الاعتيادية",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 10,
+      "title": "28-1 الكسور العشرية",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 11,
+      "title": "28-2 النسب المئوية",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 12,
+      "title": "29-1 استخدام النسبة والتناسب",
+      "pdfpage": 55
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "30-1 السعة والكتلة",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "30-2 المسافة",
+      "pdfpage": 61
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "31-1 المناطق الزمنية (2)",
+      "pdfpage": 63
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "31-2 السنوات الكبيسة",
+      "pdfpage": 65
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "32-1 المستطيلات",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "32-2 الأشكال غير المنتظمة",
+      "pdfpage": 69
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "33-1 المنشورات رباعية الأضلاع",
+      "pdfpage": 71
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "33-2 متعدد الأوجه المستقيم",
+      "pdfpage": 73
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "34-1 تصنيف الأشكال",
+      "pdfpage": 75
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "34-2 تحويل المضلعات",
+      "pdfpage": 77
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "35-1 رسم وقياس الزوايا",
+      "pdfpage": 78
+    }
+  ]
+}
