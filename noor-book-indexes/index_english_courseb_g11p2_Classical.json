@@ -1,0 +1,264 @@
+{
+  "book": "english_courseb_g11p2_Classical",
+  "name": "Engage with English Course Book Grade 11 Semester B (Post-Basic)",
+  "grade": 11,
+  "subject": "english",
+  "part": 2,
+  "kind": "student",
+  "pages": 83,
+  "readable": true,
+  "source": "ministry",
+  "note": "Themes 1-4, five units each (unit numbers restart per theme). Clean text layer. Offset +10 (Theme 1 printed p1 = pdf11); page numbers given are pdf pages. Located by text scan of page headers.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Theme 1: The Brightest and Best"
+    },
+    {
+      "unit": 2,
+      "title": "Theme 2: Sources of Inspiration"
+    },
+    {
+      "unit": 3,
+      "title": "Theme 3: Connections"
+    },
+    {
+      "unit": 4,
+      "title": "Theme 4: Beginnings and Endings"
+    },
+    {
+      "unit": 5,
+      "title": "Communication Activities"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Theme 1 opener",
+      "pdfpage": 11
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "Unit 1: Olympic Fever",
+      "pdfpage": 12
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "Unit 2: Reach for the Sky",
+      "pdfpage": 14
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "Unit 3: Shining Stars",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "Unit 4: Natural Record Breakers",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "Unit 5: The Highest Mountain in the World",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "Across Cultures: China",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "Reading for Pleasure: The Marathon of Hope (Terry Fox)",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "Review and Reference",
+      "pdfpage": 26
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Theme 2 opener",
+      "pdfpage": 27
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Unit 1: House of Musical Drama",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "Unit 2: Musical Genius",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "Unit 3: A Jewel of a Ship",
+      "pdfpage": 32
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Unit 4: Couch Potatoes",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "Unit 5: Great Stories",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "Across Cultures: Ireland",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "Reading for Pleasure: A Unique Voyage",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "Review and Reference",
+      "pdfpage": 42
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Theme 3 opener",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Unit 1: No Man Is An Island",
+      "pdfpage": 44
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "Unit 2: Social Networking",
+      "pdfpage": 46
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "Unit 3: Remembering and Forgetting",
+      "pdfpage": 48
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "Unit 4: Dramatic Connections",
+      "pdfpage": 50
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "Unit 5: Volunteers",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "Across Cultures: Australia",
+      "pdfpage": 54
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "Reading for Pleasure: The Country of the Blind",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "Review and Reference",
+      "pdfpage": 58
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Theme 4 opener",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Unit 1: Life Changes",
+      "pdfpage": 60
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "Unit 2: Are You Old Enough?",
+      "pdfpage": 62
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Unit 3: Tying the Knot",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Unit 4: New Year",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "Unit 5: Fantastic Festivals",
+      "pdfpage": 68
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "Across Cultures: Japan",
+      "pdfpage": 70
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "Reading for Pleasure: Life Choices (poetry)",
+      "pdfpage": 72
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "Review and Reference",
+      "pdfpage": 74
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Communication Activities",
+      "pdfpage": 76
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Acknowledgements",
+      "pdfpage": 81
+    }
+  ]
+}
