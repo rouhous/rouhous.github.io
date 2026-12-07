@@ -1,0 +1,102 @@
+{
+  "book": "cls5B_AB",
+  "name": "English Activity Book 5B (Oman, Team Together)",
+  "grade": 5,
+  "subject": "english",
+  "part": 2,
+  "kind": "activity",
+  "pages": 74,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +1 at 12 footer anchors. Contents is an image (pdf 8), text layer garbled. Trial Edition. Semester 2.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 5: Animals in danger"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 6: Staying healthy"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 7: Let's get creative!"
+    },
+    {
+      "unit": 4,
+      "title": "Unit 8: Into the wild"
+    },
+    {
+      "unit": 5,
+      "title": "Extras"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Animals in danger",
+      "pdfpage": 9
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Staying healthy",
+      "pdfpage": 21
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Let's get creative!",
+      "pdfpage": 33
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Into the wild",
+      "pdfpage": 45
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Bo's Learning Club 1",
+      "pdfpage": 57
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Communication activities",
+      "pdfpage": 59
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "Writing models",
+      "pdfpage": 63
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "Dictations",
+      "pdfpage": 67
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Say it",
+      "pdfpage": 68
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "Progress path",
+      "pdfpage": 69
+    },
+    {
+      "unit": 5,
+      "lesson": 7,
+      "title": "Verb list",
+      "pdfpage": 71
+    }
+  ]
+}
