@@ -1,0 +1,170 @@
+{
+  "book": "cls11_MathBasicWB_P2",
+  "name": "Basic Mathematics Workbook Grade 11 Semester 2",
+  "grade": 11,
+  "subject": "math",
+  "part": 2,
+  "kind": "workbook",
+  "pages": 72,
+  "readable": true,
+  "source": "ministry",
+  "note": "Units 6-9. No contents page; lesson starts located by scanning pages. Page numbers given are PDF pages (printed number = pdf page + 3).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الأسس واللوغاريتمات"
+    },
+    {
+      "unit": 2,
+      "title": "المصفوفات"
+    },
+    {
+      "unit": 3,
+      "title": "التباديل والتوافيق"
+    },
+    {
+      "unit": 4,
+      "title": "مفكوك ذات الحدين"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "6-1 الصيغة الأسية والصيغة اللوغاريتمية",
+      "pdfpage": 10
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "6-2 اللوغاريتمات ذات الأساس 10 (اللوغاريتم الاعتيادي)",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "6-3 قوانين اللوغاريتمات",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "6-4 حل المعادلات اللوغاريتمية",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "6-5 حل المعادلات الأسية باستخدام اللوغاريتمات",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "تمارين مراجعة نهاية الوحدة السادسة",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "7-1 رتبة المصفوفة وأنواع المصفوفات",
+      "pdfpage": 26
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "7-2 جمع وطرح المصفوفات",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "7-3 ضرب المصفوفات: أ الضرب القياسي",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "7-3 ب ضرب مصفوفة بأخرى",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "7-4 محدد المصفوفة من الرتبة 2×2",
+      "pdfpage": 41
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "7-5 معكوس المصفوفة",
+      "pdfpage": 43
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "تمارين مراجعة نهاية الوحدة السابعة",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "8-1 مضروب العدد",
+      "pdfpage": 46
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "8-2 أ تباديل ن من العناصر المختلفة",
+      "pdfpage": 48
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "8-2 ب تباديل ن من العناصر بعضها متشابه",
+      "pdfpage": 50
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "8-2 ج تباديل ن من العناصر المختلفة بوجود القيود",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "8-2 د تباديل ن من العناصر مأخوذة ر في كل مرة",
+      "pdfpage": 55
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "8-3 التوافيق",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "تمارين مراجعة نهاية الوحدة الثامنة",
+      "pdfpage": 60
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "9-1 مفكوك ذات الحدين باستخدام مثلث باسكال",
+      "pdfpage": 62
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "9-2 مفكوك ذات الحدين باستخدام الحد العام",
+      "pdfpage": 65
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "تمارين مراجعة نهاية الوحدة التاسعة",
+      "pdfpage": 68
+    }
+  ]
+}
