@@ -1,0 +1,122 @@
+{
+  "book": "cls2B_CB",
+  "name": "Team Together 6B Class Book - Grade 6",
+  "grade": "6",
+  "subject": "English",
+  "part": "2",
+  "kind": "student",
+  "pages": 111,
+  "readable": true,
+  "source": "ministry",
+  "note": "id cls2B_CB is the grade 6 semester 2 class book; offset +2, unit level",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 4 Happy homes"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 5 Favourite clothes"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 6 Adventures"
+    },
+    {
+      "unit": 4,
+      "title": "Reference"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Unit 4: Happy homes",
+      "pdfpage": 12
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "Unit 4 graded readers",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 5: Favourite clothes",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Unit 5 graded readers",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 6: Adventures",
+      "pdfpage": 64
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Unit 6 graded readers",
+      "pdfpage": 82
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "WOW! Learning Club 2",
+      "pdfpage": 90
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "Science: How can we compare materials?",
+      "pdfpage": 92
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Fun corner",
+      "pdfpage": 94
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Grammar reference",
+      "pdfpage": 97
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "How to write...",
+      "pdfpage": 98
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Get ready for...",
+      "pdfpage": 99
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Progress path",
+      "pdfpage": 100
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "Word list",
+      "pdfpage": 102
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "Graded readers activities",
+      "pdfpage": 104
+    }
+  ]
+}
