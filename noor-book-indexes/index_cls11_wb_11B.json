@@ -1,0 +1,270 @@
+{
+  "book": "cls11_wb_11B",
+  "name": "Engage with English Workbook Grade 11 Semester B (Post-Basic)",
+  "grade": 11,
+  "subject": "english",
+  "part": 2,
+  "kind": "workbook",
+  "pages": 96,
+  "readable": false,
+  "source": "ministry",
+  "note": "Image-only; unit starts read from page tops, some unit and theme 4 titles approximate.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Theme 1: The Brightest and Best"
+    },
+    {
+      "unit": 2,
+      "title": "Theme 2: Sources of Inspiration"
+    },
+    {
+      "unit": 3,
+      "title": "Theme 3: Beginnings and Endings"
+    },
+    {
+      "unit": 4,
+      "title": "Theme 4: Life Events and Celebrations"
+    },
+    {
+      "unit": 5,
+      "title": "Back matter"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Unit 1 Olympic Fever",
+      "pdfpage": 12
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "Unit 2 Reach for the Sky",
+      "pdfpage": 14
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "Unit 3 Shining Stars",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "Unit 4 Natural Record Breakers",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "Unit 5 The Highest Mountain in the World",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "Across Cultures China",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "Reading for Pleasure The Ferry Fox Run",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Unit 1 House of Musical Drama",
+      "pdfpage": 26
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Unit 2 Musical Genius",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "Unit 3 Jewel of a Ship",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "Unit 4 Couch Potatoes",
+      "pdfpage": 32
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Unit 5 Great Stories",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "Across Cultures Ireland",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "Reading for Pleasure A Unique Journey",
+      "pdfpage": 37
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 38
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 1 No Matter",
+      "pdfpage": 40
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Unit 2 Social Networking",
+      "pdfpage": 42
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "Unit 3 Remembering and Forgetting",
+      "pdfpage": 44
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "Unit 4 Dramatic Connections",
+      "pdfpage": 46
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "Unit 5 Volunteers",
+      "pdfpage": 48
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "Across Cultures Australia",
+      "pdfpage": 50
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "Reading for Pleasure The Country of the Blind",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 52
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Unit 1 Are You Old Enough",
+      "pdfpage": 54
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Unit 2 Life Challenges",
+      "pdfpage": 56
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "Unit 3 Tying the Knot",
+      "pdfpage": 58
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Unit 4 New Year",
+      "pdfpage": 60
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Unit 5 Festivals",
+      "pdfpage": 62
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "Across Cultures Japan",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "Reading for Pleasure Life Choices",
+      "pdfpage": 65
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "Review and Reflection",
+      "pdfpage": 66
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Communication Activities",
+      "pdfpage": 69
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Grammar Practice",
+      "pdfpage": 73
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "Reference Section",
+      "pdfpage": 80
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "Writing Guide",
+      "pdfpage": 81
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Grammar Reference",
+      "pdfpage": 85
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "Word List",
+      "pdfpage": 89
+    },
+    {
+      "unit": 5,
+      "lesson": 7,
+      "title": "Answers",
+      "pdfpage": 91
+    }
+  ]
+}
