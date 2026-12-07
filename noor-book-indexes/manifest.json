@@ -1,7 +1,7 @@
 {
-  "version": 132,
+  "version": 133,
   "updated": "2026-12-06",
-  "count": 150,
+  "count": 151,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1652,6 +1652,17 @@
       "readable": true,
       "lessons": 16,
       "file": "index_cls12_Social_It.json"
+    },
+    {
+      "id": "cls12_alaalm_hawli",
+      "grade": 12,
+      "subject": "social",
+      "part": 2,
+      "kind": "student",
+      "pages": 254,
+      "readable": true,
+      "lessons": 19,
+      "file": "index_cls12_alaalm_hawli.json"
     }
   ]
 }

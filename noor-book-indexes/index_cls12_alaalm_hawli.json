@@ -1,0 +1,154 @@
+{
+  "book": "cls12_alaalm_hawli",
+  "name": "العالم من حولي للصف الثاني عشر - الفصل الدراسي الأول والثاني",
+  "grade": 12,
+  "subject": "social",
+  "part": 2,
+  "kind": "student",
+  "pages": 254,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +3 (pdf=printed+3) at 12 footer anchors (pdf 20..240). Units 6, 19 lessons; contents has no page numbers, lesson starts found by header OCR and a visual check (lesson 8 at pdf 111).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "عالمنا... عالم متسارع متغير وبلا حدود"
+    },
+    {
+      "unit": 2,
+      "title": "الطاقة بين الواقع والمستقبل"
+    },
+    {
+      "unit": 3,
+      "title": "عالمنا... متنوع الثقافات، متجدد الأفكار"
+    },
+    {
+      "unit": 4,
+      "title": "حتمية الحوار... أنا والآخر"
+    },
+    {
+      "unit": 5,
+      "title": "التراث العالمي... بين أيدينا"
+    },
+    {
+      "unit": 6,
+      "title": "عالمُنا... كيف نسعد فيه؟"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "إنجازات الأوائل... طريق المستقبل",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "ثورات كبرى... تغير وجه العالم",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "عالم الغد... آمال وتحديات",
+      "pdfpage": 41
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الطاقة... حياة العالم",
+      "pdfpage": 54
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "النفط بين الاستمرارية والنفاد",
+      "pdfpage": 67
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الطاقة المتجددة... رؤية مستقبلية",
+      "pdfpage": 83
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "الثقافة الإنسانية، المفهوم والأهمية",
+      "pdfpage": 102
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الأقاليم الثقافية والهوية الوطنية",
+      "pdfpage": 111
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "الثقافة الوطنية العمانية والمتغيرات الراهنة",
+      "pdfpage": 122
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الحوار بين المنهجية وشروط النجاح",
+      "pdfpage": 142
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "تنوع الثقافات العالمية بين التعارف والحوار",
+      "pdfpage": 152
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "الحوار والتواصل الحضاري الدولي",
+      "pdfpage": 162
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "التراث العالمي... المفهوم والأهمية",
+      "pdfpage": 172
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "التراث العالمي... بين الهوية الوطنية والمسؤولية العالمية",
+      "pdfpage": 181
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "التراث العالمي... وثقافة السلام",
+      "pdfpage": 190
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "عُمان... والتراث العالمي",
+      "pdfpage": 199
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "مجتمع المعلومات... حضارة رقمية",
+      "pdfpage": 210
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "العالم بين قضايا البيئة... ومخاوف الغد",
+      "pdfpage": 224
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "عالمنا... نحو مستقبل مشرق للإنسانية",
+      "pdfpage": 238
+    }
+  ]
+}
