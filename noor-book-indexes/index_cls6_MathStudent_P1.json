@@ -1,0 +1,242 @@
+{
+  "book": "cls6_MathStudent_P1",
+  "name": "كتاب الطالب - الرياضيات - الصف السادس - الفصل الأول",
+  "grade": "6",
+  "subject": "الرياضيات",
+  "part": "1",
+  "kind": "student",
+  "pages": 82,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +3; lesson numbers as in contents",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الأعداد (1)"
+    },
+    {
+      "unit": 2,
+      "title": "القياس"
+    },
+    {
+      "unit": 3,
+      "title": "الهندسة"
+    },
+    {
+      "unit": 4,
+      "title": "الأعداد (2)"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 القيمة المكانية",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-2 ترتيب ومقارنة وتقريب الأعداد",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "2-1 المضاعفات والعوامل",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "2-2 الأعداد الفردية والأعداد الزوجية",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "2-3 الأعداد الأولية",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "3-1 الضرب والقسمة على 10 و100 و1000",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "3-2 استراتيجيات ذهنية للضرب (1)",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "4-1 جمع الأعداد العشرية",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "4-2 القسمة (1)",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "4-3 المتتاليات العددية",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "5-1 التعامل مع الطول",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "5-2 رسم الخطوط",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "6-1 الجداول الزمنية",
+      "pdfpage": 37
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "6-2 التقويمات",
+      "pdfpage": 39
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "7-1 المساحة والمحيط (1)",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "8-1 تمييز المضلعات",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "8-2 خصائص الأشكال ثلاثية الأبعاد ومقاطعها العرضية",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "8-3 الشبكات",
+      "pdfpage": 47
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "9-1 الزوايا في المثلثات",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "10-1 وصف الانسحاب",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "10-2 انعكاس الأشكال",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "10-3 الدوران على الشبكة",
+      "pdfpage": 55
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "11-1 نظام الأعداد (1)",
+      "pdfpage": 57
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "11-2 تاريخ الأعداد",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "12-1 النظام العشري",
+      "pdfpage": 61
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "12-2 العمليات على الأعداد العشرية",
+      "pdfpage": 63
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "12-3 تطبيقات على الأعداد العشرية",
+      "pdfpage": 65
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "13-1 الأعداد الموجبة والأعداد السالبة",
+      "pdfpage": 67
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "14-1 المضاعفات المشتركة",
+      "pdfpage": 69
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "14-2 استراتيجيات ذهنية للجمع والطرح",
+      "pdfpage": 71
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "14-3 استراتيجيات ذهنية للضرب (2)",
+      "pdfpage": 73
+    },
+    {
+      "unit": 4,
+      "lesson": 10,
+      "title": "15-1 قواعد قابلية القسمة",
+      "pdfpage": 75
+    },
+    {
+      "unit": 4,
+      "lesson": 11,
+      "title": "15-2 الضرب",
+      "pdfpage": 77
+    },
+    {
+      "unit": 4,
+      "lesson": 12,
+      "title": "15-3 القسمة (2)",
+      "pdfpage": 79
+    },
+    {
+      "unit": 4,
+      "lesson": 13,
+      "title": "16-1 الأعداد الخاصة",
+      "pdfpage": 80
+    }
+  ]
+}
