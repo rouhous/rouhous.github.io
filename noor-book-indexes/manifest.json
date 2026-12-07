@@ -1,7 +1,7 @@
 {
-  "version": 140,
+  "version": 141,
   "updated": "2026-12-06",
-  "count": 158,
+  "count": 159,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1740,6 +1740,17 @@
       "readable": false,
       "lessons": 28,
       "file": "index_cls5_Islamic_P2.json"
+    },
+    {
+      "id": "cls5_Arabic_P1",
+      "grade": 5,
+      "subject": "arabic",
+      "part": 1,
+      "kind": "student",
+      "pages": 196,
+      "readable": false,
+      "lessons": 27,
+      "file": "index_cls5_Arabic_P1.json"
     }
   ]
 }
