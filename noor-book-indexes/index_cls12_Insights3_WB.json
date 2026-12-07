@@ -1,0 +1,456 @@
+{
+  "book": "cls12_Insights3_WB",
+  "name": "English Insights 3 Workbook (Grade 12)",
+  "grade": 12,
+  "subject": "english",
+  "part": 1,
+  "kind": "workbook",
+  "pages": 152,
+  "readable": true,
+  "source": "ministry",
+  "note": "No contents page; headings scanned from text layer. Offset +4 (pdf12=1A p8, pdf116=p112).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Revision"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 1: The arts"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 2: Doing the right thing"
+    },
+    {
+      "unit": 4,
+      "title": "Review 1-2"
+    },
+    {
+      "unit": 5,
+      "title": "Unit 3: Living in a changing world"
+    },
+    {
+      "unit": 6,
+      "title": "Unit 4: Higher education"
+    },
+    {
+      "unit": 7,
+      "title": "Review 3-4"
+    },
+    {
+      "unit": 8,
+      "title": "Unit 5: Important events"
+    },
+    {
+      "unit": 9,
+      "title": "Unit 6: Get to work"
+    },
+    {
+      "unit": 10,
+      "title": "Review 5-6"
+    },
+    {
+      "unit": 11,
+      "title": "Unit 7: The economy"
+    },
+    {
+      "unit": 12,
+      "title": "Unit 8: Crossing borders"
+    },
+    {
+      "unit": 13,
+      "title": "Review 7-8"
+    },
+    {
+      "unit": 14,
+      "title": "Back matter"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Revision",
+      "pdfpage": 7
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "1A The arts",
+      "pdfpage": 12
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "1B Grammar",
+      "pdfpage": 14
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "1C Reading",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "1D Everyday English",
+      "pdfpage": 18
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "1 Writing Insights",
+      "pdfpage": 20
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "1 Word lists",
+      "pdfpage": 23
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "2A Doing the right thing",
+      "pdfpage": 24
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "2B Grammar",
+      "pdfpage": 26
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "2C Reading",
+      "pdfpage": 28
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "2D Everyday English",
+      "pdfpage": 30
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "2 Writing Insights",
+      "pdfpage": 32
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "2 Word lists",
+      "pdfpage": 35
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "U1 and 2 Review",
+      "pdfpage": 31
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "3A Living in a changing world",
+      "pdfpage": 38
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "3B Grammar",
+      "pdfpage": 40
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "3C Reading",
+      "pdfpage": 42
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "3D Everyday English",
+      "pdfpage": 44
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "3 Writing Insights",
+      "pdfpage": 46
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "3 Word lists",
+      "pdfpage": 49
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "4A Higher education",
+      "pdfpage": 50
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "4B Grammar",
+      "pdfpage": 52
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "4C Reading",
+      "pdfpage": 54
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "4D Everyday English",
+      "pdfpage": 56
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "4 Writing Insights",
+      "pdfpage": 58
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "4 Word lists",
+      "pdfpage": 61
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "U3 and 4 Review",
+      "pdfpage": 57
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "5A Important events",
+      "pdfpage": 64
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "5B Grammar",
+      "pdfpage": 66
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "5C Reading",
+      "pdfpage": 68
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "5D Everyday English",
+      "pdfpage": 70
+    },
+    {
+      "unit": 8,
+      "lesson": 5,
+      "title": "5 Writing Insights",
+      "pdfpage": 72
+    },
+    {
+      "unit": 8,
+      "lesson": 6,
+      "title": "5 Word list",
+      "pdfpage": 74
+    },
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "6A Get to work",
+      "pdfpage": 76
+    },
+    {
+      "unit": 9,
+      "lesson": 2,
+      "title": "6B Grammar",
+      "pdfpage": 78
+    },
+    {
+      "unit": 9,
+      "lesson": 3,
+      "title": "6C Reading",
+      "pdfpage": 80
+    },
+    {
+      "unit": 9,
+      "lesson": 4,
+      "title": "6D Everyday English",
+      "pdfpage": 82
+    },
+    {
+      "unit": 9,
+      "lesson": 5,
+      "title": "6 Writing Insights",
+      "pdfpage": 84
+    },
+    {
+      "unit": 9,
+      "lesson": 6,
+      "title": "6 Word lists",
+      "pdfpage": 86
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "U5 and 6 Review",
+      "pdfpage": 87
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "7A The economy",
+      "pdfpage": 90
+    },
+    {
+      "unit": 11,
+      "lesson": 2,
+      "title": "7B Grammar",
+      "pdfpage": 92
+    },
+    {
+      "unit": 11,
+      "lesson": 3,
+      "title": "7C Reading",
+      "pdfpage": 94
+    },
+    {
+      "unit": 11,
+      "lesson": 4,
+      "title": "7D Everyday English",
+      "pdfpage": 96
+    },
+    {
+      "unit": 11,
+      "lesson": 5,
+      "title": "7 Writing Insights",
+      "pdfpage": 98
+    },
+    {
+      "unit": 11,
+      "lesson": 6,
+      "title": "7 Word lists",
+      "pdfpage": 100
+    },
+    {
+      "unit": 12,
+      "lesson": 1,
+      "title": "8A Crossing borders",
+      "pdfpage": 102
+    },
+    {
+      "unit": 12,
+      "lesson": 2,
+      "title": "8B Grammar",
+      "pdfpage": 104
+    },
+    {
+      "unit": 12,
+      "lesson": 3,
+      "title": "8C Reading",
+      "pdfpage": 106
+    },
+    {
+      "unit": 12,
+      "lesson": 4,
+      "title": "8D Everyday English",
+      "pdfpage": 108
+    },
+    {
+      "unit": 12,
+      "lesson": 5,
+      "title": "8 Writing Insights",
+      "pdfpage": 110
+    },
+    {
+      "unit": 12,
+      "lesson": 6,
+      "title": "8 Word lists",
+      "pdfpage": 112
+    },
+    {
+      "unit": 13,
+      "lesson": 1,
+      "title": "U7 and 8 Review",
+      "pdfpage": 113
+    },
+    {
+      "unit": 14,
+      "lesson": 1,
+      "title": "Reading Insights U1",
+      "pdfpage": 116
+    },
+    {
+      "unit": 14,
+      "lesson": 2,
+      "title": "Reading Insights U2",
+      "pdfpage": 118
+    },
+    {
+      "unit": 14,
+      "lesson": 3,
+      "title": "Reading Insights U3",
+      "pdfpage": 120
+    },
+    {
+      "unit": 14,
+      "lesson": 4,
+      "title": "Reading Insights U4",
+      "pdfpage": 122
+    },
+    {
+      "unit": 14,
+      "lesson": 5,
+      "title": "Reading Insights U5",
+      "pdfpage": 124
+    },
+    {
+      "unit": 14,
+      "lesson": 6,
+      "title": "Reading Insights U6",
+      "pdfpage": 126
+    },
+    {
+      "unit": 14,
+      "lesson": 7,
+      "title": "Reading Insights U7",
+      "pdfpage": 128
+    },
+    {
+      "unit": 14,
+      "lesson": 8,
+      "title": "Reading Insights U8",
+      "pdfpage": 130
+    },
+    {
+      "unit": 14,
+      "lesson": 9,
+      "title": "DVD worksheets",
+      "pdfpage": 132
+    },
+    {
+      "unit": 14,
+      "lesson": 10,
+      "title": "Audio CD track list",
+      "pdfpage": 140
+    },
+    {
+      "unit": 14,
+      "lesson": 11,
+      "title": "Workbook answer key",
+      "pdfpage": 141
+    }
+  ]
+}
