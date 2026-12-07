@@ -1,7 +1,7 @@
 {
-  "version": 92,
+  "version": 93,
   "updated": "2026-12-06",
-  "count": 112,
+  "count": 113,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1234,6 +1234,17 @@
       "readable": false,
       "lessons": 13,
       "file": "index_cls11_Watani.json"
+    },
+    {
+      "id": "cls11_hadhara_Alislamia",
+      "grade": 11,
+      "subject": "social",
+      "part": 2,
+      "kind": "student",
+      "pages": 168,
+      "readable": true,
+      "lessons": 15,
+      "file": "index_cls11_hadhara_Alislamia.json"
     }
   ]
 }
