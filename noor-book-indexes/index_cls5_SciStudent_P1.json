@@ -1,0 +1,194 @@
+{
+  "book": "cls5_SciStudent_P1",
+  "name": "العلوم الصف الخامس كتاب الطالب الفصل الأول",
+  "grade": 5,
+  "subject": "science",
+  "part": 1,
+  "kind": "student",
+  "pages": 80,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf 13 (read as image). Offset +2 verified at 12 footer anchors pdf16-70. Footer says 141 PGS but the file has 80 pages (shorter than the printed layout).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "1 استقصاء نمو النبات"
+    },
+    {
+      "unit": 2,
+      "title": "2 دورة حياة النباتات الزهرية"
+    },
+    {
+      "unit": 3,
+      "title": "3 حالات المادة"
+    },
+    {
+      "unit": 4,
+      "title": "ملاحق"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 البذور",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-2 كيف تنمو البذور؟",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-3 استقصاء عملية الإنبات",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1-4 ماذا يحتاج النبات كي ينمو؟",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "1-5 النبات والضوء",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "1-6 تحقق من تقدمك",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1 لماذا يحتوي النبات على أزهار؟",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-2 كيف تنتشر البذور؟",
+      "pdfpage": 32
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2-3 طرق أخرى لانتشار البذور",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "2-4 أجزاء الزهرة",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "2-5 التلقيح",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "2-6 استقصاء التلقيح",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "2-7 دورة حياة النبات",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "2-8 تحقق من تقدمك",
+      "pdfpage": 44
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1 التبخر",
+      "pdfpage": 46
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3-2 لماذا يعد التبخر مفيدا؟",
+      "pdfpage": 48
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3-3 استقصاء التبخر",
+      "pdfpage": 50
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "3-4 استقصاء التبخر من المحلول",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "3-5 التكثيف",
+      "pdfpage": 54
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "3-6 دورة الماء في الطبيعة",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "3-7 الغليان",
+      "pdfpage": 58
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "3-8 الانصهار",
+      "pdfpage": 60
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "3-9 من مخترع تدريج درجة الحرارة؟",
+      "pdfpage": 62
+    },
+    {
+      "unit": 3,
+      "lesson": 10,
+      "title": "3-10 تحقق من تقدمك",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "مهارات الاستقصاء العلمي",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "قاموس المصطلحات",
+      "pdfpage": 70
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "قائمة رموز QR للمواد الإثرائية",
+      "pdfpage": 73
+    }
+  ]
+}

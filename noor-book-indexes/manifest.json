@@ -1,7 +1,7 @@
 {
-  "version": 150,
+  "version": 151,
   "updated": "2026-12-06",
-  "count": 168,
+  "count": 169,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1850,6 +1850,17 @@
       "readable": false,
       "lessons": 49,
       "file": "index_cls5_Math_AB_P2.json"
+    },
+    {
+      "id": "cls5_SciStudent_P1",
+      "grade": 5,
+      "subject": "science",
+      "part": 1,
+      "kind": "student",
+      "pages": 80,
+      "readable": false,
+      "lessons": 27,
+      "file": "index_cls5_SciStudent_P1.json"
     }
   ]
 }
