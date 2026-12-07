@@ -1,0 +1,258 @@
+{
+  "book": "english_courseb_g12p2_Classical",
+  "name": "Engage with English Coursebook Grade 12B",
+  "grade": 12,
+  "subject": "english",
+  "part": 2,
+  "kind": "student",
+  "pages": 79,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +12 verified from text-layer page numbers (13->1,30->18,78->66); themes from contents page.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Theme 1: News and the Media"
+    },
+    {
+      "unit": 2,
+      "title": "Theme 2: Work and Careers"
+    },
+    {
+      "unit": 3,
+      "title": "Theme 3: Health and Safety"
+    },
+    {
+      "unit": 4,
+      "title": "Theme 4: Citizenship"
+    },
+    {
+      "unit": 5,
+      "title": "End matter"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Theme opener",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "Reading",
+      "pdfpage": 14
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "Grammar",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "Vocabulary",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "Listening & Speaking",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "Writing",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "Across Cultures",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "Reading for Pleasure",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "Review",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Theme opener",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Reading",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "Grammar",
+      "pdfpage": 32
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "Vocabulary",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Listening & Speaking",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "Writing",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "Across Cultures",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "Reading for Pleasure",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "Review",
+      "pdfpage": 44
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Theme opener",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Reading",
+      "pdfpage": 46
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "Grammar",
+      "pdfpage": 48
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "Vocabulary",
+      "pdfpage": 50
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "Listening & Speaking",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "Writing",
+      "pdfpage": 54
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "Across Cultures",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "Reading for Pleasure",
+      "pdfpage": 58
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "Review",
+      "pdfpage": 60
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Theme opener",
+      "pdfpage": 61
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Reading",
+      "pdfpage": 62
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "Grammar",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Vocabulary",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Listening & Speaking",
+      "pdfpage": 68
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "Writing",
+      "pdfpage": 70
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "Across Cultures",
+      "pdfpage": 72
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "Reading for Pleasure",
+      "pdfpage": 74
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "Review",
+      "pdfpage": 76
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Communication Activities",
+      "pdfpage": 77
+    }
+  ]
+}
