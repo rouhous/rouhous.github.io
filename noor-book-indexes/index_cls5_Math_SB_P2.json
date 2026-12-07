@@ -1,0 +1,204 @@
+{
+  "book": "cls5_Math_SB_P2",
+  "name": "الرياضيات الصف الخامس كتاب الطالب الفصل الثاني",
+  "grade": 5,
+  "subject": "math",
+  "part": 2,
+  "kind": "student",
+  "pages": 78,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf 13-14 (read as images). Offset +1 verified at 12 footer anchors. Image/garbled text layer.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "معالجة البيانات"
+    },
+    {
+      "unit": 2,
+      "title": "القياس (1)"
+    },
+    {
+      "unit": 3,
+      "title": "الأعداد"
+    },
+    {
+      "unit": 4,
+      "title": "الهندسة"
+    },
+    {
+      "unit": 5,
+      "title": "القياس (2)"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "15-1 الأسئلة والاستبيانات",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "15-2 فحص البيانات",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "16-1 الاحتمال",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "17-1 الرسم البياني الخطي",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "18-1 إيجاد المنوال",
+      "pdfpage": 27
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "19-1 قياس الخطوط ورسمها",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "20-1 قياس الوقت",
+      "pdfpage": 31
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "20-2 استخدام التقويمات",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "21-1 المساحة (2)",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "21-2 المحيط (2)",
+      "pdfpage": 37
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "22-1 استخدام الاستراتيجيات الذهنية",
+      "pdfpage": 39
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "23-1 التعامل مع الأعداد العشرية والكسور العشرية",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "24-1 النسب المئوية",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "24-2 الكسور المتكافئة والكسور العشرية والنسب المئوية",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "24-3 الأعداد الكسرية والكسور غير الاعتيادية",
+      "pdfpage": 47
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "25-1 الجمع والطرح (2)",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "25-2 الكسور والقسمة",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "25-3 استخدام العمليات العكسية والأقواس",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "26-1 النسبة والتناسب",
+      "pdfpage": 55
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "27-1 الزوايا",
+      "pdfpage": 57
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "28-1 المثلثات (2)",
+      "pdfpage": 61
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "28-2 التماثل في المضلعات",
+      "pdfpage": 63
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "28-3 التماثل في الأنماط",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "28-4 الأشكال ثلاثية الأبعاد والشبكات",
+      "pdfpage": 65
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "29-1 الإحداثيات والتحويلات الهندسية",
+      "pdfpage": 67
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "30-1 الحجم والسعة والكتلة",
+      "pdfpage": 69
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "31-1 المزيد عن الوقت",
+      "pdfpage": 71
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "32-1 المساحة والمحيط",
+      "pdfpage": 75
+    }
+  ]
+}
