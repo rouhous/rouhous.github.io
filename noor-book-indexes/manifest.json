@@ -1,7 +1,7 @@
 {
-  "version": 117,
+  "version": 118,
   "updated": "2026-12-06",
-  "count": 135,
+  "count": 136,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1487,6 +1487,17 @@
       "readable": true,
       "lessons": 30,
       "file": "index_cls12_Phys_P1.json"
+    },
+    {
+      "id": "cls12_PhysWB_P1",
+      "grade": 12,
+      "subject": "physics",
+      "part": 1,
+      "kind": "workbook",
+      "pages": 178,
+      "readable": false,
+      "lessons": 36,
+      "file": "index_cls12_PhysWB_P1.json"
     }
   ]
 }
