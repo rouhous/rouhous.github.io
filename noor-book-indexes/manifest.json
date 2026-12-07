@@ -1,7 +1,7 @@
 {
-  "version": 73,
+  "version": 74,
   "updated": "2026-12-06",
-  "count": 93,
+  "count": 94,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1025,6 +1025,17 @@
       "readable": true,
       "lessons": 11,
       "file": "index_cls11_Student_Science_Environment.json"
+    },
+    {
+      "id": "cls11_Student_Science_Environment_P2",
+      "grade": 11,
+      "subject": "environmental_science",
+      "part": 2,
+      "kind": "student",
+      "pages": 155,
+      "readable": true,
+      "lessons": 10,
+      "file": "index_cls11_Student_Science_Environment_P2.json"
     }
   ]
 }

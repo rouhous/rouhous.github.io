@@ -1,0 +1,88 @@
+{
+  "book": "cls11_Student_Science_Environment_P2",
+  "name": "Environmental Science Student Book Grade 11 Semester 2",
+  "grade": 11,
+  "subject": "environmental_science",
+  "part": 2,
+  "kind": "student",
+  "pages": 155,
+  "readable": true,
+  "source": "ministry",
+  "note": "Units numbered 5-7. Offset +2.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "المياه"
+    },
+    {
+      "unit": 2,
+      "title": "إدارة الموارد"
+    },
+    {
+      "unit": 3,
+      "title": "إدارة إمدادات المياه"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "5-1 الذرّات والترابط",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "5-2 الذوبانية في الماء",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "5-3 الكثافة والضغط",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "6-1 الأمن الغذائي",
+      "pdfpage": 58
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "6-2 موارد الطاقة",
+      "pdfpage": 72
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "6-3 إدارة النفايات",
+      "pdfpage": 86
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "7-1 توزيع المياه العالمي",
+      "pdfpage": 112
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "7-2 الأمن المائي",
+      "pdfpage": 117
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "7-3 استراتيجيات إدارة إمدادات المياه",
+      "pdfpage": 126
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "قائمة المصطلحات",
+      "pdfpage": 148
+    }
+  ]
+}
