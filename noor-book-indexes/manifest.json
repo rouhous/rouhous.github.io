@@ -1,7 +1,7 @@
 {
-  "version": 146,
+  "version": 147,
   "updated": "2026-12-06",
-  "count": 164,
+  "count": 165,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1806,6 +1806,17 @@
       "readable": true,
       "lessons": 11,
       "file": "index_cls5B_AB.json"
+    },
+    {
+      "id": "Math Talib cls5 p1",
+      "grade": 5,
+      "subject": "math",
+      "part": 1,
+      "kind": "student",
+      "pages": 78,
+      "readable": false,
+      "lessons": 33,
+      "file": "index_Math Talib cls5 p1.json"
     }
   ]
 }

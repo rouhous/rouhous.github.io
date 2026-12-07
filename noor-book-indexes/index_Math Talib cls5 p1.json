@@ -1,0 +1,270 @@
+{
+  "book": "Math Talib cls5 p1",
+  "name": "الرياضيات الصف الخامس كتاب الطالب الفصل الأول (طبعة 1448هـ/2026)",
+  "grade": 5,
+  "subject": "math",
+  "part": 1,
+  "kind": "student",
+  "pages": 78,
+  "readable": false,
+  "source": "ministry",
+  "note": "IMAGE-ONLY. Contents pdf 11-12 (read as images). Offset +1 verified at 12 footer anchors. Edition 1448/2026 (current). Unit numbers per contents.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة 1"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة 2"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة 3"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة 4"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة 5"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة 6"
+    },
+    {
+      "unit": 7,
+      "title": "الوحدة 7"
+    },
+    {
+      "unit": 8,
+      "title": "الوحدة 8"
+    },
+    {
+      "unit": 9,
+      "title": "الوحدة 9"
+    },
+    {
+      "unit": 10,
+      "title": "الوحدة 10"
+    },
+    {
+      "unit": 11,
+      "title": "الوحدة 11"
+    },
+    {
+      "unit": 12,
+      "title": "الوحدة 12"
+    },
+    {
+      "unit": 13,
+      "title": "الوحدة 13"
+    },
+    {
+      "unit": 14,
+      "title": "الوحدة 14"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "القيمة المكانية",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الترتيب والتقريب",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "المتتاليات (1)",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الجمع والطرح (1)",
+      "pdfpage": 19
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "جمع المزيد من الأعداد",
+      "pdfpage": 21
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "حقائق الضرب والقسمة",
+      "pdfpage": 24
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الطرق الكتابية للضرب",
+      "pdfpage": 27
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "تدريبات ضرب إضافية",
+      "pdfpage": 29
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "الطرق الكتابية للقسمة",
+      "pdfpage": 30
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "المضاعفات والأعداد المربعة",
+      "pdfpage": 31
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "اختبارات قابلية القسمة",
+      "pdfpage": 33
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "العوامل",
+      "pdfpage": 35
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الخطوط المتوازية والمتعامدة",
+      "pdfpage": 37
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "المثلثات",
+      "pdfpage": 39
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "المكعب ومتوازي المستطيلات",
+      "pdfpage": 41
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "الإحداثيات",
+      "pdfpage": 43
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "الانسحاب والانعكاس",
+      "pdfpage": 45
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "الكتلة",
+      "pdfpage": 47
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "قراءة الوقت",
+      "pdfpage": 49
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "الجداول الزمنية",
+      "pdfpage": 51
+    },
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "المساحة (1)",
+      "pdfpage": 53
+    },
+    {
+      "unit": 9,
+      "lesson": 2,
+      "title": "المحيط (1)",
+      "pdfpage": 55
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "المتتاليات (2)",
+      "pdfpage": 57
+    },
+    {
+      "unit": 10,
+      "lesson": 2,
+      "title": "العبارات العامة",
+      "pdfpage": 59
+    },
+    {
+      "unit": 10,
+      "lesson": 3,
+      "title": "الأعداد الموجبة والسالبة",
+      "pdfpage": 60
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "النظام العشري",
+      "pdfpage": 62
+    },
+    {
+      "unit": 12,
+      "lesson": 1,
+      "title": "حقائق الأعداد العشرية",
+      "pdfpage": 64
+    },
+    {
+      "unit": 12,
+      "lesson": 2,
+      "title": "استراتيجيات عمليات الضرب",
+      "pdfpage": 65
+    },
+    {
+      "unit": 12,
+      "lesson": 3,
+      "title": "المضاعفة والتصنيف",
+      "pdfpage": 67
+    },
+    {
+      "unit": 13,
+      "lesson": 1,
+      "title": "الطرح",
+      "pdfpage": 69
+    },
+    {
+      "unit": 13,
+      "lesson": 2,
+      "title": "الجمع",
+      "pdfpage": 71
+    },
+    {
+      "unit": 13,
+      "lesson": 3,
+      "title": "جمع وطرح المبالغ المالية",
+      "pdfpage": 73
+    },
+    {
+      "unit": 14,
+      "lesson": 1,
+      "title": "الضرب والقسمة",
+      "pdfpage": 75
+    }
+  ]
+}
