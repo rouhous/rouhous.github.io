@@ -1,7 +1,7 @@
 {
-  "version": 100,
+  "version": 102,
   "updated": "2026-12-06",
-  "count": 120,
+  "count": 121,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1322,6 +1322,17 @@
       "readable": true,
       "lessons": 35,
       "file": "index_cls12_Muunis_P2.json"
+    },
+    {
+      "id": "cls12_cb_12A",
+      "grade": 12,
+      "subject": "english",
+      "part": 1,
+      "kind": "student",
+      "pages": 84,
+      "readable": true,
+      "lessons": 25,
+      "file": "index_cls12_cb_12A.json"
     }
   ]
 }
