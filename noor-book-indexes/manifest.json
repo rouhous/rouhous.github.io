@@ -1,7 +1,7 @@
 {
-  "version": 133,
+  "version": 134,
   "updated": "2026-12-06",
-  "count": 151,
+  "count": 152,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1663,6 +1663,17 @@
       "readable": true,
       "lessons": 19,
       "file": "index_cls12_alaalm_hawli.json"
+    },
+    {
+      "id": "cls12_Watani",
+      "grade": 12,
+      "subject": "social",
+      "part": 3,
+      "kind": "student",
+      "pages": 120,
+      "readable": true,
+      "lessons": 12,
+      "file": "index_cls12_Watani.json"
     }
   ]
 }
