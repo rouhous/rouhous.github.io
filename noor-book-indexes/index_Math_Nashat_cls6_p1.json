@@ -1,0 +1,252 @@
+{
+  "book": "Math_Nashat_cls6_p1",
+  "name": "كتاب النشاط - الرياضيات - الصف السادس - الفصل الأول",
+  "grade": "6",
+  "subject": "الرياضيات",
+  "part": "1",
+  "kind": "activity",
+  "pages": 111,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +2; titles from contents, lesson numbering omitted",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الأعداد (1)"
+    },
+    {
+      "unit": 2,
+      "title": "القياس"
+    },
+    {
+      "unit": 3,
+      "title": "الهندسة"
+    },
+    {
+      "unit": 4,
+      "title": "الأعداد (2)"
+    },
+    {
+      "unit": 5,
+      "title": "المصادر"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "القيمة المكانية والترتيب والتقريب (الأعداد الكاملة)",
+      "pdfpage": 12
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "المضاعفات والعوامل والأعداد الفردية والزوجية",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "الأعداد الأولية",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "المضاعفات والعوامل والأعداد الأولية",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "استراتيجيات الضرب",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "الضرب والقسمة",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "المتتاليات العددية (أ)",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "المتتاليات العددية (ب)",
+      "pdfpage": 31
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "نظام الأعداد",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "رسم وقياس الخطوط والزوايا",
+      "pdfpage": 36
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "المضلعات",
+      "pdfpage": 38
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الأشكال ثلاثية الأبعاد (أ)",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "الأشكال ثلاثية الأبعاد (ب)",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "الأشكال ثلاثية الأبعاد والشبكات",
+      "pdfpage": 46
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "الزوايا في المثلثات",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "التحويلات على الشبكة",
+      "pdfpage": 52
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "تحويل الأشكال",
+      "pdfpage": 54
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الأرقام في الحضارة اليونانية القديمة",
+      "pdfpage": 57
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "النظام العشري",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "جمع وطرح الأعداد العشرية",
+      "pdfpage": 62
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الأعداد الموجبة والأعداد السالبة (أ)",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "الأعداد العشرية والأعداد السالبة (ب)",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "استراتيجيات ذهنية للتعامل مع الجمع والطرح",
+      "pdfpage": 70
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "الاستراتيجيات الذهنية",
+      "pdfpage": 72
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "قواعد قابلية القسمة",
+      "pdfpage": 75
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "الضرب",
+      "pdfpage": 77
+    },
+    {
+      "unit": 4,
+      "lesson": 10,
+      "title": "القسمة (أ)",
+      "pdfpage": 79
+    },
+    {
+      "unit": 4,
+      "lesson": 11,
+      "title": "الضرب والقسمة (2) (ب)",
+      "pdfpage": 81
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "المصدر 1: بطاقات العوامل وقابلية القسمة",
+      "pdfpage": 87
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "المصدر 2: جدول القيمة المكانية",
+      "pdfpage": 89
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "المصدر 3: الشبكات",
+      "pdfpage": 91
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "المصدر 4: ترتيب الأعداد العشرية",
+      "pdfpage": 101
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "المصدر 5: الجمع وصولا إلى الرقم 10",
+      "pdfpage": 103
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "المصدر 6: مقارنة الأرقام",
+      "pdfpage": 105
+    },
+    {
+      "unit": 5,
+      "lesson": 7,
+      "title": "المصدر 7: ربط عمليات القسمة بنواتجها",
+      "pdfpage": 107
+    },
+    {
+      "unit": 5,
+      "lesson": 8,
+      "title": "المصدر 8: الضرب على طريقة لعبة الجولف",
+      "pdfpage": 109
+    }
+  ]
+}
