@@ -1,0 +1,130 @@
+{
+  "book": "cls5_cb_5A",
+  "name": "English Class Book 5A (Oman, Team Together)",
+  "grade": 5,
+  "subject": "english",
+  "part": 1,
+  "kind": "student",
+  "pages": 116,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +2 at 11 footer anchors. Text layer present. Semester 1 class book.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Welcome"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 1: Talent show"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 2: Then and now"
+    },
+    {
+      "unit": 4,
+      "title": "Unit 3: Let's explore!"
+    },
+    {
+      "unit": 5,
+      "title": "Unit 4: Off to the shops"
+    },
+    {
+      "unit": 6,
+      "title": "Extras"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Welcome back",
+      "pdfpage": 12
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Talent show",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Unit 1 graded readers",
+      "pdfpage": 30
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Then and now",
+      "pdfpage": 38
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Unit 2 graded readers",
+      "pdfpage": 52
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Let's explore!",
+      "pdfpage": 60
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Unit 3 graded readers",
+      "pdfpage": 74
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Off to the shops",
+      "pdfpage": 82
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Unit 4 graded readers",
+      "pdfpage": 96
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "Bo's Learning Club 1",
+      "pdfpage": 104
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "Science: The solar system",
+      "pdfpage": 106
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "Solve it",
+      "pdfpage": 108
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "Grammar reference",
+      "pdfpage": 109
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "Progress path",
+      "pdfpage": 110
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "Word list",
+      "pdfpage": 112
+    }
+  ]
+}
