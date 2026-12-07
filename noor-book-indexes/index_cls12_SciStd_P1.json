@@ -1,0 +1,110 @@
+{
+  "book": "cls12_SciStd_P1",
+  "name": "علوم البيئة للصف الثاني عشر - كتاب الطالب - الفصل الأول",
+  "grade": 12,
+  "subject": "environmental_science",
+  "part": 1,
+  "kind": "student",
+  "pages": 184,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +2 (pdf=printed+2) at 14 footer anchors (pdf 22..173). Units 1-4. Glossary p171.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "فسيولوجيا الكائنات الحية البحرية"
+    },
+    {
+      "unit": 2,
+      "title": "الطاقة في النظم البيئية البحرية"
+    },
+    {
+      "unit": 3,
+      "title": "إدارة الغلاف الجوي"
+    },
+    {
+      "unit": 4,
+      "title": "إدارة تغير المناخ"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 التركيب العام للخلية",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-2 حركة المواد",
+      "pdfpage": 36
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-3 تبادل الغازات",
+      "pdfpage": 41
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1-4 التنظيم الأسموزي",
+      "pdfpage": 51
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1 التمثيل الضوئي",
+      "pdfpage": 69
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-2 التمثيل الكيميائي",
+      "pdfpage": 79
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2-3 التنفس",
+      "pdfpage": 82
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1 الترسيب الحمضي والضباب الدخاني الكيميائي الضوئي",
+      "pdfpage": 100
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3-2 إدارة تلوث الهواء",
+      "pdfpage": 108
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3-3 استنفاد الأوزون",
+      "pdfpage": 115
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4-1 تغير المناخ",
+      "pdfpage": 133
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4-2 تأثيرات تغير المناخ",
+      "pdfpage": 142
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "4-3 إدارة تغير المناخ",
+      "pdfpage": 151
+    }
+  ]
+}
