@@ -1,7 +1,7 @@
 {
-  "version": 168,
+  "version": 169,
   "updated": "2026-12-06",
-  "count": 186,
+  "count": 187,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2048,6 +2048,17 @@
       "readable": true,
       "lessons": 36,
       "file": "index_Math_Nashat_cls6_p1.json"
+    },
+    {
+      "id": "cls6_F2_Math_ExBook",
+      "grade": "6",
+      "subject": "الرياضيات",
+      "part": "2",
+      "kind": "activity",
+      "pages": 94,
+      "readable": true,
+      "lessons": 35,
+      "file": "index_cls6_F2_Math_ExBook.json"
     }
   ]
 }

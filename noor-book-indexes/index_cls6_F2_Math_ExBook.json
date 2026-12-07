@@ -1,0 +1,250 @@
+{
+  "book": "cls6_F2_Math_ExBook",
+  "name": "كتاب النشاط - الرياضيات - الصف السادس - الفصل الثاني",
+  "grade": "6",
+  "subject": "الرياضيات",
+  "part": "2",
+  "kind": "activity",
+  "pages": 94,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +1; titles from contents, lesson numbering omitted",
+  "units": [
+    {
+      "unit": 1,
+      "title": "القياس"
+    },
+    {
+      "unit": 2,
+      "title": "معالجة البيانات"
+    },
+    {
+      "unit": 3,
+      "title": "العدد"
+    },
+    {
+      "unit": 4,
+      "title": "القياس (2)"
+    },
+    {
+      "unit": 5,
+      "title": "الهندسة"
+    },
+    {
+      "unit": 6,
+      "title": "أوراق المصادر"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الوقت",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "المناطق الزمنية",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "المساحة والمحيط (أ)",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "المساحة والمحيط (ب)",
+      "pdfpage": 19
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الرسم البياني والبيانات",
+      "pdfpage": 22
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "البيانات والرسم البياني والمخططات الدائرية",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "المنوال والمدى",
+      "pdfpage": 28
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الوسط الحسابي والوسيط",
+      "pdfpage": 30
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "الإحصاء في حياتنا اليومية",
+      "pdfpage": 32
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "الاحتمال",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "الاحتمال والمقياس الإحصائي",
+      "pdfpage": 36
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "الضرب",
+      "pdfpage": 39
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "القسمة",
+      "pdfpage": 41
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "قوانين الحساب",
+      "pdfpage": 43
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "الكسور",
+      "pdfpage": 45
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "الأعداد الكسرية والكسور غير الاعتيادية",
+      "pdfpage": 47
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "الكسور والكسور العشرية",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "الكسور (ب)",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "النسب المئوية",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "الكسور العشرية والنسب المئوية",
+      "pdfpage": 55
+    },
+    {
+      "unit": 3,
+      "lesson": 10,
+      "title": "النسبة والتناسب (1)",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 11,
+      "title": "النسبة والتناسب (2)",
+      "pdfpage": 59
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "القياسات المترية والإنجليزية (أ)",
+      "pdfpage": 61
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "القياسات المترية والإنجليزية (ب)",
+      "pdfpage": 63
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "الكتلة والسعة",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الطول والمسافة",
+      "pdfpage": 69
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "المناطق الزمنية والجداول الزمنية والتقويمات",
+      "pdfpage": 72
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "الجداول الزمنية والتقويمات والسنوات الكبيسة",
+      "pdfpage": 75
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الأشكال ثنائية الأبعاد",
+      "pdfpage": 78
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "الأشكال ثنائية الأبعاد والتحويلات",
+      "pdfpage": 80
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "المصدر 1: أحجية المنوال والمدى",
+      "pdfpage": 84
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "المصدر 2: أزواج الكسور",
+      "pdfpage": 86
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "المصدر 3: ربط الكسور العشرية",
+      "pdfpage": 88
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "المصدر 4: ربط عبارات النسبة والتناسب",
+      "pdfpage": 90
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "المصدر 5: الإحصائيات",
+      "pdfpage": 92
+    }
+  ]
+}
