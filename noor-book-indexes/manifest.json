@@ -1,7 +1,7 @@
 {
-  "version": 143,
+  "version": 144,
   "updated": "2026-12-06",
-  "count": 161,
+  "count": 162,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1773,6 +1773,17 @@
       "readable": true,
       "lessons": 15,
       "file": "index_cls5_cb_5A.json"
+    },
+    {
+      "id": "cls5_Activity_5A",
+      "grade": 5,
+      "subject": "english",
+      "part": 1,
+      "kind": "activity",
+      "pages": 88,
+      "readable": true,
+      "lessons": 13,
+      "file": "index_cls5_Activity_5A.json"
     }
   ]
 }

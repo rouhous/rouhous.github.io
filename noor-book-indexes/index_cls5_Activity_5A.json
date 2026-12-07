@@ -1,0 +1,118 @@
+{
+  "book": "cls5_Activity_5A",
+  "name": "English Activity Book 5A (Oman, Team Together)",
+  "grade": 5,
+  "subject": "english",
+  "part": 1,
+  "kind": "activity",
+  "pages": 88,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +2 at 8 footer anchors. Text layer present.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Welcome"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 1: Talent show"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 2: Then and now"
+    },
+    {
+      "unit": 4,
+      "title": "Unit 3: Let's explore!"
+    },
+    {
+      "unit": 5,
+      "title": "Unit 4: Off to the shops"
+    },
+    {
+      "unit": 6,
+      "title": "Extras"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Welcome back",
+      "pdfpage": 10
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Talent show",
+      "pdfpage": 14
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Then and now",
+      "pdfpage": 26
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Let's explore!",
+      "pdfpage": 38
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Off to the shops",
+      "pdfpage": 50
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "Bo's Learning Club 1",
+      "pdfpage": 62
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "Communication activities",
+      "pdfpage": 64
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "Writing models",
+      "pdfpage": 68
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "Dictations",
+      "pdfpage": 72
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "Say it",
+      "pdfpage": 73
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "Progress path",
+      "pdfpage": 74
+    },
+    {
+      "unit": 6,
+      "lesson": 7,
+      "title": "Verb list",
+      "pdfpage": 76
+    },
+    {
+      "unit": 6,
+      "lesson": 8,
+      "title": "Graded readers activities",
+      "pdfpage": 78
+    }
+  ]
+}
