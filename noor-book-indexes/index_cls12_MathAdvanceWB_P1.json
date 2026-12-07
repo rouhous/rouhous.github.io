@@ -1,0 +1,176 @@
+{
+  "book": "cls12_MathAdvanceWB_P1",
+  "name": "الرياضيات المتقدمة للصف الثاني عشر - كتاب النشاط - الفصل الأول",
+  "grade": 12,
+  "subject": "math",
+  "part": 1,
+  "kind": "workbook",
+  "pages": 107,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset 0 (printed page = pdf page). Section starts from page headings; 3-1 أ/ج, unit 3 review and unit 4 review not located.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: القياس الدائري"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: حساب المثلثات"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: مقدمة في النهايات والاتصال"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: التفاضل"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 الراديان",
+      "pdfpage": 13
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-2 طول القوس",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-3 مساحة القطاع الدائري",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "تمارين مراجعة نهاية الوحدة الأولى",
+      "pdfpage": 23
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1 الزوايا بين 0° و 90°",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-2 زاوية الأساس",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2-3 النسب المثلثية للزوايا العامة",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "2-4 التمثيلات البيانية للدوال المثلثية",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "2-5 الدوال المثلثية العكسية",
+      "pdfpage": 43
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "2-6 المعادلات المثلثية",
+      "pdfpage": 46
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "2-7 المتطابقات المثلثية",
+      "pdfpage": 50
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "2-8 المزيد من المعادلات المثلثية",
+      "pdfpage": 53
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "تمارين مراجعة نهاية الوحدة الثانية",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1 نهاية الدالة عند نقطة",
+      "pdfpage": 59
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3-1ب نهاية الدالة النسبية",
+      "pdfpage": 62
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3-2 نهاية الدالة النسبية عند اللانهاية",
+      "pdfpage": 71
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "3-3 خواص النهايات",
+      "pdfpage": 73
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "3-4 الاتصال",
+      "pdfpage": 76
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4-1 المشتقة وعلاقتها بالميل",
+      "pdfpage": 85
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4-2 مشتقة دالة القوة",
+      "pdfpage": 87
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "4-3 قاعدة السلسلة",
+      "pdfpage": 91
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "4-4 المماس والعمودي",
+      "pdfpage": 93
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "4-5 الدوال المتزايدة والدوال المتناقصة",
+      "pdfpage": 95
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "4-6 النقاط الحرجة",
+      "pdfpage": 98
+    }
+  ]
+}
