@@ -1,0 +1,188 @@
+{
+  "book": "cls12_Phys_P2",
+  "name": "الفيزياء للصف الثاني عشر - كتاب الطالب - الفصل الثاني",
+  "grade": 12,
+  "subject": "physics",
+  "part": 2,
+  "kind": "student",
+  "pages": 148,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +2 (pdf = printed+2) at 14 text-layer anchors (pdf23=21 ... pdf142=140). Contents pdf13-14. Units 6-9 (numbering continues from semester 1). Back matter listed under unit 9.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة السادسة: الموجات"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة السابعة: تراكب الموجات"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثامنة: فيزياء الكم"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة التاسعة: الفيزياء النووية"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "6-1 وصف الموجات",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "6-2 طاقة الموجة",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "6-3 سرعة الموجة",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "6-4 تأثير دوبلر للموجات الصوتية",
+      "pdfpage": 32
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "7-1 مبدأ تراكب الموجات",
+      "pdfpage": 41
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "7-2 حيود الموجات",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "7-3 التداخل",
+      "pdfpage": 45
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "7-4 تجربة الشق المزدوج ليونج",
+      "pdfpage": 51
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "7-5 محزوز الحيود",
+      "pdfpage": 56
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "7-6 الموجات المستقرة",
+      "pdfpage": 60
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "7-7 المزيد عن الموجات المستقرة",
+      "pdfpage": 61
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "8-1 النموذج الجسيمي والنموذج الموجي",
+      "pdfpage": 79
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "8-2 التأثير الكهروضوئي",
+      "pdfpage": 87
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "8-3 للفوتونات كمية تحرّك أيضًا",
+      "pdfpage": 92
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "8-4 الأطياف الخطية",
+      "pdfpage": 94
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "8-5 ثنائية (ازدواجية) الموجة والجسيم",
+      "pdfpage": 99
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "9-1 المعادلات النووية",
+      "pdfpage": 114
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "9-2 الكتلة والطاقة",
+      "pdfpage": 115
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "9-3 الطاقة المنبعثة في الانحلال الإشعاعي",
+      "pdfpage": 120
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "9-4 طاقة الربط النووي واستقرار النواة",
+      "pdfpage": 121
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "9-5 العشوائية والانحلال الإشعاعي",
+      "pdfpage": 125
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "9-6 نمذجة الانحلال الإشعاعي رياضيًا",
+      "pdfpage": 126
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "9-7 التمثيلات البيانية للانحلال ومعادلاته",
+      "pdfpage": 129
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "9-8 ثابت الانحلال (λ) وعمر النصف",
+      "pdfpage": 132
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "قائمة المصطلحات",
+      "pdfpage": 139
+    },
+    {
+      "unit": 4,
+      "lesson": 10,
+      "title": "ملحق: الجدول الدوري للعناصر",
+      "pdfpage": 142
+    }
+  ]
+}
