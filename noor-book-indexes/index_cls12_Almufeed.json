@@ -1,0 +1,246 @@
+{
+  "book": "cls12_Almufeed",
+  "name": "المفيد في اللغة العربية للصف الثاني عشر",
+  "grade": 12,
+  "subject": "arabic",
+  "part": 1,
+  "kind": "student",
+  "pages": 260,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +2 verified at 8 anchors.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الفصل الأول: النحو (الأساليب النحوية)"
+    },
+    {
+      "unit": 2,
+      "title": "الفصل الأول: الصرف (معاني الزيادة في الأفعال)"
+    },
+    {
+      "unit": 3,
+      "title": "الفصل الأول: البلاغة (علم المعاني)"
+    },
+    {
+      "unit": 4,
+      "title": "الفصل الأول: علم العروض"
+    },
+    {
+      "unit": 5,
+      "title": "الفصل الثاني: النحو (الأساليب النحوية)"
+    },
+    {
+      "unit": 6,
+      "title": "الفصل الثاني: الصرف (التغييرات الصوتية)"
+    },
+    {
+      "unit": 7,
+      "title": "الفصل الثاني: البلاغة (الإنشاء الطلبي)"
+    },
+    {
+      "unit": 8,
+      "title": "الفصل الثاني: علم العروض"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1 أسلوب التعجب",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "2 الإغراء والتحذير",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "3 المدح والذم",
+      "pdfpage": 35
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "4 أسلوب الاختصاص",
+      "pdfpage": 43
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "1 المزيد بحرف",
+      "pdfpage": 50
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2 المزيد بحرفين",
+      "pdfpage": 55
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "3 المزيد بثلاثة أحرف",
+      "pdfpage": 59
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "أقوال في البلاغة (للمطالعة)",
+      "pdfpage": 68
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "علم المعاني: نشأته وتطوره (للمطالعة)",
+      "pdfpage": 70
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "1 المسند والمسند إليه",
+      "pdfpage": 72
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "2 التقديم والتأخير",
+      "pdfpage": 79
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "3 الخبر والإنشاء",
+      "pdfpage": 88
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "4 الخبر أنواعه وأغراضه",
+      "pdfpage": 95
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "مراجعة",
+      "pdfpage": 108
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "1 بحر الوافر",
+      "pdfpage": 112
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "2 بحر الرمل",
+      "pdfpage": 117
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "1 أسلوب الاستثناء",
+      "pdfpage": 126
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "2 أسلوب الاستفهام",
+      "pdfpage": 136
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "3 أسلوب النداء",
+      "pdfpage": 149
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "4 أسلوب القسم",
+      "pdfpage": 157
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "5 أسلوب الشرط",
+      "pdfpage": 167
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "1 الإبدال",
+      "pdfpage": 178
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "2 الإعلال",
+      "pdfpage": 183
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "3 الإدغام",
+      "pdfpage": 190
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "المقدمة: الإنشاء",
+      "pdfpage": 200
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "1 الأمر والنهي",
+      "pdfpage": 202
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "2 الاستفهام",
+      "pdfpage": 214
+    },
+    {
+      "unit": 7,
+      "lesson": 4,
+      "title": "3 النداء",
+      "pdfpage": 225
+    },
+    {
+      "unit": 7,
+      "lesson": 5,
+      "title": "تبادل الخبر والإنشاء (للمطالعة)",
+      "pdfpage": 234
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "الخليل بن أحمد (للمطالعة)",
+      "pdfpage": 238
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "1 بحر الرجز",
+      "pdfpage": 241
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "2 بحر الهزج",
+      "pdfpage": 248
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "نص تطبيقي متكامل",
+      "pdfpage": 253
+    }
+  ]
+}

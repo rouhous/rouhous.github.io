@@ -1,7 +1,7 @@
 {
-  "version": 97,
+  "version": 98,
   "updated": "2026-12-06",
-  "count": 117,
+  "count": 118,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1289,6 +1289,17 @@
       "readable": true,
       "lessons": 29,
       "file": "index_Islamic_g12p2_Classical.json"
+    },
+    {
+      "id": "cls12_Almufeed",
+      "grade": 12,
+      "subject": "arabic",
+      "part": 1,
+      "kind": "student",
+      "pages": 260,
+      "readable": true,
+      "lessons": 33,
+      "file": "index_cls12_Almufeed.json"
     }
   ]
 }
