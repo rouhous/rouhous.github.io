@@ -1,7 +1,7 @@
 {
-  "version": 116,
+  "version": 117,
   "updated": "2026-12-06",
-  "count": 134,
+  "count": 135,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1476,6 +1476,17 @@
       "readable": true,
       "lessons": 17,
       "file": "index_cls12_MathBasicStd_P1.json"
+    },
+    {
+      "id": "cls12_Phys_P1",
+      "grade": 12,
+      "subject": "physics",
+      "part": 1,
+      "kind": "student",
+      "pages": 188,
+      "readable": true,
+      "lessons": 30,
+      "file": "index_cls12_Phys_P1.json"
     }
   ]
 }
