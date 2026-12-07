@@ -1,0 +1,102 @@
+{
+  "book": "cls12_wb_12A",
+  "name": "Engage with English Workbook Grade 12A",
+  "grade": 12,
+  "subject": "english",
+  "part": 1,
+  "kind": "workbook",
+  "pages": 106,
+  "readable": false,
+  "source": "ministry",
+  "note": "Image-only. Offset +13 verified at 7 footer anchors. Contents page gives theme starts only.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Themes"
+    },
+    {
+      "unit": 2,
+      "title": "Reference and practice"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Theme 1: Retail Therapy",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "Theme 2: Starting University",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "Theme 3: Tourism and Hospitality",
+      "pdfpage": 43
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "Theme 4: Travel and Transport",
+      "pdfpage": 57
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Reading Section",
+      "pdfpage": 72
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Communication Activities",
+      "pdfpage": 76
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "Grammar Practice",
+      "pdfpage": 82
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "Reference Section",
+      "pdfpage": 88
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Writing Guide",
+      "pdfpage": 89
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "Grammar Reference",
+      "pdfpage": 94
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "Word List",
+      "pdfpage": 99
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "Functional Language Review",
+      "pdfpage": 100
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "Answers",
+      "pdfpage": 102
+    }
+  ]
+}
