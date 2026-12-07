@@ -1,7 +1,7 @@
 {
-  "version": 75,
+  "version": 76,
   "updated": "2026-12-06",
-  "count": 95,
+  "count": 96,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1047,6 +1047,17 @@
       "readable": true,
       "lessons": 22,
       "file": "index_cls11_EnvironmentSciences_Practical_Experiments_Activities_S1_book.json"
+    },
+    {
+      "id": "cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book",
+      "grade": 11,
+      "subject": "environmental_science",
+      "part": 2,
+      "kind": "workbook",
+      "pages": 122,
+      "readable": true,
+      "lessons": 17,
+      "file": "index_cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book.json"
     }
   ]
 }

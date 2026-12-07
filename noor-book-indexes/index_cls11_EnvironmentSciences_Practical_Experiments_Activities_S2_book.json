@@ -1,0 +1,130 @@
+{
+  "book": "cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book",
+  "name": "Environmental Science Practical Experiments and Activities Grade 11 Semester 2",
+  "grade": 11,
+  "subject": "environmental_science",
+  "part": 2,
+  "kind": "workbook",
+  "pages": 122,
+  "readable": true,
+  "source": "ministry",
+  "note": "Units numbered 5-7. Offset +1.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "المياه"
+    },
+    {
+      "unit": 2,
+      "title": "إدارة الموارد"
+    },
+    {
+      "unit": 3,
+      "title": "إدارة إمدادات المياه"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "نشاط 5-1 مقارنة التركيب الأيوني لماء البحر وتصميم التمثيلات البيانية بالأعمدة",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "نشاط 5-2 التركيب الذري والروابط الكيميائية",
+      "pdfpage": 32
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "نشاط 5-3 تحليل البيانات المرتبطة بكثافة الماء ودرجة حرارته وملوحته",
+      "pdfpage": 42
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "استقصاء عملي 5-1 خصائص الماء",
+      "pdfpage": 47
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "استقصاء عملي 5-2 الرقم الهيدروجيني pH",
+      "pdfpage": 53
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "استقصاء عملي 5-3 منحدر الملوحة ومنحدر الحرارة (إجرائي)",
+      "pdfpage": 57
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "نشاط 6-1 الأمن الغذائي",
+      "pdfpage": 70
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "نشاط 6-2 آثار استخدام موارد الطاقة المختلفة",
+      "pdfpage": 74
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "نشاط 6-3 محققو الطاقة",
+      "pdfpage": 76
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "نشاط 6-4 إدارة النفايات الصلبة",
+      "pdfpage": 79
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "استقصاء عملي 6-1 اختبار تأثير الأسمدة على نمو النباتات",
+      "pdfpage": 82
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "استقصاء عملي 6-2 استقصاء أولي للبلاستيكيات الدقيقة (إجرائي)",
+      "pdfpage": 89
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "نشاط 7-1 الأمن المائي على المستويات المحلية والوطنية والدولية",
+      "pdfpage": 99
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "نشاط 7-2 حساب الجريان السطحي من مساحة سطح ما",
+      "pdfpage": 103
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "نشاط 7-3 الماء متداول كسلعة",
+      "pdfpage": 105
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "نشاط 7-4 نظام الأفلاج في سلطنة عمان",
+      "pdfpage": 108
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "استقصاء عملي 7-1 ترشيح المياه",
+      "pdfpage": 111
+    }
+  ]
+}
