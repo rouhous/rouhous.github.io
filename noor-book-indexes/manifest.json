@@ -1,7 +1,7 @@
 {
-  "version": 154,
+  "version": 155,
   "updated": "2026-12-06",
-  "count": 172,
+  "count": 173,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -1894,6 +1894,17 @@
       "readable": false,
       "lessons": 48,
       "file": "index_cls5_Sci_AB_P2.json"
+    },
+    {
+      "id": "cls5_Social_P1",
+      "grade": 5,
+      "subject": "social",
+      "part": 1,
+      "kind": "student",
+      "pages": 116,
+      "readable": false,
+      "lessons": 12,
+      "file": "index_cls5_Social_P1.json"
     }
   ]
 }

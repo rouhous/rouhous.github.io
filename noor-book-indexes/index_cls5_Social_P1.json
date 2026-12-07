@@ -1,0 +1,104 @@
+{
+  "book": "cls5_Social_P1",
+  "name": "الدراسات الاجتماعية الصف الخامس الفصل الأول",
+  "grade": 5,
+  "subject": "social",
+  "part": 1,
+  "kind": "student",
+  "pages": 116,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf13-14 read as image. Offset +2 verified at pdf60,70,80,100,110 (earlier anchors unreadable).",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: علم الخرائط، التطور التاريخي وإحداثيات الموقع"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: شبه الجزيرة العربية وعمان قبل الإسلام"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: وطني عمان.. انتماء وولاء"
+    },
+    {
+      "unit": 4,
+      "title": "الملاحق"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الدرس الأول: تطور علم الخرائط",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الدرس الثاني: خطوط الطول ودوائر العرض",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "الدرس الثالث: الموقع الفلكي",
+      "pdfpage": 39
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "أقيّم تعلمي",
+      "pdfpage": 49
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الدرس الأول: شبه الجزيرة العربية قبل الإسلام",
+      "pdfpage": 57
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "الدرس الثاني: عمان قبل الإسلام",
+      "pdfpage": 67
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الدرس الثالث: ملامح من حياة العمانيين قبل الإسلام",
+      "pdfpage": 75
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "أقيّم تعلمي",
+      "pdfpage": 83
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "الدرس الأول: الانتماء والولاء للوطن، المفهوم والأهمية",
+      "pdfpage": 91
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الدرس الثاني: مظاهر الانتماء والولاء للوطن",
+      "pdfpage": 99
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "أقيّم تعلمي",
+      "pdfpage": 107
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الملاحق",
+      "pdfpage": 111
+    }
+  ]
+}
