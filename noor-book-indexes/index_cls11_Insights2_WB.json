@@ -1,0 +1,500 @@
+{
+  "book": "cls11_Insights2_WB",
+  "name": "English Insights Workbook 2 (Grade 11)",
+  "grade": 11,
+  "subject": "english",
+  "part": 1,
+  "kind": "workbook",
+  "pages": 142,
+  "readable": true,
+  "source": "ministry",
+  "note": "pdf page numbers; units 1-8 plus Reading Insights, DVD worksheets, answer key.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Revision"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 1 Fame"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 2 The mind"
+    },
+    {
+      "unit": 4,
+      "title": "Review Units 1 and 2"
+    },
+    {
+      "unit": 5,
+      "title": "Unit 3 In the past"
+    },
+    {
+      "unit": 6,
+      "title": "Unit 4 Careers"
+    },
+    {
+      "unit": 7,
+      "title": "Review Units 3 and 4"
+    },
+    {
+      "unit": 8,
+      "title": "Unit 5 Special things"
+    },
+    {
+      "unit": 9,
+      "title": "Unit 6 Mysteries"
+    },
+    {
+      "unit": 10,
+      "title": "Review Units 5 and 6"
+    },
+    {
+      "unit": 11,
+      "title": "Unit 7 Moments in history"
+    },
+    {
+      "unit": 12,
+      "title": "Unit 8 Shopping"
+    },
+    {
+      "unit": 13,
+      "title": "Review Units 7 and 8"
+    },
+    {
+      "unit": 14,
+      "title": "Reading Insights"
+    },
+    {
+      "unit": 15,
+      "title": "DVD worksheets"
+    },
+    {
+      "unit": 16,
+      "title": "Answer key"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Revision units",
+      "pdfpage": 9
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "1A Followers",
+      "pdfpage": 14
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "1B Influencers",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "1C Exchanging opinions",
+      "pdfpage": 18
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "1D Test your skills",
+      "pdfpage": 20
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 21
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 23
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "2A Animal minds",
+      "pdfpage": 24
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "2B Fears and phobias",
+      "pdfpage": 26
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "2C Checking information",
+      "pdfpage": 28
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "2D Test your skills",
+      "pdfpage": 30
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 31
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 33
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Review",
+      "pdfpage": 34
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "3A Digging up the past",
+      "pdfpage": 36
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "3B Remembering the past",
+      "pdfpage": 38
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "3C Talking about quantity",
+      "pdfpage": 40
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "3D Test your skills",
+      "pdfpage": 42
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 43
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 45
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "4A Sporting success",
+      "pdfpage": 46
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "4B Design today",
+      "pdfpage": 48
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "4C Talking about preferences",
+      "pdfpage": 50
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "4D Test your skills",
+      "pdfpage": 52
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 53
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 55
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "Review",
+      "pdfpage": 56
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "5A Wonderful places",
+      "pdfpage": 58
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "5B Gold fever",
+      "pdfpage": 60
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "5C Expressing purpose and giving reasons",
+      "pdfpage": 62
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "5D Test your skills",
+      "pdfpage": 64
+    },
+    {
+      "unit": 8,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 65
+    },
+    {
+      "unit": 8,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 67
+    },
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "6A A historical mystery",
+      "pdfpage": 68
+    },
+    {
+      "unit": 9,
+      "lesson": 2,
+      "title": "6B Art mysteries",
+      "pdfpage": 70
+    },
+    {
+      "unit": 9,
+      "lesson": 3,
+      "title": "6C Making requests",
+      "pdfpage": 72
+    },
+    {
+      "unit": 9,
+      "lesson": 4,
+      "title": "6D Test your skills",
+      "pdfpage": 74
+    },
+    {
+      "unit": 9,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 75
+    },
+    {
+      "unit": 9,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 77
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "Review",
+      "pdfpage": 78
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "7A Cracking the codes",
+      "pdfpage": 80
+    },
+    {
+      "unit": 11,
+      "lesson": 2,
+      "title": "7B Inventors and discoverers",
+      "pdfpage": 82
+    },
+    {
+      "unit": 11,
+      "lesson": 3,
+      "title": "7C Regrets and criticisms",
+      "pdfpage": 84
+    },
+    {
+      "unit": 11,
+      "lesson": 4,
+      "title": "7D Test your skills",
+      "pdfpage": 86
+    },
+    {
+      "unit": 11,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 87
+    },
+    {
+      "unit": 11,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 89
+    },
+    {
+      "unit": 12,
+      "lesson": 1,
+      "title": "8A Advertising",
+      "pdfpage": 90
+    },
+    {
+      "unit": 12,
+      "lesson": 2,
+      "title": "8B Spending money",
+      "pdfpage": 92
+    },
+    {
+      "unit": 12,
+      "lesson": 3,
+      "title": "8C Returning things to shops",
+      "pdfpage": 94
+    },
+    {
+      "unit": 12,
+      "lesson": 4,
+      "title": "8D Test your skills",
+      "pdfpage": 96
+    },
+    {
+      "unit": 12,
+      "lesson": 5,
+      "title": "Writing Insights",
+      "pdfpage": 97
+    },
+    {
+      "unit": 12,
+      "lesson": 6,
+      "title": "Word lists",
+      "pdfpage": 99
+    },
+    {
+      "unit": 13,
+      "lesson": 1,
+      "title": "Review",
+      "pdfpage": 100
+    },
+    {
+      "unit": 14,
+      "lesson": 1,
+      "title": "U1 Giants of the film industry",
+      "pdfpage": 102
+    },
+    {
+      "unit": 14,
+      "lesson": 2,
+      "title": "U2 Sleep",
+      "pdfpage": 104
+    },
+    {
+      "unit": 14,
+      "lesson": 3,
+      "title": "U3 Treasure",
+      "pdfpage": 106
+    },
+    {
+      "unit": 14,
+      "lesson": 4,
+      "title": "U4 The Paralympics",
+      "pdfpage": 108
+    },
+    {
+      "unit": 14,
+      "lesson": 5,
+      "title": "U5 Marco Polo",
+      "pdfpage": 110
+    },
+    {
+      "unit": 14,
+      "lesson": 6,
+      "title": "U6 Monster myths",
+      "pdfpage": 112
+    },
+    {
+      "unit": 14,
+      "lesson": 7,
+      "title": "U7 Jobs in Oman",
+      "pdfpage": 114
+    },
+    {
+      "unit": 14,
+      "lesson": 8,
+      "title": "U8 Money",
+      "pdfpage": 116
+    },
+    {
+      "unit": 15,
+      "lesson": 1,
+      "title": "U1 The Giant's Causeway",
+      "pdfpage": 118
+    },
+    {
+      "unit": 15,
+      "lesson": 2,
+      "title": "U2 Zoo dentists",
+      "pdfpage": 119
+    },
+    {
+      "unit": 15,
+      "lesson": 3,
+      "title": "U3 Orangutan language",
+      "pdfpage": 120
+    },
+    {
+      "unit": 15,
+      "lesson": 4,
+      "title": "U4 Flying pumpkins",
+      "pdfpage": 121
+    },
+    {
+      "unit": 15,
+      "lesson": 5,
+      "title": "U5 Killer bees!",
+      "pdfpage": 122
+    },
+    {
+      "unit": 15,
+      "lesson": 6,
+      "title": "U6 The silk weavers of Vietnam",
+      "pdfpage": 123
+    },
+    {
+      "unit": 15,
+      "lesson": 7,
+      "title": "U7 Wind power",
+      "pdfpage": 124
+    },
+    {
+      "unit": 15,
+      "lesson": 8,
+      "title": "U8 Madagascar perfume",
+      "pdfpage": 125
+    },
+    {
+      "unit": 16,
+      "lesson": 1,
+      "title": "Workbook answer key",
+      "pdfpage": 126
+    }
+  ]
+}
