@@ -1,0 +1,164 @@
+{
+  "book": "cls11_PhysWB_P2",
+  "name": "Physics Practical and Activities Workbook Grade 11 Semester 2",
+  "grade": 11,
+  "subject": "physics",
+  "part": 2,
+  "kind": "workbook",
+  "pages": 122,
+  "readable": true,
+  "source": "ministry",
+  "note": "Units numbered 5-8. Offset +1.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "كمية التحرك"
+    },
+    {
+      "unit": 2,
+      "title": "الحركة الدائرية"
+    },
+    {
+      "unit": 3,
+      "title": "الاهتزازات"
+    },
+    {
+      "unit": 4,
+      "title": "الغازات المثالية"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "نشاط 5-1 حساب كمية التحرك الخطية",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "نشاط 5-2 تغيرات كمية التحرك",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "نشاط 5-3 حساب حفظ كمية التحرك",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "نشاط 5-4 القوة وكمية التحرك",
+      "pdfpage": 28
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "نشاط 5-5 كمية التحرك وقوانين نيوتن للحركة",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "استقصاء عملي 5-1 كمية التحرك لبندول ما",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "نشاط 6-1 قياس الزاوية",
+      "pdfpage": 41
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "نشاط 6-2 الحركة الدائرية المنتظمة",
+      "pdfpage": 44
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "نشاط 6-3 التسارع المركزي",
+      "pdfpage": 47
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "استقصاء عملي 6-1 الحركة الدائرية",
+      "pdfpage": 54
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "استقصاء عملي 6-2 تخطيط البندول المخروطي",
+      "pdfpage": 60
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "استقصاء عملي 6-3 تحليل بيانات البندول المخروطي",
+      "pdfpage": 64
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "نشاط 7-1 وصف الاهتزازات",
+      "pdfpage": 70
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "نشاط 7-2 التمثيلات البيانية",
+      "pdfpage": 74
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "نشاط 7-3 معادلات الحركة التوافقية البسيطة",
+      "pdfpage": 79
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "نشاط 7-4 الطاقة والتخميد في الحركة التوافقية البسيطة",
+      "pdfpage": 83
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "استقصاء عملي 7-1 اهتزاز مسطرة مترية كبندول",
+      "pdfpage": 90
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "نشاط 8-1 كمية المادة",
+      "pdfpage": 99
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "نشاط 8-2 كميات الغاز",
+      "pdfpage": 101
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "نشاط 8-3 الغازات المثالية",
+      "pdfpage": 102
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "نشاط 8-4 النموذج الحركي لغاز ما",
+      "pdfpage": 106
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "استقصاء عملي 8-1 قانون بويل",
+      "pdfpage": 112
+    }
+  ]
+}
