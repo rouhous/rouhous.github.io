@@ -1,0 +1,128 @@
+{
+  "book": "cls12_Chem_P2",
+  "name": "الكيمياء للصف الثاني عشر - كتاب الطالب - الفصل الثاني",
+  "grade": 12,
+  "subject": "chemistry",
+  "part": 2,
+  "kind": "student",
+  "pages": 130,
+  "readable": true,
+  "source": "ministry",
+  "note": "Offset +1 (pdf=printed+1) at 5 text-layer anchors (25=24,60=59,80=79,100=99,120=119). Units 5-8.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الخامسة: العناصر الانتقالية"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة السادسة: الكيمياء الحركية"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة السابعة: الإنتروبي"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثامنة: مشتقات الهيدروكربونات (2)"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "5-1 العناصر الانتقالية",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "5-2 الليجندات وتكوين المعقّدات",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "5-3 تفاعلات استبدال الليجندات",
+      "pdfpage": 31
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "5-4 ألوان المعقدات",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "6-1 معدل سرعة التفاعل",
+      "pdfpage": 43
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "6-2 تحديد رتبة التفاعل",
+      "pdfpage": 47
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "6-3 الحسابات المتعلقة بمعادلة معدل سرعة التفاعل",
+      "pdfpage": 53
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "6-4 التحفيز (الحفز) الكيميائي",
+      "pdfpage": 63
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "7-1 الإنتروبي",
+      "pdfpage": 76
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "7-2 العوامل المؤثرة على الإنتروبي",
+      "pdfpage": 79
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "7-3 حساب التغير في الإنتروبي",
+      "pdfpage": 85
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "7-4 طاقة جبس الحرة",
+      "pdfpage": 87
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "8-1 حلقة البنزين",
+      "pdfpage": 99
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "8-2 تفاعلات الأرينات",
+      "pdfpage": 103
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "8-3 الفينول",
+      "pdfpage": 111
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "8-4 الأمينات",
+      "pdfpage": 114
+    }
+  ]
+}
