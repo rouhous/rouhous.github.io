@@ -1,0 +1,90 @@
+{
+  "book": "maharat_g5_Classical",
+  "name": "المهارات الحياتية الصف الخامس كتاب الطالب",
+  "grade": 5,
+  "subject": "life_skills",
+  "part": 0,
+  "kind": "student",
+  "pages": 146,
+  "readable": false,
+  "source": "ministry",
+  "note": "Contents pdf12 read as image. Offset +2 verified at 10 footer anchors.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة الأولى: حياتي الشخصية"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الثانية: حياتي الاجتماعية"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثالثة: حياتي الصحية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الرابعة: حياتي المهنية"
+    },
+    {
+      "unit": 5,
+      "title": "الملاحق"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الدرس الأول: أنشطتي اليومية",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الدرس الثاني: مذاكرتي الجيدة",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الدرس الأول: أسرتي وشبكات التواصل الاجتماعي",
+      "pdfpage": 52
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "الدرس الثاني: مجتمعي والعمل التطوعي",
+      "pdfpage": 67
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "الدرس الأول: عاداتي الصحية",
+      "pdfpage": 82
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الدرس الثاني: أقي نفسي من الوباء",
+      "pdfpage": 94
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الدرس الأول: الميول والقدرات المهنية",
+      "pdfpage": 106
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "الدرس الثاني: تنمية القدرات المهنية والتخطيط لها",
+      "pdfpage": 118
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الملاحق",
+      "pdfpage": 130
+    }
+  ]
+}
