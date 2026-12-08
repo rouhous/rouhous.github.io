@@ -1,7 +1,7 @@
 {
-  "version": 189,
+  "version": 190,
   "updated": "2026-12-06",
-  "count": 207,
+  "count": 208,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2279,6 +2279,17 @@
       "readable": true,
       "lessons": 9,
       "file": "index_maharat_g7_Classical.json"
+    },
+    {
+      "id": "cls7_Science_nashat_p1",
+      "grade": 7,
+      "subject": "science",
+      "part": "P1",
+      "kind": "activity",
+      "pages": 146,
+      "readable": true,
+      "lessons": 34,
+      "file": "index_cls7_Science_nashat_p1.json"
     }
   ]
 }
