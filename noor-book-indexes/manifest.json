@@ -1,7 +1,7 @@
 {
-  "version": 193,
+  "version": 194,
   "updated": "2026-12-06",
-  "count": 211,
+  "count": 212,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2323,6 +2323,17 @@
       "readable": true,
       "lessons": 34,
       "file": "index_cls7_P2_ScienceStudent.json"
+    },
+    {
+      "id": "it_g7p2_Classical",
+      "grade": 7,
+      "subject": "it",
+      "part": "P2",
+      "kind": "student",
+      "pages": 162,
+      "readable": true,
+      "lessons": 13,
+      "file": "index_it_g7p2_Classical.json"
     }
   ]
 }

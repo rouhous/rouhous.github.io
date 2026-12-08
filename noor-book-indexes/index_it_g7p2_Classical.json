@@ -1,0 +1,102 @@
+{
+  "book": "it_g7p2_Classical",
+  "name": "تقنية المعلومات - كتاب الطالب - الصف السابع (الفصل الثاني)",
+  "grade": 7,
+  "subject": "it",
+  "part": "P2",
+  "kind": "student",
+  "pages": 162,
+  "readable": true,
+  "source": "ministry",
+  "note": "الوحدتان الرابعة والخامسة",
+  "units": [
+    {
+      "unit": 1,
+      "title": "البرمجة المرئية"
+    },
+    {
+      "unit": 2,
+      "title": "الروبوت"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "مقدمة في برنامج Scratch",
+      "pdfpage": 14
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "لعبة الغواص والكنز",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "لعبة الكرة والمضرب",
+      "pdfpage": 50
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "لعبة القرد والموز",
+      "pdfpage": 66
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "رسم الأشكال الهندسية المنتظمة",
+      "pdfpage": 86
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "مشروع: إنتاج برامج متنوعة في Scratch",
+      "pdfpage": 107
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "مقدمة في الروبوت",
+      "pdfpage": 110
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "مكونات الروبوت",
+      "pdfpage": 116
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "تركيب الروبوت",
+      "pdfpage": 118
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "مقدمة في برنامج EV3",
+      "pdfpage": 126
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "برمجة الروبوت باستخدام برنامج EV3",
+      "pdfpage": 130
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "المستشعرات",
+      "pdfpage": 146
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "مشروع: روبوت نقل الأجسام",
+      "pdfpage": 156
+    }
+  ]
+}
