@@ -1,0 +1,240 @@
+{
+  "book": "cls7_P2_ScienceStudent",
+  "name": "العلوم - كتاب الطالب - الصف السابع (الفصل الثاني)",
+  "grade": 7,
+  "subject": "science",
+  "part": "P2",
+  "kind": "student",
+  "pages": 110,
+  "readable": true,
+  "source": "ministry",
+  "note": "",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الكائنات الحية في بيئتها"
+    },
+    {
+      "unit": 2,
+      "title": "خصائص المادة"
+    },
+    {
+      "unit": 3,
+      "title": "القوى والحركة"
+    },
+    {
+      "unit": 4,
+      "title": "التباين والتصنيف"
+    },
+    {
+      "unit": 5,
+      "title": "تغيرات المادة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "7-1 التكيف",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "7-2 السلاسل الغذائية",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "7-3 الشبكات الغذائية وانتقال الطاقة",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "7-4 الكائنات المحللة",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "7-5 الإنسان والسلاسل الغذائية",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "7-6 التلوث",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "7-7 تآكل طبقة الأوزون",
+      "pdfpage": 28
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "7-8 الحفاظ على البيئة",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "7-9 دراسة عالم الطبيعة",
+      "pdfpage": 32
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "7-10 تعداد السكان",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "8-1 الفلزات",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "8-2 اللافلزات",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "8-3 مقارنة بين الفلزات واللافلزات",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "8-4 المواد في حياتنا اليومية وخصائصها",
+      "pdfpage": 44
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "9-1 القوى",
+      "pdfpage": 48
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "9-2 القوى الكبيرة والصغيرة",
+      "pdfpage": 51
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "9-3 الوزن - قوة الجاذبية",
+      "pdfpage": 54
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "9-4 الاحتكاك - قوة مهمة",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "9-5 مقاومة الهواء",
+      "pdfpage": 58
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "10-1 ما المقصود بالنوع؟",
+      "pdfpage": 62
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "10-2 التباين في النوع",
+      "pdfpage": 64
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "10-3 استقصاء التباين",
+      "pdfpage": 66
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "10-4 تصنيف النباتات",
+      "pdfpage": 68
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "10-5 تصنيف الفقاريات",
+      "pdfpage": 70
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "10-6 تصنيف اللافقاريات",
+      "pdfpage": 72
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "10-7 الأسئلة المفتاحية",
+      "pdfpage": 74
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "10-8 الوراثة",
+      "pdfpage": 76
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "10-9 مزيد من المعلومات حول الوراثة",
+      "pdfpage": 78
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "11-1 الأحماض والقلويات",
+      "pdfpage": 82
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "11-2 حمض أم قلوي؟",
+      "pdfpage": 84
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "11-3 مقياس الرقم الهيدروجيني",
+      "pdfpage": 86
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "11-4 التعادل",
+      "pdfpage": 88
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "11-5 استخدامات التعادل",
+      "pdfpage": 90
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "11-6 استقصاء الأحماض والقلويات",
+      "pdfpage": 92
+    }
+  ]
+}
