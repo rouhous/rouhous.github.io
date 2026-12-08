@@ -1,0 +1,86 @@
+{
+  "book": "cls11_msarakAlmehani",
+  "name": "مسارك المهني - الصف الحادي عشر",
+  "grade": 11,
+  "subject": "tawjeh",
+  "part": 1,
+  "kind": "student",
+  "pages": 69,
+  "readable": false,
+  "source": "ministry",
+  "note": "Career guidance book, 10 activities. Contents pdf15. Offset pdfpage = printed + 6, verified at 10 activity-opener anchors (printed 13=pdf19 ... 60=pdf66). pdfpage values are already PDF pages.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "مسارك المهني - الصف الحادي عشر"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "النشاط الأول: تطلع وطموح",
+      "pdfpage": 16
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "النشاط الثاني: مستقبلي «التعليم العالي»",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "النشاط الثالث: مستقبلي «التعليم والتدريب المهني والحرفي والتقني»",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "النشاط الرابع: مستقبلي «التوظيف في القطاعين الخاص والعام»",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "النشاط الخامس: مستقبلي «التوظيف الذاتي»",
+      "pdfpage": 35
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "النشاط السادس: مصادر البحث عن عمل",
+      "pdfpage": 40
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "النشاط السابع: السيرة الذاتية",
+      "pdfpage": 45
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "النشاط الثامن: رسالة التغطية",
+      "pdfpage": 53
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "النشاط التاسع: المقابلة الشخصية",
+      "pdfpage": 57
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "النشاط العاشر: العزيمة والمثابرة",
+      "pdfpage": 62
+    },
+    {
+      "unit": 1,
+      "lesson": 11,
+      "title": "قائمة المصادر",
+      "pdfpage": 66
+    }
+  ]
+}

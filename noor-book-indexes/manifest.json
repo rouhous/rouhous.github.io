@@ -1,7 +1,7 @@
 {
-  "version": 198,
+  "version": 199,
   "updated": "2026-12-06",
-  "count": 216,
+  "count": 217,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2378,6 +2378,17 @@
       "readable": true,
       "lessons": 23,
       "file": "index_cls8_Math_HearingP2.json"
+    },
+    {
+      "id": "cls11_msarakAlmehani",
+      "grade": 11,
+      "subject": "tawjeh",
+      "part": 1,
+      "kind": "student",
+      "pages": 69,
+      "readable": false,
+      "lessons": 11,
+      "file": "index_cls11_msarakAlmehani.json"
     }
   ]
 }
