@@ -1,7 +1,7 @@
 {
-  "version": 172,
+  "version": 173,
   "updated": "2026-12-06",
-  "count": 190,
+  "count": 191,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2092,6 +2092,17 @@
       "readable": true,
       "lessons": 15,
       "file": "index_maharat_g6_Classical.json"
+    },
+    {
+      "id": "cls6_SciStudent_P1",
+      "grade": "6",
+      "subject": "العلوم",
+      "part": "1",
+      "kind": "student",
+      "pages": 88,
+      "readable": true,
+      "lessons": 29,
+      "file": "index_cls6_SciStudent_P1.json"
     }
   ]
 }
