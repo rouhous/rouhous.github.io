@@ -1,7 +1,7 @@
 {
-  "version": 180,
+  "version": 181,
   "updated": "2026-12-06",
-  "count": 198,
+  "count": 199,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2180,6 +2180,17 @@
       "readable": true,
       "lessons": 37,
       "file": "index_cls7_Arabic_P2.json"
+    },
+    {
+      "id": "cls7_cb_7A",
+      "grade": "7",
+      "subject": "اللغة الإنجليزية",
+      "part": "1",
+      "kind": "student",
+      "pages": 114,
+      "readable": true,
+      "lessons": 16,
+      "file": "index_cls7_cb_7A.json"
     }
   ]
 }

@@ -1,0 +1,176 @@
+{
+  "book": "cls7_cb_7A",
+  "name": "Team Together Oman 7A Class Book - الصف السابع - الفصل الأول",
+  "grade": "7",
+  "subject": "اللغة الإنجليزية",
+  "part": "1",
+  "kind": "student",
+  "pages": 114,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +1; sections only",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Welcome"
+    },
+    {
+      "unit": 2,
+      "title": "1 Entertainment"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 1 graded readers"
+    },
+    {
+      "unit": 4,
+      "title": "2 Awesome animals"
+    },
+    {
+      "unit": 5,
+      "title": "Unit 2 graded readers"
+    },
+    {
+      "unit": 6,
+      "title": "3 Travel"
+    },
+    {
+      "unit": 7,
+      "title": "Unit 3 graded readers"
+    },
+    {
+      "unit": 8,
+      "title": "WOW! Learning Club 1"
+    },
+    {
+      "unit": 9,
+      "title": "Science: How can we classify types of energy in diagrams?"
+    },
+    {
+      "unit": 10,
+      "title": "Fun corners"
+    },
+    {
+      "unit": 11,
+      "title": "Grammar reference"
+    },
+    {
+      "unit": 12,
+      "title": "Progress path"
+    },
+    {
+      "unit": 13,
+      "title": "How to write"
+    },
+    {
+      "unit": 14,
+      "title": "English in action reference"
+    },
+    {
+      "unit": 15,
+      "title": "Word list"
+    },
+    {
+      "unit": 16,
+      "title": "Graded readers activities"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Welcome",
+      "pdfpage": 11
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "1 Entertainment",
+      "pdfpage": 15
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Unit 1 graded readers",
+      "pdfpage": 33
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "2 Awesome animals",
+      "pdfpage": 41
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Unit 2 graded readers",
+      "pdfpage": 59
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "3 Travel",
+      "pdfpage": 67
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "Unit 3 graded readers",
+      "pdfpage": 85
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "WOW! Learning Club 1",
+      "pdfpage": 93
+    },
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "Science: How can we classify types of energy in diagrams?",
+      "pdfpage": 95
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "Fun corners",
+      "pdfpage": 97
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "Grammar reference",
+      "pdfpage": 100
+    },
+    {
+      "unit": 12,
+      "lesson": 1,
+      "title": "Progress path",
+      "pdfpage": 101
+    },
+    {
+      "unit": 13,
+      "lesson": 1,
+      "title": "How to write",
+      "pdfpage": 103
+    },
+    {
+      "unit": 14,
+      "lesson": 1,
+      "title": "English in action reference",
+      "pdfpage": 104
+    },
+    {
+      "unit": 15,
+      "lesson": 1,
+      "title": "Word list",
+      "pdfpage": 105
+    },
+    {
+      "unit": 16,
+      "lesson": 1,
+      "title": "Graded readers activities",
+      "pdfpage": 107
+    }
+  ]
+}
