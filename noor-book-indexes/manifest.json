@@ -1,7 +1,7 @@
 {
-  "version": 191,
+  "version": 192,
   "updated": "2026-12-06",
-  "count": 209,
+  "count": 210,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2301,6 +2301,17 @@
       "readable": true,
       "lessons": 55,
       "file": "index_cls7_Science_talib_p1.json"
+    },
+    {
+      "id": "cls7_P2_ScienceSkills",
+      "grade": 7,
+      "subject": "science",
+      "part": "P2",
+      "kind": "activity",
+      "pages": 118,
+      "readable": true,
+      "lessons": 25,
+      "file": "index_cls7_P2_ScienceSkills.json"
     }
   ]
 }

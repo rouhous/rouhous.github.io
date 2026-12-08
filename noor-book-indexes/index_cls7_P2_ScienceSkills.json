@@ -1,0 +1,186 @@
+{
+  "book": "cls7_P2_ScienceSkills",
+  "name": "العلوم - كتاب المهارات - الصف السابع (الفصل الثاني)",
+  "grade": 7,
+  "subject": "science",
+  "part": "P2",
+  "kind": "activity",
+  "pages": 118,
+  "readable": true,
+  "source": "ministry",
+  "note": "",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الكائنات الحية في بيئتها"
+    },
+    {
+      "unit": 2,
+      "title": "خصائص المادة"
+    },
+    {
+      "unit": 3,
+      "title": "القوى والحركة"
+    },
+    {
+      "unit": 4,
+      "title": "التباين والتصنيف"
+    },
+    {
+      "unit": 5,
+      "title": "تغيرات المادة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "7-1 تكيف الحيوانات",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "7-2 نطاط الأوراق",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "7-3 تكوين شبكة غذائية",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "7-6 الضباب الدخاني الكثيف في لندن",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "7-7 الميلانوما في أستراليا",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "7-8 (أ) حماية الباندا العملاقة",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "7-8 (ب) اتفاقية رامسار",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "7-10 استقصاء بيئي في نيوزيلندا",
+      "pdfpage": 31
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "7-11 تعداد السحالي على جزيرة",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "8-1 الفلزات",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "8-3 مقارنة بين الفلزات واللافلزات",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "8-4 المواد في حياتنا اليومية وخصائصها",
+      "pdfpage": 37
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "9-1 محددات القوى",
+      "pdfpage": 39
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "9-3 الكتلة والوزن",
+      "pdfpage": 40
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "9-4 قياس الاحتكاك",
+      "pdfpage": 42
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "10-1 الأحصنة والحمير والبغال",
+      "pdfpage": 44
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "10-2 التباين في أوراق الصبار",
+      "pdfpage": 46
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "10-3 التباين في طول الأصابع",
+      "pdfpage": 49
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "10-5 تصنيف الفقاريات",
+      "pdfpage": 51
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "10-6 تصنيف اللافقاريات",
+      "pdfpage": 52
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "10-7 الأسئلة المفتاحية للتعرف إلى الأوراق",
+      "pdfpage": 54
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "11-1 الأحماض والقلويات",
+      "pdfpage": 56
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "11-2 الكواشف",
+      "pdfpage": 58
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "11-4 التعادل",
+      "pdfpage": 60
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "11-6 التخطيط لإجراء استقصاءات",
+      "pdfpage": 62
+    }
+  ]
+}
