@@ -1,0 +1,204 @@
+{
+  "book": "cls7_Islamic_P1",
+  "name": "التربية الإسلامية - الصف السابع - الفصل الأول",
+  "grade": "7",
+  "subject": "التربية الإسلامية",
+  "part": "1",
+  "kind": "student",
+  "pages": 164,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +2",
+  "units": [
+    {
+      "unit": 1,
+      "title": "التلاوة والحفظ"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة الأولى"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الثانية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثالثة"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الرابعة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "التلاوة والحفظ",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "مقدمة في التفخيم والترقيق (تجويد)",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "سورة الإسراء (23-30) (تفسير)",
+      "pdfpage": 29
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الأعمال بالنيات (حديث شريف)",
+      "pdfpage": 35
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الله الوهاب (عقيدة)",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "قضاء الصلوات الفائتة (فقه)",
+      "pdfpage": 44
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "يوم بدر (سيرة)",
+      "pdfpage": 48
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "آداب السفر (قيم وأخلاق)",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "الألف المدية والغنة (تجويد)",
+      "pdfpage": 60
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "سورة يس (20-30) (تفسير)",
+      "pdfpage": 65
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "المسلم أخو المسلم (حديث شريف)",
+      "pdfpage": 69
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "الدين (عقيدة)",
+      "pdfpage": 74
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "أحكام الصيام (فقه)",
+      "pdfpage": 78
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "عاقبة نقض العهد (سيرة)",
+      "pdfpage": 85
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "الفأل الحسن (قيم وأخلاق)",
+      "pdfpage": 90
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "ترقيق الراء (تجويد)",
+      "pdfpage": 96
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "سورة سبأ (10-14) (تفسير)",
+      "pdfpage": 100
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "المؤمن شاكر صابر (حديث شريف)",
+      "pdfpage": 105
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "الرجاء والخوف (عقيدة)",
+      "pdfpage": 111
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "الغسل (فقه)",
+      "pdfpage": 115
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "يوم أحد (سيرة)",
+      "pdfpage": 120
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "أعترف بالجميل (قيم وأخلاق)",
+      "pdfpage": 126
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "تفخيم الراء (تجويد)",
+      "pdfpage": 132
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "سورة آل عمران (190-195) (تفسير)",
+      "pdfpage": 136
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "عاقبة الكبر (حديث شريف)",
+      "pdfpage": 142
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "أشراط الساعة (عقيدة)",
+      "pdfpage": 147
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "صلاة الاستخارة (فقه)",
+      "pdfpage": 151
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "أبو عبيدة ابن الجراح (سيرة)",
+      "pdfpage": 155
+    }
+  ]
+}

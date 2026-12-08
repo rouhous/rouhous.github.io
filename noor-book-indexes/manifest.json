@@ -1,7 +1,7 @@
 {
-  "version": 176,
+  "version": 177,
   "updated": "2026-12-06",
-  "count": 194,
+  "count": 195,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2136,6 +2136,17 @@
       "readable": true,
       "lessons": 36,
       "file": "index_cls6_F2_Science_ExBook.json"
+    },
+    {
+      "id": "cls7_Islamic_P1",
+      "grade": "7",
+      "subject": "التربية الإسلامية",
+      "part": "1",
+      "kind": "student",
+      "pages": 164,
+      "readable": true,
+      "lessons": 28,
+      "file": "index_cls7_Islamic_P1.json"
     }
   ]
 }
