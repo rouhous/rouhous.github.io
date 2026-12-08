@@ -1,7 +1,7 @@
 {
-  "version": 175,
+  "version": 176,
   "updated": "2026-12-06",
-  "count": 193,
+  "count": 194,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2125,6 +2125,17 @@
       "readable": true,
       "lessons": 22,
       "file": "index_cls6_F2_Science_StudentBook.json"
+    },
+    {
+      "id": "cls6_F2_Science_ExBook",
+      "grade": "6",
+      "subject": "العلوم",
+      "part": "2",
+      "kind": "activity",
+      "pages": 68,
+      "readable": true,
+      "lessons": 36,
+      "file": "index_cls6_F2_Science_ExBook.json"
     }
   ]
 }
