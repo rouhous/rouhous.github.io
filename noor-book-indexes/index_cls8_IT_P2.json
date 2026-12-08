@@ -1,0 +1,78 @@
+{
+  "book": "cls8_IT_P2",
+  "name": "تقنية المعلومات - كتاب الطالب - الصف الثامن (الفصل الثاني)",
+  "grade": 8,
+  "subject": "it",
+  "part": "P2",
+  "kind": "student",
+  "pages": 139,
+  "readable": true,
+  "source": "ministry",
+  "note": "",
+  "units": [
+    {
+      "unit": 1,
+      "title": "قواعد البيانات"
+    },
+    {
+      "unit": 2,
+      "title": "صيانة الحاسوب"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الدرس الأول: مقدمة في قواعد البيانات",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الدرس الثاني: تصميم قاعدة بيانات في برنامج Access",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "الدرس الثالث: الاستعلامات",
+      "pdfpage": 54
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "الدرس الرابع: النماذج",
+      "pdfpage": 66
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "الدرس الخامس: التقارير",
+      "pdfpage": 92
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الدرس الأول: مقدمة في صيانة الحاسوب",
+      "pdfpage": 104
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "الدرس الثاني: صيانة المكونات المادية",
+      "pdfpage": 110
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "الدرس الثالث: صيانة البرمجيات",
+      "pdfpage": 120
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "الدرس الرابع: حماية البيانات",
+      "pdfpage": 130
+    }
+  ]
+}
