@@ -1,7 +1,7 @@
 {
-  "version": 174,
+  "version": 175,
   "updated": "2026-12-06",
-  "count": 192,
+  "count": 193,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2114,6 +2114,17 @@
       "readable": true,
       "lessons": 47,
       "file": "index_Science_Nashat_cls6_p1.json"
+    },
+    {
+      "id": "cls6_F2_Science_StudentBook",
+      "grade": "6",
+      "subject": "العلوم",
+      "part": "2",
+      "kind": "student",
+      "pages": 68,
+      "readable": true,
+      "lessons": 22,
+      "file": "index_cls6_F2_Science_StudentBook.json"
     }
   ]
 }

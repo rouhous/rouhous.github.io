@@ -1,0 +1,160 @@
+{
+  "book": "cls6_F2_Science_StudentBook",
+  "name": "العلوم - الصف السادس - الفصل الثاني",
+  "grade": "6",
+  "subject": "العلوم",
+  "part": "2",
+  "kind": "student",
+  "pages": 68,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +2",
+  "units": [
+    {
+      "unit": 1,
+      "title": "4 القوى والحركة"
+    },
+    {
+      "unit": 2,
+      "title": "5 المواد الموصلة والمواد العازلة للكهرباء"
+    },
+    {
+      "unit": 3,
+      "title": "ملحقات"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "4-1 الكتلة والوزن",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "4-2 كيف تعمل القوى؟",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "4-3 القوى المتزنة والقوى غير المتزنة",
+      "pdfpage": 22
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "4-4 تأثيرات القوى",
+      "pdfpage": 24
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "4-5 القوى والطاقة",
+      "pdfpage": 26
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "4-6 الاحتكاك",
+      "pdfpage": 28
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "4-7 استقصاء الاحتكاك",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "4-8 مقاومة الهواء",
+      "pdfpage": 32
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "4-9 تحقق من تقدمك",
+      "pdfpage": 34
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "5-1 ما المواد الموصلة للكهرباء؟",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "5-2 هل الماء يوصل الكهرباء؟",
+      "pdfpage": 38
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "5-3 هل المعادن المختلفة توصل الكهرباء بنفس الكفاءة؟",
+      "pdfpage": 40
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "5-4 اختيار المواد المناسبة للأجهزة الكهربائية",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "5-5 رموز الدائرة الكهربائية",
+      "pdfpage": 44
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "5-6 تغيير مكونات الدائرة الكهربائية",
+      "pdfpage": 46
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "5-7 إضافة مكونات مختلفة إلى الدائرة الكهربائية",
+      "pdfpage": 48
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "5-8 طول وسمك السلك في الدائرة الكهربائية",
+      "pdfpage": 50
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "5-9 كيف اخترع العلماء البطاريات؟",
+      "pdfpage": 52
+    },
+    {
+      "unit": 2,
+      "lesson": 10,
+      "title": "5-10 تحقق من تقدمك",
+      "pdfpage": 54
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "مهارات الاستقصاء العلمي",
+      "pdfpage": 56
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "قاموس المصطلحات",
+      "pdfpage": 60
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "قائمة رموز QR للمواد الإثرائية",
+      "pdfpage": 64
+    }
+  ]
+}
