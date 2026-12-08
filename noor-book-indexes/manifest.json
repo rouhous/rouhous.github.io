@@ -1,7 +1,7 @@
 {
-  "version": 194,
+  "version": 195,
   "updated": "2026-12-06",
-  "count": 212,
+  "count": 213,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2334,6 +2334,17 @@
       "readable": true,
       "lessons": 13,
       "file": "index_it_g7p2_Classical.json"
+    },
+    {
+      "id": "maharat_g8_Classical",
+      "grade": 8,
+      "subject": "life_skills",
+      "part": "",
+      "kind": "student",
+      "pages": 113,
+      "readable": true,
+      "lessons": 11,
+      "file": "index_maharat_g8_Classical.json"
     }
   ]
 }
