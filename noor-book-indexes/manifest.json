@@ -1,7 +1,7 @@
 {
-  "version": 190,
+  "version": 191,
   "updated": "2026-12-06",
-  "count": 208,
+  "count": 209,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2290,6 +2290,17 @@
       "readable": true,
       "lessons": 34,
       "file": "index_cls7_Science_nashat_p1.json"
+    },
+    {
+      "id": "cls7_Science_talib_p1",
+      "grade": 7,
+      "subject": "science",
+      "part": "P1",
+      "kind": "student",
+      "pages": 154,
+      "readable": true,
+      "lessons": 55,
+      "file": "index_cls7_Science_talib_p1.json"
     }
   ]
 }

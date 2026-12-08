@@ -1,0 +1,370 @@
+{
+  "book": "cls7_Science_talib_p1",
+  "name": "العلوم - كتاب الطالب - الصف السابع (الفصل الأول)",
+  "grade": 7,
+  "subject": "science",
+  "part": "P1",
+  "kind": "student",
+  "pages": 154,
+  "readable": true,
+  "source": "ministry",
+  "note": "",
+  "units": [
+    {
+      "unit": 1,
+      "title": "النبات والإنسان ككائنات حية"
+    },
+    {
+      "unit": 2,
+      "title": "حالات المادة"
+    },
+    {
+      "unit": 3,
+      "title": "الطاقة"
+    },
+    {
+      "unit": 4,
+      "title": "الخلايا والكائنات الحية"
+    },
+    {
+      "unit": 5,
+      "title": "الأرض"
+    },
+    {
+      "unit": 6,
+      "title": "الأرض وما حولها"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1-1 أعضاء النبات",
+      "pdfpage": 15
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1-2 الأزهار",
+      "pdfpage": 17
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1-3 التلقيح",
+      "pdfpage": 19
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1-4 الإخصاب",
+      "pdfpage": 21
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "1-5 الثمار",
+      "pdfpage": 23
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "1-6 أجهزة جسم الإنسان",
+      "pdfpage": 25
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "1-7 الهيكل العظمي للإنسان",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "1-8 المفاصل",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "1-9 العضلات",
+      "pdfpage": 31
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "1-10 دراسة جسم الإنسان",
+      "pdfpage": 33
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2-1 المواد الصلبة والسائلة والغازية",
+      "pdfpage": 37
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2-2 نظرية الجزيئات",
+      "pdfpage": 39
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2-3 تغير الحالة",
+      "pdfpage": 41
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "2-4 تفسير تغيرات الحالة",
+      "pdfpage": 43
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "2-5 الانتشار",
+      "pdfpage": 45
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "2-6 استقصاء الانتشار",
+      "pdfpage": 47
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "2-7 ضغط الغاز",
+      "pdfpage": 49
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3-1 استخدام الطاقة",
+      "pdfpage": 53
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3-2 المخازن الكيميائية للطاقة",
+      "pdfpage": 55
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3-3 مخازن أخرى للطاقة",
+      "pdfpage": 57
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "3-4 طاقة الحركة",
+      "pdfpage": 59
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "3-5 الطاقة الحرارية",
+      "pdfpage": 61
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "3-6 نقل الطاقة",
+      "pdfpage": 63
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "3-7 توصيل الحرارة",
+      "pdfpage": 65
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "3-8 الحمل الحراري",
+      "pdfpage": 67
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "3-9 الإشعاع",
+      "pdfpage": 69
+    },
+    {
+      "unit": 3,
+      "lesson": 10,
+      "title": "3-10 الأشكال المتغيرة للطاقة",
+      "pdfpage": 71
+    },
+    {
+      "unit": 3,
+      "lesson": 11,
+      "title": "3-11 حفظ الطاقة",
+      "pdfpage": 73
+    },
+    {
+      "unit": 3,
+      "lesson": 12,
+      "title": "3-12 كيف نستخدم الطاقة؟",
+      "pdfpage": 75
+    },
+    {
+      "unit": 3,
+      "lesson": 13,
+      "title": "3-13 الوقود الأحفوري",
+      "pdfpage": 77
+    },
+    {
+      "unit": 3,
+      "lesson": 14,
+      "title": "3-14 مصادر الطاقة المتجددة وغير المتجددة",
+      "pdfpage": 79
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4-1 خصائص الكائنات الحية",
+      "pdfpage": 83
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4-2 الكائنات الدقيقة",
+      "pdfpage": 85
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "4-3 الكائنات الدقيقة والتحلل",
+      "pdfpage": 87
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "4-4 الكائنات الدقيقة والغذاء",
+      "pdfpage": 89
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "4-5 الكائنات الدقيقة والأمراض",
+      "pdfpage": 91
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "4-6 الخلايا النباتية",
+      "pdfpage": 93
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "4-7 الخلايا الحيوانية",
+      "pdfpage": 95
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "4-8 الخلايا والأنسجة والأعضاء",
+      "pdfpage": 97
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "5-1 الصخور والمعادن والتربة",
+      "pdfpage": 101
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "5-2 التربة",
+      "pdfpage": 103
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "5-3 الصخور النارية",
+      "pdfpage": 105
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "5-4 الصخور الرسوبية",
+      "pdfpage": 107
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "5-5 الصخور المتحولة",
+      "pdfpage": 109
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "5-6 الأحافير",
+      "pdfpage": 111
+    },
+    {
+      "unit": 5,
+      "lesson": 7,
+      "title": "5-7 السجل الأحفوري",
+      "pdfpage": 113
+    },
+    {
+      "unit": 5,
+      "lesson": 8,
+      "title": "5-8 بنية الأرض وعمرها",
+      "pdfpage": 115
+    },
+    {
+      "unit": 5,
+      "lesson": 9,
+      "title": "5-9 المقياس الزمني الجيولوجي",
+      "pdfpage": 117
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "6-1 الليل والنهار",
+      "pdfpage": 121
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "6-2 السماء ذات النجوم",
+      "pdfpage": 123
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "6-3 الكواكب المتحركة",
+      "pdfpage": 125
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "6-4 رؤية النجوم والكواكب",
+      "pdfpage": 127
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "6-5 ثورة في علم الفلك",
+      "pdfpage": 129
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "6-6 400 سنة من علم الفلك",
+      "pdfpage": 131
+    },
+    {
+      "unit": 6,
+      "lesson": 7,
+      "title": "6-7 رحلة إلى الفضاء",
+      "pdfpage": 133
+    }
+  ]
+}
