@@ -1,0 +1,178 @@
+{
+  "book": "cls8_Math_HearingP2",
+  "name": "الرياضيات للإعاقة السمعية - الصف الثامن - الفصل الدراسي الثاني",
+  "grade": 8,
+  "subject": "math",
+  "part": "P2",
+  "kind": "student",
+  "pages": 55,
+  "readable": true,
+  "source": "ministry",
+  "note": "Hearing-impaired workbook, abridged (no contents page, no printed page numbers), pdfpage is the actual PDF page, indexed visually page by page. Lesson numbering follows banners; some lessons of each unit are absent.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "الوحدة التاسعة: النسبة والتناسب"
+    },
+    {
+      "unit": 2,
+      "title": "الوحدة العاشرة: المعادلات والمتباينات"
+    },
+    {
+      "unit": 3,
+      "title": "الوحدة الحادية عشرة: الرسوم البيانية"
+    },
+    {
+      "unit": 4,
+      "title": "الوحدة الثانية عشرة: المضلعات والزوايا"
+    },
+    {
+      "unit": 5,
+      "title": "الوحدة الثالثة عشرة: معالجة البيانات وعرضها"
+    },
+    {
+      "unit": 6,
+      "title": "الوحدة الخامسة عشرة: المخططات والجداول التكرارية"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "9-1 تبسيط النسب",
+      "pdfpage": 7
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "9-3 المقارنة واستخدام النسب",
+      "pdfpage": 11
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "9-4 حل المشكلات",
+      "pdfpage": 12
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "10-1 حل المعادلات الخطية",
+      "pdfpage": 15
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "10-2 حل المشكلات",
+      "pdfpage": 16
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "10-3 حل معادلتين آنيا بالتعويض",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "10-4 حل معادلتين آنيا بالحذف",
+      "pdfpage": 18
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "10-5 المتباينات",
+      "pdfpage": 20
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "11-1 نقطة المنتصف للقطعة المستقيمة",
+      "pdfpage": 23
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "11-2 ميل الخط المستقيم",
+      "pdfpage": 25
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "11-3 معادلة الخط المستقيم ص = م س + جـ",
+      "pdfpage": 27
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "11-4 الرسم البياني للخط المستقيم",
+      "pdfpage": 28
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "11-5 حل المعادلات الآنية بالرسم البياني",
+      "pdfpage": 29
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "11-6 التناسب الطردي",
+      "pdfpage": 31
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "11-7 الرسوم البيانية العملية",
+      "pdfpage": 32
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "12-1 المضلعات المنتظمة",
+      "pdfpage": 34
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "12-2 المزيد عن المضلعات",
+      "pdfpage": 36
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "12-3 حل مسائل الزوايا",
+      "pdfpage": 38
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "12-4 نظرية فيثاغورس",
+      "pdfpage": 40
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "13-1 قوانين هامة (المنوال والوسيط والوسط)",
+      "pdfpage": 42
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "13-3 استخدام الإحصاء",
+      "pdfpage": 46
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "15-1 استخدام الجدول التكراري",
+      "pdfpage": 47
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "15-2 تفسير المخططات التكرارية ورسمها",
+      "pdfpage": 51
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "version": 197,
+  "version": 198,
   "updated": "2026-12-06",
-  "count": 215,
+  "count": 216,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2367,6 +2367,17 @@
       "readable": true,
       "lessons": 42,
       "file": "index_Team_Together_Oman_8A_Activity_Book.json"
+    },
+    {
+      "id": "cls8_Math_HearingP2",
+      "grade": 8,
+      "subject": "math",
+      "part": "P2",
+      "kind": "student",
+      "pages": 55,
+      "readable": true,
+      "lessons": 23,
+      "file": "index_cls8_Math_HearingP2.json"
     }
   ]
 }
