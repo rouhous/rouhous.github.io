@@ -1,7 +1,7 @@
 {
-  "version": 179,
+  "version": 180,
   "updated": "2026-12-06",
-  "count": 197,
+  "count": 198,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2169,6 +2169,17 @@
       "readable": true,
       "lessons": 38,
       "file": "index_lugati_jamila_g7p1_Classical.json"
+    },
+    {
+      "id": "cls7_Arabic_P2",
+      "grade": "7",
+      "subject": "اللغة العربية",
+      "part": "2",
+      "kind": "student",
+      "pages": 192,
+      "readable": true,
+      "lessons": 37,
+      "file": "index_cls7_Arabic_P2.json"
     }
   ]
 }

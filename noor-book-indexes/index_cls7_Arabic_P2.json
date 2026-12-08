@@ -1,0 +1,270 @@
+{
+  "book": "cls7_Arabic_P2",
+  "name": "لغتي الجميلة - الصف السابع - الفصل الثاني",
+  "grade": "7",
+  "subject": "اللغة العربية",
+  "part": "2",
+  "kind": "student",
+  "pages": 192,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +2",
+  "units": [
+    {
+      "unit": 1,
+      "title": "مهاراتي في القراءة - الوحدة الأولى"
+    },
+    {
+      "unit": 2,
+      "title": "مهاراتي في القراءة - الوحدة الثانية"
+    },
+    {
+      "unit": 3,
+      "title": "مهاراتي في القراءة - الوحدة الثالثة"
+    },
+    {
+      "unit": 4,
+      "title": "مهاراتي في القراءة - الوحدة الرابعة"
+    },
+    {
+      "unit": 5,
+      "title": "مهاراتي في الكتابة - الوحدة الأولى"
+    },
+    {
+      "unit": 6,
+      "title": "مهاراتي في الكتابة - الوحدة الثانية"
+    },
+    {
+      "unit": 7,
+      "title": "مهاراتي في الكتابة - الوحدة الثالثة"
+    },
+    {
+      "unit": 8,
+      "title": "مهاراتي في الكتابة - الوحدة الرابعة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "كلمة شرف",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "ماذا لو اختفت أسماك القرش من عالمنا؟",
+      "pdfpage": 29
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "أنت وأنا",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الاستماع: الرقم صفر",
+      "pdfpage": 42
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "جدي",
+      "pdfpage": 44
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "ضفدع جوانغ زي",
+      "pdfpage": 49
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "السلحفاة والبطتان",
+      "pdfpage": 55
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "مسرحية الزهراء السقطرية",
+      "pdfpage": 62
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "ماذا نرى القمر خلال النهار؟",
+      "pdfpage": 71
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "مكره أخاك لا بطل",
+      "pdfpage": 77
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الاستماع: من يمنعك مني؟",
+      "pdfpage": 86
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "الجاحظ في حضرة الخليل",
+      "pdfpage": 89
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "حلاق بغداد",
+      "pdfpage": 97
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "المفعول المطلق",
+      "pdfpage": 108
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "المفعول لأجله",
+      "pdfpage": 114
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "الحروف التي تكتب ولا تنطق",
+      "pdfpage": 119
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 122
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "كتابة التقرير",
+      "pdfpage": 123
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "عرض شفوي",
+      "pdfpage": 127
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "المفعول فيه",
+      "pdfpage": 130
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "تطبيقات على المفعول المطلق والمفعول لأجله والمفعول فيه",
+      "pdfpage": 138
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "الحروف التي تنطق ولا تكتب",
+      "pdfpage": 141
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 145
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "كتابة النص الإقناعي",
+      "pdfpage": 146
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "التعبير الشفوي",
+      "pdfpage": 150
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "الأسماء الخمسة",
+      "pdfpage": 152
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "تطبيقات على الأسماء الخمسة",
+      "pdfpage": 159
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "فعل الأمر المحذوف حرف العلة من آخره",
+      "pdfpage": 161
+    },
+    {
+      "unit": 7,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 167
+    },
+    {
+      "unit": 7,
+      "lesson": 5,
+      "title": "كتابة نص مسرحي",
+      "pdfpage": 166
+    },
+    {
+      "unit": 7,
+      "lesson": 6,
+      "title": "عرض مشهد مسرحي",
+      "pdfpage": 170
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "الميزان الصرفي (وزن الفعل المحذوف أحد حروفه)",
+      "pdfpage": 172
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "تطبيقات على درس وزن الفعل",
+      "pdfpage": 177
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "تطبيقات إملائية",
+      "pdfpage": 179
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 181
+    },
+    {
+      "unit": 8,
+      "lesson": 5,
+      "title": "كتابة سيرة غيرية",
+      "pdfpage": 182
+    },
+    {
+      "unit": 8,
+      "lesson": 6,
+      "title": "التعبير الشفوي (مقابلة مع شخصية)",
+      "pdfpage": 187
+    }
+  ]
+}
