@@ -1,0 +1,126 @@
+{
+  "book": "cls7_sb_7A",
+  "name": "Team Together Oman 7A Activity Book - الصف السابع - الفصل الأول",
+  "grade": "7",
+  "subject": "اللغة الإنجليزية",
+  "part": "1",
+  "kind": "activity",
+  "pages": 80,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +2; sections only",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Welcome: The WOW! Team"
+    },
+    {
+      "unit": 2,
+      "title": "1 Entertainment"
+    },
+    {
+      "unit": 3,
+      "title": "2 Awesome animals"
+    },
+    {
+      "unit": 4,
+      "title": "3 Travel"
+    },
+    {
+      "unit": 5,
+      "title": "WOW! Learning Club 1"
+    },
+    {
+      "unit": 6,
+      "title": "Grammar practice"
+    },
+    {
+      "unit": 7,
+      "title": "Word list"
+    },
+    {
+      "unit": 8,
+      "title": "Writing models"
+    },
+    {
+      "unit": 9,
+      "title": "Irregular verbs"
+    },
+    {
+      "unit": 10,
+      "title": "Progress path"
+    },
+    {
+      "unit": 11,
+      "title": "Dictations"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Welcome: The WOW! Team",
+      "pdfpage": 10
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "1 Entertainment",
+      "pdfpage": 12
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "2 Awesome animals",
+      "pdfpage": 28
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "3 Travel",
+      "pdfpage": 44
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "WOW! Learning Club 1",
+      "pdfpage": 60
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "Grammar practice",
+      "pdfpage": 62
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "Word list",
+      "pdfpage": 65
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "Writing models",
+      "pdfpage": 67
+    },
+    {
+      "unit": 9,
+      "lesson": 1,
+      "title": "Irregular verbs",
+      "pdfpage": 70
+    },
+    {
+      "unit": 10,
+      "lesson": 1,
+      "title": "Progress path",
+      "pdfpage": 72
+    },
+    {
+      "unit": 11,
+      "lesson": 1,
+      "title": "Dictations",
+      "pdfpage": 74
+    }
+  ]
+}
