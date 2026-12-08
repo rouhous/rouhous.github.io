@@ -1,7 +1,7 @@
 {
-  "version": 185,
+  "version": 186,
   "updated": "2026-12-06",
-  "count": 203,
+  "count": 204,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2235,6 +2235,17 @@
       "readable": true,
       "lessons": 39,
       "file": "index_cls7_MathSkills_P2.json"
+    },
+    {
+      "id": "cls7_S2_mathStudent",
+      "grade": 7,
+      "subject": "math",
+      "part": "S2",
+      "kind": "student",
+      "pages": 156,
+      "readable": true,
+      "lessons": 47,
+      "file": "index_cls7_S2_mathStudent.json"
     }
   ]
 }
