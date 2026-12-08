@@ -1,0 +1,276 @@
+{
+  "book": "lugati_jamila_g7p1_Classical",
+  "name": "لغتي الجميلة - الصف السابع - الفصل الأول",
+  "grade": "7",
+  "subject": "اللغة العربية",
+  "part": "1",
+  "kind": "student",
+  "pages": 207,
+  "readable": true,
+  "source": "ministry",
+  "note": "offset +2 in reading part, 0 in writing part (pdfpage stored directly)",
+  "units": [
+    {
+      "unit": 1,
+      "title": "مهاراتي في القراءة - الوحدة الأولى"
+    },
+    {
+      "unit": 2,
+      "title": "مهاراتي في القراءة - الوحدة الثانية"
+    },
+    {
+      "unit": 3,
+      "title": "مهاراتي في القراءة - الوحدة الثالثة"
+    },
+    {
+      "unit": 4,
+      "title": "مهاراتي في القراءة - الوحدة الرابعة"
+    },
+    {
+      "unit": 5,
+      "title": "مهاراتي في الكتابة - الوحدة الأولى"
+    },
+    {
+      "unit": 6,
+      "title": "مهاراتي في الكتابة - الوحدة الثانية"
+    },
+    {
+      "unit": 7,
+      "title": "مهاراتي في الكتابة - الوحدة الثالثة"
+    },
+    {
+      "unit": 8,
+      "title": "مهاراتي في الكتابة - الوحدة الرابعة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "قصة قارون",
+      "pdfpage": 20
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "الخفاش يبصر بأذنيه",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "علام تقولين شكرا؟",
+      "pdfpage": 36
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "الاستماع: طبيب الأسنان",
+      "pdfpage": 44
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "جوهرة مسقط",
+      "pdfpage": 46
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "نسبية الآراء",
+      "pdfpage": 55
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "وتجلت لي عمان",
+      "pdfpage": 62
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "حبات البرتقال",
+      "pdfpage": 68
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "تقنيات الثورة الصناعية الرابعة",
+      "pdfpage": 76
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "رحلة إلى طوكيو",
+      "pdfpage": 86
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "الاستماع: حكايات العلوم (تقنية النانو)",
+      "pdfpage": 98
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "إسلام سعد",
+      "pdfpage": 102
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "من حيل النمل",
+      "pdfpage": 112
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "نسيم الصبح",
+      "pdfpage": 117
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "الفعل المضارع المرفوع",
+      "pdfpage": 126
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "الفعل المضارع المنصوب",
+      "pdfpage": 132
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "النون الساكنة والتنوين",
+      "pdfpage": 138
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 142
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "كتابة النص السردي",
+      "pdfpage": 142
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "رواية قصة",
+      "pdfpage": 146
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "title": "تطبيقات على الفعل المضارع المرفوع والمنصوب",
+      "pdfpage": 148
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "title": "الفعل المضارع المجزوم (الصحيح والمعتل)",
+      "pdfpage": 151
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "title": "ألف التفريق",
+      "pdfpage": 158
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 162
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "title": "كتابة النص التفسيري",
+      "pdfpage": 163
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "title": "التعبير الشفوي",
+      "pdfpage": 167
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "title": "تطبيقات على الفعل المضارع المجزوم",
+      "pdfpage": 170
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "title": "الميزان الصرفي (وزن المجرد)",
+      "pdfpage": 172
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "title": "الهاء في آخر الكلمة",
+      "pdfpage": 177
+    },
+    {
+      "unit": 7,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 181
+    },
+    {
+      "unit": 7,
+      "lesson": 5,
+      "title": "التلخيص",
+      "pdfpage": 182
+    },
+    {
+      "unit": 7,
+      "lesson": 6,
+      "title": "التعبير الشفوي",
+      "pdfpage": 186
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "title": "الميزان الصرفي (وزن المزيد)",
+      "pdfpage": 188
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "title": "تطبيقات على الميزان الصرفي",
+      "pdfpage": 193
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "title": "تطبيقات إملائية",
+      "pdfpage": 195
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "title": "إملاء اختباري",
+      "pdfpage": 198
+    },
+    {
+      "unit": 8,
+      "lesson": 5,
+      "title": "وصف مستند بصري (مجسم)",
+      "pdfpage": 199
+    },
+    {
+      "unit": 8,
+      "lesson": 6,
+      "title": "التعبير الشفوي",
+      "pdfpage": 202
+    }
+  ]
+}
