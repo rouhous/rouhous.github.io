@@ -1,0 +1,288 @@
+{
+  "book": "Team_Together_Oman_8A_Activity_Book",
+  "name": "English Activity Book 8A (Oman, Team Together)",
+  "grade": 8,
+  "subject": "english",
+  "part": "1",
+  "kind": "activity",
+  "pages": 76,
+  "readable": true,
+  "source": "ministry",
+  "note": "Semester 1 (8A). No printed page numbers; pdf page used directly (offset 0), verified by unit-start text headings at pdf 11, 27, 43, 59, 64.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Welcome"
+    },
+    {
+      "unit": 2,
+      "title": "Unit 1: Our planet"
+    },
+    {
+      "unit": 3,
+      "title": "Unit 2: Adventure sports"
+    },
+    {
+      "unit": 4,
+      "title": "Unit 3: Spend or save?"
+    },
+    {
+      "unit": 5,
+      "title": "Extra sections"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "Lesson 1 Let's get started",
+      "pdfpage": 9
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "Lesson 2",
+      "pdfpage": 10
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "Vocabulary",
+      "pdfpage": 11
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "Team Talk",
+      "pdfpage": 12
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "Grammar",
+      "pdfpage": 13
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "Book Club",
+      "pdfpage": 15
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "Vocabulary and Grammar",
+      "pdfpage": 17
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "Culture",
+      "pdfpage": 19
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "English in action",
+      "pdfpage": 20
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "Literacy: reading",
+      "pdfpage": 21
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "Literacy: writing",
+      "pdfpage": 22
+    },
+    {
+      "unit": 2,
+      "lesson": 10,
+      "title": "Review",
+      "pdfpage": 24
+    },
+    {
+      "unit": 2,
+      "lesson": 11,
+      "title": "Get ready for... B1 Preliminary",
+      "pdfpage": 25
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "Vocabulary",
+      "pdfpage": 27
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "Team Talk",
+      "pdfpage": 28
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "Grammar",
+      "pdfpage": 29
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "Book Club",
+      "pdfpage": 31
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "Vocabulary and Grammar",
+      "pdfpage": 33
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "Culture",
+      "pdfpage": 35
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "English in action",
+      "pdfpage": 36
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "Literacy: reading",
+      "pdfpage": 37
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "Literacy: writing",
+      "pdfpage": 38
+    },
+    {
+      "unit": 3,
+      "lesson": 10,
+      "title": "Review",
+      "pdfpage": 40
+    },
+    {
+      "unit": 3,
+      "lesson": 11,
+      "title": "Get ready for... B1 Preliminary",
+      "pdfpage": 41
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "Vocabulary",
+      "pdfpage": 43
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "Team Talk",
+      "pdfpage": 44
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "Grammar",
+      "pdfpage": 45
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "Book Club",
+      "pdfpage": 47
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "Vocabulary and Grammar",
+      "pdfpage": 49
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "Culture",
+      "pdfpage": 51
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "English in action",
+      "pdfpage": 52
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "Literacy: reading",
+      "pdfpage": 53
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "Literacy: writing",
+      "pdfpage": 54
+    },
+    {
+      "unit": 4,
+      "lesson": 10,
+      "title": "Review",
+      "pdfpage": 56
+    },
+    {
+      "unit": 4,
+      "lesson": 11,
+      "title": "Get ready for... B1 Preliminary",
+      "pdfpage": 57
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "title": "Language booster",
+      "pdfpage": 59
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "title": "Grammar practice",
+      "pdfpage": 61
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "title": "Word list",
+      "pdfpage": 64
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "title": "Writing models",
+      "pdfpage": 66
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "title": "Irregular verbs",
+      "pdfpage": 69
+    },
+    {
+      "unit": 5,
+      "lesson": 6,
+      "title": "Review (progress)",
+      "pdfpage": 71
+    },
+    {
+      "unit": 5,
+      "lesson": 7,
+      "title": "Dictation",
+      "pdfpage": 73
+    }
+  ]
+}

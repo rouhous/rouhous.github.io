@@ -1,7 +1,7 @@
 {
-  "version": 196,
+  "version": 197,
   "updated": "2026-12-06",
-  "count": 214,
+  "count": 215,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2356,6 +2356,17 @@
       "readable": true,
       "lessons": 9,
       "file": "index_cls8_IT_P2.json"
+    },
+    {
+      "id": "Team_Together_Oman_8A_Activity_Book",
+      "grade": 8,
+      "subject": "english",
+      "part": "1",
+      "kind": "activity",
+      "pages": 76,
+      "readable": true,
+      "lessons": 42,
+      "file": "index_Team_Together_Oman_8A_Activity_Book.json"
     }
   ]
 }
