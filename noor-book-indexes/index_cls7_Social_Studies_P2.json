@@ -1,0 +1,100 @@
+{
+  "book": "cls7_Social_Studies_P2",
+  "name": "الدراسات الاجتماعية - الصف السابع - الفصل الثاني",
+  "grade": 7,
+  "subject": "social",
+  "part": "P2",
+  "kind": "student",
+  "pages": 134,
+  "readable": true,
+  "source": "ministry",
+  "note": "",
+  "units": [
+    {
+      "unit": 1,
+      "title": "المناخ وعمليات تشكيل الأرض"
+    },
+    {
+      "unit": 2,
+      "title": "عمان في العصر العباسي الثاني (232-656هـ)"
+    },
+    {
+      "unit": 3,
+      "title": "سلطنة عمان: نهضة متجددة"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "الطقس والمناخ",
+      "pdfpage": 18
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "مناخ سلطنة عمان",
+      "pdfpage": 28
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "تشكيل سطح الأرض: العمليات الداخلية",
+      "pdfpage": 40
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "تشكيل سطح الأرض: العمليات الخارجية",
+      "pdfpage": 52
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "أقيّم تعلمي",
+      "pdfpage": 63
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "العصر العباسي الثاني",
+      "pdfpage": 72
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "علاقة عمان بالدولة العباسية (العصر العباسي الثاني)",
+      "pdfpage": 82
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "المنجزات الحضارية العمانية في العصر العباسي الثاني",
+      "pdfpage": 92
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "أقيّم تعلمي",
+      "pdfpage": 102
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "النظام الأساسي: بوصلة الوطن",
+      "pdfpage": 110
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "الدولة: تنظيمها ومؤسساتها",
+      "pdfpage": 118
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "أقيّم تعلمي",
+      "pdfpage": 127
+    }
+  ]
+}
