@@ -1,7 +1,7 @@
 {
-  "version": 184,
+  "version": 185,
   "updated": "2026-12-06",
-  "count": 202,
+  "count": 203,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -2224,6 +2224,17 @@
       "readable": true,
       "lessons": 55,
       "file": "index_cls7_Math_talib_p1.json"
+    },
+    {
+      "id": "cls7_MathSkills_P2",
+      "grade": "7",
+      "subject": "الرياضيات",
+      "part": "2",
+      "kind": "activity",
+      "pages": 146,
+      "readable": true,
+      "lessons": 39,
+      "file": "index_cls7_MathSkills_P2.json"
     }
   ]
 }
