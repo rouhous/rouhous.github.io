@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240"><rect width="420" height="240" fill="#fff"/>
+<text x="210" y="26" font-size="14" fill="#0f4c55" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">مكثف يشحن ويتفريغ</text>
+<line x1="80" y1="90" x2="180" y2="90" stroke="#0f4c55" stroke-width="2"/>
+<line x1="80" y1="130" x2="180" y2="130" stroke="#0f4c55" stroke-width="2"/>
+<rect x="180" y="70" width="10" height="80" fill="#0f4c55"/><rect x="206" y="70" width="10" height="80" fill="#0f4c55"/>
+<line x1="216" y1="110" x2="320" y2="110" stroke="#0f4c55" stroke-width="2"/>
+<line x1="320" y1="110" x2="320" y2="180" stroke="#0f4c55" stroke-width="2"/>
+<line x1="80" y1="110" x2="80" y2="180" stroke="#0f4c55" stroke-width="2"/>
+<line x1="80" y1="180" x2="320" y2="180" stroke="#0f4c55" stroke-width="2"/>
+<circle cx="80" cy="110" r="3" fill="#0f4c55"/><circle cx="216" cy="110" r="3" fill="#0f4c55"/>
+<text x="196" y="62" font-size="11" fill="#5c6f72" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">C</text>
+<text x="200" y="205" font-size="13" fill="#0f4c55" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">E = ½ C V²</text>
+<text x="352" y="100" font-size="11" fill="#5c6f72" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">R</text>
+<text x="60" y="60" font-size="11" fill="#5c6f72" font-family="system-ui,Tahoma,sans-serif">V</text></svg>
