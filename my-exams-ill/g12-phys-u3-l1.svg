@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240"><rect width="420" height="240" fill="#fff"/>
+<text x="210" y="26" font-size="14" fill="#0f4c55" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">التيار الكهربائي في سلك</text>
+<rect x="40" y="96" width="340" height="26" rx="8" fill="#dfeaea" stroke="#5c6f72" stroke-width="1.2"/>
+<g fill="#1f7a80"><circle cx="90" cy="109" r="5"/><circle cx="150" cy="109" r="5"/><circle cx="210" cy="109" r="5"/><circle cx="270" cy="109" r="5"/><circle cx="330" cy="109" r="5"/></g>
+<g stroke="#c9a227" stroke-width="1.4" marker-end="url(#a)"><line x1="90" y1="88" x2="126" y2="88"/><line x1="150" y1="88" x2="186" y2="88"/><line x1="210" y1="88" x2="246" y2="88"/><line x1="270" y1="88" x2="306" y2="88"/></g>
+<text x="210" y="150" font-size="13" fill="#0f4c55" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">I = Q / t</text>
+<text x="210" y="176" font-size="12" fill="#5c6f72" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">حركة إلكترونات التوصيل هي التيار</text>
+<text x="210" y="200" font-size="12" fill="#5c6f72" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">v = I / (n A e)</text>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#c9a227"/></marker></defs></svg>
