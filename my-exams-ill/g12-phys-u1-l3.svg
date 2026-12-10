@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<rect width="420" height="240" fill="#ffffff"/>
+<line x1="40" y1="60" x2="400" y2="60" stroke="#9fb4b6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="330" y="52" font-size="11" fill="#5c6f72" font-family="system-ui,Tahoma,sans-serif">الجهد = صفر عند اللانهاية</text>
+<path d="M60,60 C110,66 150,120 180,175 C200,205 205,215 210,218" fill="none" stroke="#c9a227" stroke-width="2.6"/>
+<path d="M360,60 C310,66 270,120 240,175 C220,205 215,215 210,218" fill="none" stroke="#c9a227" stroke-width="2.6"/>
+<circle cx="210" cy="218" r="9" fill="#0f4c55"/>
+<text x="210" y="236" font-size="12" fill="#0f4c55" text-anchor="middle" font-family="system-ui,Tahoma,sans-serif">الكتلة M</text>
+<text x="60" y="35" font-size="13" fill="#0f4c55" font-family="system-ui,Tahoma,sans-serif">جهد الجاذبية φ = −GM/r</text>
+<text x="120" y="150" font-size="12" fill="#1f7a80" font-family="system-ui,Tahoma,sans-serif">بئر الجهد</text>
+<text x="40" y="230" font-size="11" fill="#5c6f72" font-family="system-ui,Tahoma,sans-serif">الجهد سالب ويقترب من الصفر بعيدًا</text>
+</svg>
