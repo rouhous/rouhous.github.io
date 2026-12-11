@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rouhous.github.io/sitemap.xml
