@@ -37,5 +37,53 @@ main{padding:32px 0 52px}.intro{font-size:1.08rem;color:var(--muted);margin:0 0 
 <div class="bottom-cta"><p><span class="en">Ready to continue?</span><span class="ar">هل تريد المتابعة؟</span></p><span class="btn disabled" aria-disabled="true"><span class="en">Not available yet</span><span class="ar">غير متاح بعد</span></span></div>
 </div></main>
 <footer class="footer"><div class="wrap"><a href="homepage-sample.html"><span class="en">Back to the sample homepage</span><span class="ar">العودة إلى الصفحة التجريبية</span></a></div></footer>
-<script>(function(){const root=document.documentElement,btn=document.getElementById("language");function setLang(lang){root.dataset.lang=lang;root.lang=lang;root.dir=lang==="ar"?"rtl":"ltr";btn.textContent=lang==="ar"?"English":"العربية";}btn.addEventListener("click",()=>setLang(root.dataset.lang==="en"?"ar":"en"));setLang("en");})();</script>
+<script>(function(){
+  const root=document.documentElement;
+  const btn=document.getElementById("language");
+  const samplePages=new Set([
+    "/homepage-sample.html",
+    "/sample-app-jahez-exams.html",
+    "/sample-app-my-english-journey.html",
+    "/sample-app-jahez-linoor.html",
+    "/sample-app-jahez-lildaftar.html"
+  ]);
+  const valid=lang=>lang==="ar"||lang==="en";
+  function readStored(){
+    try{return localStorage.getItem("rouhous-sample-language");}catch(_){return null;}
+  }
+  function writeStored(lang){
+    try{localStorage.setItem("rouhous-sample-language",lang);}catch(_){}
+  }
+  function setLang(lang,updateUrl){
+    if(!valid(lang)) lang="en";
+    root.dataset.lang=lang;
+    root.lang=lang;
+    root.dir=lang==="ar"?"rtl":"ltr";
+    if(btn) btn.textContent=lang==="ar"?"English":"العربية";
+    writeStored(lang);
+    if(updateUrl){
+      const url=new URL(location.href);
+      url.searchParams.set("lang",lang);
+      history.replaceState(null,"",url.pathname+url.search+url.hash);
+    }
+  }
+  const params=new URLSearchParams(location.search);
+  const fromUrl=params.get("lang");
+  const initial=valid(fromUrl)?fromUrl:(valid(readStored())?readStored():(valid(root.dataset.lang)?root.dataset.lang:"en"));
+  setLang(initial,false);
+  if(!valid(fromUrl)){
+    const url=new URL(location.href);
+    url.searchParams.set("lang",initial);
+    history.replaceState(null,"",url.pathname+url.search+url.hash);
+  }
+  if(btn) btn.addEventListener("click",()=>setLang(root.dataset.lang==="ar"?"en":"ar",true));
+  document.addEventListener("click",event=>{
+    const link=event.target.closest("a[href]");
+    if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
+    const url=new URL(link.href,location.href);
+    if(url.origin!==location.origin||!samplePages.has(url.pathname)) return;
+    url.searchParams.set("lang",root.dataset.lang);
+    link.href=url.pathname+url.search+url.hash;
+  },true);
+})();</script>
 </body></html>
