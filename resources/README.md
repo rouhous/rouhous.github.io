@@ -48,7 +48,7 @@ Every published resource should state:
 4. Provide meaningful headings, readable mobile layout, descriptive link text and alt text for informative images.
 5. Identify official sources accurately; do not imply Ministry endorsement.
 6. Add a canonical URL, Open Graph/Twitter metadata and appropriate JSON-LD only when the page is ready to publish.
-7. Add the URL to `sitemap.xml) only after the page is public, indexable and tested.
+7. Add the URL to `sitemap.xml` only after the page is public, indexable and tested.
 8. Do not publish thin category pages, placeholder copy, generated text without review, or near-duplicate pages for every grade/unit.
 
 ## Initial scope
