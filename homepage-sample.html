@@ -37,7 +37,7 @@ html[data-lang="ar"] .en{display:none!important}html[data-lang="en"] .ar{display
 <h1><span class="en">Practical tools for every teacher.</span><span class="ar">أدوات عملية لكل معلم.</span></h1>
 <p><span class="en">A growing collection of practical digital tools for teachers of every subject, alongside resources that support students learning English.</span><span class="ar">مجموعة متنامية من الأدوات الرقمية العملية للمعلمين في جميع المواد والتخصصات، إلى جانب موارد تساعد الطلاب على تعلّم اللغة الإنجليزية.</span></p>
 <div class="actions"><a class="btn primary" href="#students"><span class="en">Explore student tools</span><span class="ar">اكتشف أدوات الطلاب</span></a><a class="btn secondary" href="#teachers"><span class="en">Explore teacher tools</span><span class="ar">اكتشف أدوات المعلمين</span></a></div>
-</div><img class="hero-image" src="assets/oman-classroom.svg" alt="Omani teacher and students in a classroom."></div></header>
+</div><img class="hero-image" src="assets/oman-classroom.svg" alt="Omani teacher and students in a classroom." data-alt-en="Omani teacher and students in a classroom." data-alt-ar="معلم عُماني وطلاب في فصل دراسي."></div></header>
 <main>
 <section class="section" id="students"><div class="wrap">
 <div class="section-head"><div><h2><span class="en">For students</span><span class="ar">للطلاب</span></h2><p><span class="en">Practise, revise and build skills with structured learning resources.</span><span class="ar">تدرّب وراجع وطوّر مهاراتك باستخدام موارد تعليمية منظمة.</span></p></div></div>
@@ -82,7 +82,7 @@ html[data-lang="ar"] .en{display:none!important}html[data-lang="en"] .ar{display
     root.dataset.lang=lang;
     root.lang=lang;
     root.dir=lang==="ar"?"rtl":"ltr";
-    if(btn) btn.textContent=lang==="ar"?"English":"العربية";
+    if(btn){btn.textContent=lang==="ar"?"English":"العربية";btn.setAttribute("aria-label",lang==="ar"?"تغيير اللغة":"Switch language");}document.querySelectorAll("[data-alt-en]").forEach(el=>el.alt=lang==="ar"?el.dataset.altAr:el.dataset.altEn);
     writeStored(lang);
     if(updateUrl){
       const url=new URL(location.href);
