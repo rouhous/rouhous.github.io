@@ -52,11 +52,10 @@ Useful before impressive. Every page should help a visitor understand what they 
 - Accessibility: semantic headings, keyboard access, contrast, alt text and language attributes.
 - Privacy and advertising implementation consistent with actual data flows and applicable Google policies.
 
-## Phased delivery
-- **Phase 1:** technical foundations, sitemap, robots, page metadata and a reviewable homepage concept.
-- **Phase 2:** implement the approved homepage and improve navigation without changing the apps.
-- **Phase 3:** publish genuinely useful, original learning resources and teacher guides.
-- **Phase 4:** validate performance, accessibility, privacy disclosures, copyright and advertising readiness.
+## Delivery status
+- **Foundation draft prepared:** sitemap, robots, canonical/social metadata, structured data, bilingual legal pages, a noindex homepage concept and the resources architecture are included in the review branch.
+- **Homepage design remains pending approval:** the current `index.html` design has not been replaced; only metadata, legal navigation and descriptive SEO text are changed in the branch.
+- **Next:** review the sample, then decide whether to implement its visual direction. Publish original learning resources only after content, sources and rights have been checked. Complete performance, accessibility, privacy and advertising validation before requesting AdSense review.
 
 ## Important boundaries
 A sitemap helps discovery; it does not guarantee indexing. A redesign or a particular number of articles does not guarantee AdSense approval. Review actual product behaviour and data flows before making privacy or advertising claims. Do not publish placeholder articles, fake testimonials, invented statistics or unverified official endorsements.
