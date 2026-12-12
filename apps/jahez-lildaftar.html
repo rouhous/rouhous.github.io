@@ -12,7 +12,7 @@
 .wrap{width:min(1000px,calc(100% - 36px));margin:auto}.top{background:var(--navy);color:#fff}.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;text-decoration:none}.navright{display:flex;align-items:center;gap:14px}.back{font-size:.9rem;color:#eaf1f7;text-decoration:none}.lang{border:1px solid #ffffff70;border-radius:30px;background:transparent;color:#fff;padding:7px 13px;font:inherit;cursor:pointer}
 .hero{background:linear-gradient(110deg,#102b46 0%,#1b527a 72%,#23658b 100%);color:#fff;padding:36px 0;overflow:hidden}.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);align-items:center;gap:28px}.eyebrow{color:#f0cc80;text-transform:uppercase;letter-spacing:1.5px;font-size:.76rem;font-weight:850}.hero h1{font-size:clamp(2rem,4.5vw,3.3rem);line-height:1.15;margin:8px 0 12px;color:#fff}.hero p{margin:0;color:#e0eaf2;max-width:670px}.hero-image{display:block;width:320px;max-width:100%;height:auto;aspect-ratio:auto;object-fit:initial;object-position:initial;background:transparent;border-radius:14px;border:1px solid #ffffff40;box-shadow:0 12px 34px #061b2e55;justify-self:end}.actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:20px}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;padding:11px 19px;text-decoration:none;font-weight:850}.primary{background:var(--gold);color:#172b3d}.secondary{border:1px solid #ffffff8a;color:#fff}.disabled{background:#ffffff20;border:1px solid #ffffff55;color:#e0eaf2;cursor:not-allowed}
 main{padding:32px 0 52px}.intro{font-size:1.08rem;color:var(--muted);margin:0 0 22px}.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:24px;margin:16px 0;box-shadow:0 5px 18px #102b4609}.panel h2{font-size:1.36rem;color:var(--navy);margin:0 0 12px;line-height:1.35}.panel p{margin:0 0 13px}.panel p:last-child{margin-bottom:0}.panel ul,.panel ol{margin:8px 0 0;padding-inline-start:24px}.panel li{margin:8px 0}.note{background:#edf3f8;border-inline-start:4px solid var(--gold);border-radius:10px;padding:15px 17px;color:#40566b;margin:18px 0}.sub-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.sub-actions a{color:#1b5279;font-weight:850}.bottom-cta{text-align:center;background:#eaf1f6;border-radius:16px;padding:27px;margin-top:24px}.bottom-cta p{color:var(--muted);margin:0 0 16px}.footer{background:var(--navy);color:#dce7f0;padding:22px 0;text-align:center;font-size:.9rem}.footer a{color:#fff;text-decoration:none}
-.comps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:4px}.comp{background:#fbfdff;border:1px solid var(--line);border-radius:13px;padding:17px}.comp img{display:block;width:100%;height:auto;border-radius:9px;border:1px solid var(--line);margin:0 0 13px}.comp h3{font-size:1.02rem;color:var(--navy);margin:0 0 7px;line-height:1.4}.comp p{margin:0;color:var(--muted);font-size:.95rem}
+.comps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:4px}.comp{background:#fbfdff;border:1px solid var(--line);border-radius:13px;padding:17px}.comp img{display:block;width:100%;height:auto;border-radius:9px;border:1px solid var(--line);margin:0}.comp a.shot{display:block;margin:0 0 13px}.comp h3{font-size:1.02rem;color:var(--navy);margin:0 0 7px;line-height:1.4}.comp p{margin:0;color:var(--muted);font-size:.95rem}
 .dl{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:6px}.dl .btn{font-size:1rem;padding:13px 22px}.dl .btn.disabled{background:#eef2f7;border:1px solid #d8e1ea;color:#7d8fa1}
 [dir=rtl] body{text-align:right}html[data-lang="ar"] .en{display:none!important}html[data-lang="en"] .ar{display:none!important}
 @media(max-width:700px){.nav{padding:10px 0;flex-wrap:wrap}.navright{gap:8px}.back{font-size:.82rem}.hero{padding:28px 0}.hero-grid{grid-template-columns:1fr;gap:18px}.hero-image{width:320px;max-width:100%;height:auto;aspect-ratio:auto;grid-row:1;justify-self:center}.panel{padding:18px}.dl .btn{width:100%}.actions{gap:9px}.sub-actions{display:grid}}
@@ -33,14 +33,14 @@ main{padding:32px 0 52px}.intro{font-size:1.08rem;color:var(--muted);margin:0 0 
 
 <section class="panel"><h2><span class="en">What is inside the notebook</span><span class="ar">مكونات الدفتر</span></h2>
 <div class="comps">
-<div class="comp"><h3><span class="en">The current period and the timetable</span><span class="ar">الحصة الحالية والجدول</span></h3><p><span class="en">The app shows the period running now with its times, and keeps the daily and weekly timetable you entered, with ready templates for the winter, summer and Ramadan schedules.</span><span class="ar">يعرض التطبيق الحصة الجارية الآن وتوقيتها، ويحفظ جدولك اليومي والأسبوعي كما أدخلته، مع قوالب جاهزة للدوام الشتوي والصيفي ورمضان.</span></p></div>
-<div class="comp"><h3><span class="en">Student lists</span><span class="ar">قوائم الطلاب</span></h3><p><span class="en">The classes you teach and their students, entered once and edited whenever a name changes.</span><span class="ar">الصفوف التي تدرّسها وطلابها، تُدخل مرة واحدة وتُعدّل كلما تغيّر اسم.</span></p></div>
-<div class="comp"><h3><span class="en">Attendance</span><span class="ar">الحضور والغياب</span></h3><p><span class="en">Everyone is present by default: you mark only the absent and the late, then save. Day and period are taken from the timetable, so you do not type them.</span><span class="ar">الجميع حاضر افتراضيًا: تضع العلامة على الغائب والمتأخر فقط ثم تحفظ. اليوم والحصة يُؤخذان من الجدول فلا تكتبهما.</span></p></div>
-<div class="comp"><h3><span class="en">Assessment and marks</span><span class="ar">التقييم والدرجات</span></h3><p><span class="en">The assessment criteria for the subject, marks entered per class, and an export to Excel or PDF to carry the result into the school systems.</span><span class="ar">معايير التقييم للمادة، وإدخال الدرجات لكل صف، وتصديرها إلى Excel أو PDF لنقل النتيجة إلى أنظمة المدرسة.</span></p></div>
-<div class="comp"><h3><span class="en">Behaviour, groups and the draw</span><span class="ar">السلوك والمجموعات والقرعة</span></h3><p><span class="en">A behaviour note on the spot, an automatic or manual split of the class into groups, and a draw that does not repeat a student until everyone has had a turn.</span><span class="ar">ملاحظة سلوك في حينها، وتقسيم الصف إلى مجموعات تلقائيًا أو يدويًا، وقرعة لا تعيد الطالب حتى يأخذ كل الطلاب دورهم.</span></p></div>
-<div class="comp"><h3><span class="en">Reports</span><span class="ar">التقارير</span></h3><p><span class="en">Absence, marks and behaviour for one student or for the whole class, with the teacher and class named at the top, ready for print or PDF.</span><span class="ar">الغياب والدرجات والسلوك لطالب واحد أو للصف كاملًا، مع اسم المعلم والصف في الأعلى، جاهزًا للطباعة أو لملف PDF.</span></p></div>
-<div class="comp"><h3><span class="en">The teacher portal</span><span class="ar">بوابة المعلم</span></h3><p><span class="en">Shortcuts to the educational portal, the grades entry, Noor, Mawrid and Ejada, opened in a window over the app. The app never stores a login.</span><span class="ar">اختصارات إلى البوابة التعليمية وسجل الدرجات ونور وموارد وإجادة، تُفتح في نافذة فوق التطبيق، والتطبيق لا يحفظ أي بيانات دخول.</span></p></div>
-<div class="comp"><h3><span class="en">Made to fit the teacher</span><span class="ar">يُضبط على المعلم</span></h3><p><span class="en">Two colours you choose for the app, an optional lock when it opens, and a language switch between Arabic and English.</span><span class="ar">لونان تختارهما للتطبيق، وقفل اختياري عند الفتح، وتبديل اللغة بين العربية والإنجليزية.</span></p></div>
+<div class="comp" data-shot="timetable"><h3><span class="en">The current period and the timetable</span><span class="ar">الحصة الحالية والجدول</span></h3><p><span class="en">The app shows the period running now with its times, and keeps the daily and weekly timetable you entered, with ready templates for the winter, summer and Ramadan schedules.</span><span class="ar">يعرض التطبيق الحصة الجارية الآن وتوقيتها، ويحفظ جدولك اليومي والأسبوعي كما أدخلته، مع قوالب جاهزة للدوام الشتوي والصيفي ورمضان.</span></p></div>
+<div class="comp" data-shot="students"><h3><span class="en">Student lists</span><span class="ar">قوائم الطلاب</span></h3><p><span class="en">The classes you teach and their students, entered once and edited whenever a name changes.</span><span class="ar">الصفوف التي تدرّسها وطلابها، تُدخل مرة واحدة وتُعدّل كلما تغيّر اسم.</span></p></div>
+<div class="comp" data-shot="attendance"><h3><span class="en">Attendance</span><span class="ar">الحضور والغياب</span></h3><p><span class="en">Everyone is present by default: you mark only the absent and the late, then save. Day and period are taken from the timetable, so you do not type them.</span><span class="ar">الجميع حاضر افتراضيًا: تضع العلامة على الغائب والمتأخر فقط ثم تحفظ. اليوم والحصة يُؤخذان من الجدول فلا تكتبهما.</span></p></div>
+<div class="comp" data-shot="grades"><h3><span class="en">Assessment and marks</span><span class="ar">التقييم والدرجات</span></h3><p><span class="en">The assessment criteria for the subject, marks entered per class, and an export to Excel or PDF to carry the result into the school systems.</span><span class="ar">معايير التقييم للمادة، وإدخال الدرجات لكل صف، وتصديرها إلى Excel أو PDF لنقل النتيجة إلى أنظمة المدرسة.</span></p></div>
+<div class="comp" data-shot="behaviour"><h3><span class="en">Behaviour, groups and the draw</span><span class="ar">السلوك والمجموعات والقرعة</span></h3><p><span class="en">A behaviour note on the spot, an automatic or manual split of the class into groups, and a draw that does not repeat a student until everyone has had a turn.</span><span class="ar">ملاحظة سلوك في حينها، وتقسيم الصف إلى مجموعات تلقائيًا أو يدويًا، وقرعة لا تعيد الطالب حتى يأخذ كل الطلاب دورهم.</span></p></div>
+<div class="comp" data-shot="reports"><h3><span class="en">Reports</span><span class="ar">التقارير</span></h3><p><span class="en">Absence, marks and behaviour for one student or for the whole class, with the teacher and class named at the top, ready for print or PDF.</span><span class="ar">الغياب والدرجات والسلوك لطالب واحد أو للصف كاملًا، مع اسم المعلم والصف في الأعلى، جاهزًا للطباعة أو لملف PDF.</span></p></div>
+<div class="comp" data-shot="portal"><h3><span class="en">The teacher portal</span><span class="ar">بوابة المعلم</span></h3><p><span class="en">Shortcuts to the educational portal, the grades entry, Noor, Mawrid and Ejada, opened in a window over the app. The app never stores a login.</span><span class="ar">اختصارات إلى البوابة التعليمية وسجل الدرجات ونور وموارد وإجادة، تُفتح في نافذة فوق التطبيق، والتطبيق لا يحفظ أي بيانات دخول.</span></p></div>
+<div class="comp" data-shot="settings"><h3><span class="en">Made to fit the teacher</span><span class="ar">يُضبط على المعلم</span></h3><p><span class="en">Two colours you choose for the app, an optional lock when it opens, and a language switch between Arabic and English.</span><span class="ar">لونان تختارهما للتطبيق، وقفل اختياري عند الفتح، وتبديل اللغة بين العربية والإنجليزية.</span></p></div>
 </div></section>
 
 <section class="panel" id="download"><h2><span class="en">Download</span><span class="ar">التنزيل</span></h2>
@@ -67,6 +67,40 @@ main{padding:32px 0 52px}.intro{font-size:1.08rem;color:var(--muted);margin:0 0 
 /* رابط AppGallery: ضع الرابط بين علامتي التنصيص فقط. عند وضعه يتحول زر «قريبًا» إلى زر تنزيل يعمل. */
 /* AppGallery listing URL: paste it between the quotes. The disabled button then becomes a working download button. */
 window.JAHEZ_LILDAFTAR_APPGALLERY_URL = "";
+</script>
+<script>
+/* صور مكونات الدفتر: ضع رابط كل صورة بين علامتي التنصيص، وتظهر وحدها فوق بطاقتها.
+   Component screenshots: paste each image URL between the quotes and it appears above its card. */
+window.JAHEZ_LILDAFTAR_SHOTS = {
+  timetable:  "",
+  students:   "",
+  attendance: "",
+  grades:     "",
+  behaviour:  "",
+  reports:    "",
+  portal:     "",
+  settings:   ""
+};
+(function(){
+  var shots=window.JAHEZ_LILDAFTAR_SHOTS||{};
+  var cards=document.querySelectorAll(".comp[data-shot]");
+  for(var i=0;i<cards.length;i++){
+    var url=(shots[cards[i].getAttribute("data-shot")]||"").trim();
+    if(!url) continue;
+    var h=cards[i].querySelector("h3");
+    var a=document.createElement("a");
+    a.className="shot";
+    a.href=url;
+    a.target="_blank";
+    a.rel="noopener";
+    var img=document.createElement("img");
+    img.src=url;
+    img.alt=h?h.textContent.trim():"";
+    img.loading="lazy";
+    a.appendChild(img);
+    cards[i].insertBefore(a,cards[i].firstChild);
+  }
+})();
 </script>
 <script>(function(){
   var dl=(window.JAHEZ_LILDAFTAR_APPGALLERY_URL||"").trim();
