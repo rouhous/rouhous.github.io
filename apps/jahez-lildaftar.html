@@ -90,6 +90,7 @@ window.JAHEZ_LILDAFTAR_CAPTIONS = {
   var shots=window.JAHEZ_LILDAFTAR_SHOTS||{};
   var cards=document.querySelectorAll(".comp[data-shot]");
   for(var i=0;i<cards.length;i++){
+    if(cards[i].querySelector(".shot")) continue;
     var url=(shots[cards[i].getAttribute("data-shot")]||"").trim();
     if(!url) continue;
     var h=cards[i].querySelector("h3");
@@ -154,8 +155,6 @@ window.JAHEZ_LILDAFTAR_CAPTIONS = {
 })();</script>
 </body></html>
 
-    if(!url) continue;
-    var h=cards[i].querySelector("h3");
     var key=cards[i].getAttribute("data-shot");
     var cap=(window.JAHEZ_LILDAFTAR_CAPTIONS||{})[key];
     var img=document.createElement("img");
