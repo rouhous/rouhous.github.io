@@ -9,6 +9,11 @@
   try {
     var C = window.MX_VISITS;
     if (!C || !C.enabled || !C.key) return;
+    /* Crawlers and preview fetchers are not students: skip them entirely so the
+       dashboard counts people only. */
+    var UA = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|googlebot|bingbot|yandex|baidu|duckduck|ahrefs|semrush|mj12|dotbot|petalbot|applebot|facebookexternalhit|embedly|preview|headless|lighthouse|pagespeed|curl|wget|python-requests|python-urllib|go-http|java/|okhttp|axios|scrapy|phantom|selenium|puppeteer|playwright|pingdom|uptime/i.test(UA)) return;
+    if (navigator.webdriver) return;
     var pp = location.pathname;
     /* Never count the dashboard itself, nor the throwaway probe paths. */
     if (/\/analytics\.html$/.test(pp) || /\/(selftest|probe-js)$/.test(pp)) return;
