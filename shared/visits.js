@@ -15,9 +15,23 @@
     var LS = 'mx-vid';
     var vid;
     try { vid = localStorage.getItem(LS); } catch (e) {}
+    if (vid && !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(vid)) vid = null;
     if (!vid) {
-      vid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
-        : String(Date.now()) + '-' + Math.random().toString(36).slice(2);
+      /* public.visits.device is a uuid column, so the fallback must build a
+         real v4 string (8-4-4-4-12 hex, version 4, variant 8..b). */
+      if (window.crypto && crypto.randomUUID) {
+        vid = crypto.randomUUID();
+      } else {
+        var hex = '0123456789abcdef', u = '';
+        for (var i = 0; i < 36; i++) {
+          if (i === 8 || i === 13 || i === 18 || i === 23) { u += '-'; continue; }
+          if (i === 14) { u += '4'; continue; }
+          if (i === 19) { u += hex.charAt(8 + Math.floor(Math.random() * 4)); continue; }
+          u += hex.charAt(Math.floor(Math.random() * 16));
+        }
+        vid = u;
+      }
+      if (!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(vid)) vid = null;
       try { localStorage.setItem(LS, vid); } catch (e) {}
     }
     var q = new URLSearchParams(location.search);
