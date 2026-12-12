@@ -25,29 +25,26 @@ html[data-lang="ar"] .en{display:none!important}html[data-lang="en"] .ar{display
 @media(max-width:760px){#teachers .grid{grid-template-columns:1fr}.hero .wrap{grid-template-columns:1fr;gap:26px}.hero-image{justify-self:center;width:320px}.nav{padding:12px 0;align-items:flex-start;flex-wrap:wrap}.navlinks{order:3;width:100%;justify-content:space-between;gap:8px}.navlinks a{font-size:.82rem}.hero{padding:55px 0 62px}.hero h1{letter-spacing:-.7px}.grid{grid-template-columns:1fr}.split,.trustgrid{grid-template-columns:1fr}.section{padding:44px 0}.section-head{display:block}.section-head p{margin-top:8px}.card{min-height:0}}
 .card--link{position:relative;transition:border-color .18s,box-shadow .18s,transform .18s}.card--link:hover{border-color:var(--gold);box-shadow:0 10px 26px #102b461a;transform:translateY(-2px)}.card--link:focus-within{outline:3px solid var(--gold);outline-offset:3px}.card--link .card-cta::after{content:"";position:absolute;inset:0;border-radius:15px}
 
-/* identity card on the homepage */
-.idcard{display:flex;gap:22px;align-items:center;background:var(--white);
-  border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:18px;
-  padding:24px;box-shadow:0 10px 26px #102b4614;max-width:900px;margin:0 auto}
-.idphoto{flex:0 0 108px;width:108px;height:108px;border-radius:50%;overflow:hidden;
-  background:linear-gradient(140deg,var(--navy),var(--blue));border:4px solid var(--gold);
-  display:flex;align-items:center;justify-content:center;color:#f3d68a;
-  font:800 28px/1 Georgia,serif}
-.idphoto img{width:100%;height:100%;object-fit:cover;display:block}
-.idbody{min-width:0}
-.idkicker{display:inline-block;font-size:.78rem;font-weight:800;color:#a8802f;letter-spacing:.4px;margin-bottom:4px}
-.idname{margin:0 0 5px;font-size:clamp(1.25rem,2.4vw,1.55rem);color:var(--navy);line-height:1.35}
-.idrole{margin:0 0 12px;color:var(--muted);font-size:.95rem;line-height:1.7}
-.idrows{display:grid;gap:6px;margin:0}
-.idrows>div{display:flex;gap:10px;align-items:baseline}
-.idrows dt{flex:0 0 78px;font-size:.82rem;color:var(--muted)}
-.idrows dd{margin:0;font-size:.92rem;font-weight:700;color:var(--ink)}
-.idnote{margin:12px 0 0;padding-top:9px;border-top:1px solid var(--line);font-size:.78rem;line-height:1.6;color:var(--muted)}
+
+/* compact owner line inside the hero */
+.idmini{display:inline-flex;align-items:center;gap:10px;margin-top:22px;
+  padding:8px 12px;border:1px solid #ffffff33;border-radius:14px;background:#ffffff14;
+  max-width:100%}
+.idmini-photo{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;
+  border:2px solid var(--gold)}
+.idmini-body{min-width:0;text-align:start}
+.idmini-name{display:block;font-size:.88rem;line-height:1.35;color:#fff}
+.idmini-role{display:block;font-size:.76rem;line-height:1.4;color:#cfe0ee}
+.idmini-meta{display:block;font-size:.72rem;line-height:1.4;color:#b7cbdd}
 @media(max-width:760px){
-  .idcard{flex-direction:column;align-items:center;text-align:center;padding:20px;gap:14px}
-  .idphoto{flex:0 0 96px;width:96px;height:96px}
-  .idrows>div{justify-content:center;flex-wrap:wrap;gap:6px}
-  .idrows dt{flex:0 0 auto}
+  /* the compact owner line sits inside the hero without making it taller:
+     the hero's own padding gives back the height it takes */
+  .hero{padding:24px 0 26px}
+  .idmini{margin-top:6px;padding:6px 9px;gap:8px}
+  .idmini-photo{width:38px;height:38px}
+  .idmini-name{font-size:.80rem;line-height:1.3}
+  .idmini-role{font-size:.70rem;line-height:1.35}
+  .idmini-meta{font-size:.66rem;line-height:1.35}
 }
 </style>
 </head>
@@ -61,25 +58,18 @@ html[data-lang="ar"] .en{display:none!important}html[data-lang="en"] .ar{display
 <div class="eyebrow"><span class="en">Practical tools for every classroom</span><span class="ar">أدوات عملية لكل صف دراسي</span></div>
 <h1><span class="en">Practical tools for every teacher.</span><span class="ar">أدوات عملية لكل معلم.</span></h1>
 <p><span class="en">A growing collection of practical digital tools for teachers of every subject, alongside resources that support students learning English.</span><span class="ar">مجموعة متنامية من الأدوات الرقمية العملية للمعلمين في جميع المواد والتخصصات، إلى جانب موارد تساعد الطلاب على تعلّم اللغة الإنجليزية.</span></p>
-<div class="actions"><a class="btn primary" href="#students"><span class="en">Explore student tools</span><span class="ar">اكتشف أدوات الطلاب</span></a><a class="btn secondary" href="#teachers"><span class="en">Explore teacher tools</span><span class="ar">اكتشف أدوات المعلمين</span></a></div>
-</div><img class="hero-image" src="assets/oman-classroom.svg" alt="Omani teacher and students in a classroom."></div></header>
-<main>
-<section class="section" id="about-id"><div class="wrap">
-<div class="idcard">
-  <div class="idphoto"><img src="assets/houssem-rouatbi.jpg" alt="الأستاذ حسام لطفي الرواتبي" width="640" height="640" loading="lazy"></div>
-  <div class="idbody">
-    <span class="idkicker"><span class="en">About</span><span class="ar">من نحن</span></span>
-    <h2 class="idname">الأستاذ حسام لطفي الرواتبي</h2>
-    <p class="idrole"><span class="en">English teacher.</span><span class="ar">معلم لغة إنجليزية.</span></p>
-    <dl class="idrows">
-      <div><dt><span class="en">Subject</span><span class="ar">المادة</span></dt><dd><span class="en">English</span><span class="ar">لغة إنجليزية</span></dd></div>
-      <div><dt><span class="en">Since</span><span class="ar">منذ</span></dt><dd><span class="en">2013</span><span class="ar">٢٠١٣</span></dd></div>
-      <div><dt><span class="en">School</span><span class="ar">المدرسة</span></dt><dd><span class="en">Wadi Al Hawasina — Al Khabourah, North Al Batinah</span><span class="ar">وادي الحواسنة — الخابورة، شمال الباطنة</span></dd></div>
-    </dl>
-    <p class="idnote"><span class="en">All rights reserved — publishing, copying and downloading are allowed; presenting this site or its content as someone else&#39;s work is not.</span><span class="ar">جميع الحقوق محفوظة — النشر والنسخ والتنزيل مسموح، ويُمنع اعتماد الموقع أو محتواه باسم شخص آخر.</span></p>
+<div class="actions"><a class="btn primary" href="#students"><span class="en">Explore student tools</span><span class="ar">اكتشف أدوات الطلاب</span></a><a class="btn secondary" href="#teachers"><span class="en">Explore teacher tools</span><span class="ar">اكتشف أدوات المعلمين</span></a></div><div class="idmini">
+  <img class="idmini-photo" src="assets/houssem-rouatbi.jpg" alt="الأستاذ حسام لطفي الرواتبي" width="640" height="640">
+  <div class="idmini-body">
+    <b class="idmini-name" id="about-name">الأستاذ حسام لطفي الرواتبي</b>
+    <span class="idmini-role"><span class="en">English teacher</span><span class="ar">معلم لغة إنجليزية</span></span>
+    <span class="idmini-meta"><span class="en">Since 2013 · Wadi Al Hawasina, Al Khabourah</span><span class="ar">منذ ٢٠١٣ · وادي الحواسنة، الخابورة</span></span>
   </div>
 </div>
-</div></section>
+
+</div><img class="hero-image" src="assets/oman-classroom.svg" alt="Omani teacher and students in a classroom."></div></header>
+<main>
+
 <section class="section" id="students"><div class="wrap">
 <div class="section-head"><div><h2><span class="en">For students</span><span class="ar">للطلاب</span></h2><p><span class="en">Practise, revise and build skills with structured learning resources.</span><span class="ar">تدرّب وراجع وطوّر مهاراتك باستخدام موارد تعليمية منظمة.</span></p></div></div>
 <div class="grid">
