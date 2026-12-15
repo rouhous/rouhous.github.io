@@ -6,7 +6,7 @@
   if (location.hostname !== 'rouhous.github.io') return;
   const path = location.pathname;
   if (!/^\/My-Exams(?:\/|$)/i.test(path)) return;
-  const destination = 'https://rouhous.com' + path.replace(/^\/My-Exams(?=\/|$)/i, '/My-Exams') + location.search + location.hash;
+  const destination = 'https://myexams.rouhous.com' + path.replace(/^\/My-Exams/i, '') + location.search + location.hash;
   document.getElementById('destination').href = destination;
   location.replace(destination);
 })();
