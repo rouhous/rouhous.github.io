@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "om.school.notebookwidget",
+    "sha256_cert_fingerprints": ["90:C0:91:7A:D3:65:C2:BA:30:E2:AD:3E:21:20:F8:C3:B0:22:D4:27:49:F4:9E:87:CE:A3:B5:43:8D:72:43:FF"]
+  }
+}]
