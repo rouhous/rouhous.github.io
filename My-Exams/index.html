@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://myexams.rouhous.com/">
+<title>جاهز للاختبارات</title>
+<script>
+(function(){
+  var path=location.pathname.replace(/^\/My-Exams(?=\/|$)/i,'');
+  var destination='https://myexams.rouhous.com'+path+location.search+location.hash;
+  var meta=document.querySelector('meta[http-equiv="refresh"]');
+  if(meta) meta.setAttribute('content','0; url='+destination);
+  var link=document.getElementById('destination');
+  if(link) link.href=destination;
+  location.replace(destination);
+})();
+</script>
+</head>
+<body>
+<main style="max-width:420px;margin:15vh auto;padding:0 20px;text-align:center;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;line-height:1.9;color:#0f172a">
+<h1 style="font-size:18px;margin:0 0 12px">انتقلت هذه الصفحة إلى عنوانها الجديد</h1>
+<p style="margin:0 0 10px">إذا لم يتم التحويل تلقائيًا، اضغط الرابط:</p>
+<p style="margin:0"><a id="destination" href="https://myexams.rouhous.com/">جاهز للاختبارات — myexams.rouhous.com</a></p>
+</main>
+</body>
+</html>
