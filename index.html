@@ -70,6 +70,71 @@ html[data-lang="ar"] .en{display:none!important}html[data-lang="en"] .ar{display
 </div><img class="hero-image" src="assets/oman-classroom.svg" alt="Omani teacher and students in a classroom."></div></header>
 <main>
 
+<div class="wrap">
+<!-- ============================================================
+  شريط التحميل — promo strip to /downloads
+  Drop-in block for rouhous.com home pages.
+  Paste the whole block right after the hero/intro of the page,
+  inside the page width container (.wrap on both pages).
+
+  Live home page (index.html):  after  </header>  and before  <main>
+  New home page (home-preview.html):  after the </section> of
+  class="intro" and before  <nav class="chips" ...>
+
+  It is self-contained: every class is prefixed .rhdl- and its
+  colours are local variables, so it cannot clash with page CSS.
+  It carries its own English/Arabic switch, so it follows the
+  page language (html[data-lang]) without touching page CSS.
+  Delete the whole block to remove it.
+  ============================================================ -->
+<style>
+.rhdl{--rhdl-navy:#102b46;--rhdl-navy2:#1a4467;--rhdl-gold:#d3a343;--rhdl-cream:#f0cc80;
+  display:flex;flex-wrap:wrap;align-items:center;gap:9px 11px;margin:12px 0 0;padding:11px 12px;
+  border:1px solid #ffffff1f;border-radius:15px;color:#fff;text-decoration:none;
+  background:linear-gradient(135deg,var(--rhdl-navy),var(--rhdl-navy2));
+  box-shadow:0 6px 18px #102b461f;
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  transition:box-shadow .18s ease,border-color .18s ease}
+.rhdl:hover{border-color:var(--rhdl-gold);box-shadow:0 10px 26px #102b4633}
+.rhdl:focus-visible{outline:3px solid var(--rhdl-gold);outline-offset:3px}
+.rhdl-icons{display:flex;flex:none;align-items:center}
+.rhdl-icons img{width:34px;height:34px;border-radius:9px;object-fit:cover;flex:none;
+  border:2px solid #ffffffd9;background:#eef3f8;box-shadow:0 2px 6px #061b2e66}
+.rhdl-icons img+img{margin-inline-start:-9px}
+.rhdl-copy{flex:1 1 110px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.rhdl-copy b{display:block;font-size:.8rem;line-height:1.3;font-weight:800;color:#fff}
+.rhdl-copy small{display:block;font-size:.67rem;line-height:1.35;color:#c6d8e6}
+.rhdl-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  order:3;width:100%;padding:9px 14px;border-radius:999px;background:var(--rhdl-gold);
+  color:var(--rhdl-navy);font-size:.8rem;font-weight:800;line-height:1.2;white-space:nowrap}
+.rhdl .en,.rhdl .ar{display:inline}
+html[data-lang="ar"] .rhdl .en{display:none!important}
+html[data-lang="en"] .rhdl .ar{display:none!important}
+@media(min-width:600px){
+  .rhdl{margin-top:16px;padding:13px 16px;gap:14px}
+  .rhdl-icons img{width:42px;height:42px;border-radius:11px}
+  .rhdl-icons img+img{margin-inline-start:-11px}
+  .rhdl-copy b{font-size:.95rem}
+  .rhdl-copy small{font-size:.77rem}
+  .rhdl-btn{order:0;width:auto;padding:11px 20px;font-size:.88rem}
+}
+</style>
+<a class="rhdl" href="/downloads" aria-label="Download our Android apps">
+  <span class="rhdl-icons" aria-hidden="true">
+    <img src="/assets/app-jahez-exams.svg" alt="" width="42" height="42">
+    <img src="/assets/app-my-english-journey.svg" alt="" width="42" height="42">
+    <img src="/assets/app-jahez-lildaftar.svg" alt="" width="42" height="42">
+    <img src="/assets/oman-teacher.svg" alt="" width="42" height="42">
+  </span>
+  <span class="rhdl-copy">
+    <b><span class="ar">تطبيقات أندرويد مجانية</span><span class="en">Free Android apps</span></b>
+    <small><span class="ar">للطلاب والمعلمين · تحميل مباشر من موقعنا</span><span class="en">For students and teachers · direct download</span></small>
+  </span>
+  <span class="rhdl-btn"><span class="ar">تحميل التطبيقات ←</span><span class="en">Download the apps →</span></span>
+</a>
+<!-- ===================== end promo strip ===================== -->
+</div>
+
 <section class="section" id="students"><div class="wrap">
 <div class="section-head"><div><h2><span class="en">For students</span><span class="ar">للطلاب</span></h2><p><span class="en">Practise, revise and build skills with structured learning resources.</span><span class="ar">تدرّب وراجع وطوّر مهاراتك باستخدام موارد تعليمية منظمة.</span></p></div></div>
 <div class="grid">
