@@ -20,7 +20,7 @@ main{padding:32px 0 52px}.intro{font-size:1.08rem;color:var(--muted);margin:0 0 
 </head>
 <body>
 <div class="top"><div class="wrap nav"><a class="brand" href="/">أدوات المعلم</a><div class="navright"><a class="back" href="/"><span class="en">All tools</span><span class="ar">كل الأدوات</span></a><button class="lang" id="language" type="button" aria-label="Switch language">English</button></div></div></div>
-<header class="hero"><div class="wrap hero-grid"><div><div class="eyebrow"><span class="en">Teacher notebook for Android · Coming soon</span><span class="ar">دفتر المعلم على أندرويد · قريبًا</span></div><h1><span class="en">Jahez Lildaftar</span><span class="ar">جاهز للدَّفتر</span></h1><p><span class="en">A free notebook for the teacher's everyday work: the timetable, the student lists, attendance, grades, behaviour and reports in one app on the phone. No account, no registration, and no school to belong to.</span><span class="ar">دفتر مجاني لعمل المعلم اليومي: الجدول وقوائم الطلاب والحضور والدرجات والسلوك والتقارير في تطبيق واحد على الهاتف. بلا حساب ولا تسجيل، ودون ارتباط بمدرسة معينة.</span></p><div class="actions"><a class="btn primary" href="https://notebook.rouhous.com/addons/daftar/JahezLildaftar-latest.apk"><span class="en">Download the app</span><span class="ar">تحميل التطبيق</span></a><a class="btn secondary" href="/downloads.html"><span class="en">All downloads</span><span class="ar">كل التنزيلات</span></a></div><p class="app-meta" style="margin-top:14px;color:#cfe0ee;font-size:.9rem"><span class="en">Version 1.1.1 (18) · 7.2 MB · Android</span><span class="ar">الإصدار 1.1.1 (18) · 7.2 MB · أندرويد</span></p></div><img class="hero-image" src="/assets/app-jahez-lildaftar.svg" alt=""></div></header>
+<header class="hero"><div class="wrap hero-grid"><div><div class="eyebrow"><span class="en">Teacher notebook for Android</span><span class="ar">دفتر المعلم على أندرويد</span></div><h1><span class="en">Jahez Lildaftar</span><span class="ar">جاهز للدَّفتر</span></h1><p><span class="en">A free notebook for the teacher's everyday work: the timetable, the student lists, attendance, grades, behaviour and reports in one app on the phone. No account, no registration, and no school to belong to.</span><span class="ar">دفتر مجاني لعمل المعلم اليومي: الجدول وقوائم الطلاب والحضور والدرجات والسلوك والتقارير في تطبيق واحد على الهاتف. بلا حساب ولا تسجيل، ودون ارتباط بمدرسة معينة.</span></p><div class="actions"><a class="btn primary" href="https://notebook.rouhous.com/addons/daftar/JahezLildaftar-latest.apk"><span class="en">Download the app</span><span class="ar">تحميل التطبيق</span></a><a class="btn secondary" href="/downloads.html"><span class="en">All downloads</span><span class="ar">كل التنزيلات</span></a></div><p class="app-meta" style="margin-top:14px;color:#cfe0ee;font-size:.9rem"><span class="en">Version 1.1.1 (18) · 7.2 MB · Android</span><span class="ar">الإصدار 1.1.1 (18) · 7.2 MB · أندرويد</span></p></div><img class="hero-image" src="/assets/app-jahez-lildaftar.svg" alt=""></div></header>
 <main><div class="wrap">
 <p class="intro"><span class="en">Jahez Lildaftar is an Android app for one teacher's own work, built around the way a school day actually runs: a period starts, you take attendance, you write a mark, you note a behaviour, and at the end you need a report. Everything you enter stays on your phone, and the app works without a connection.</span><span class="ar">«جاهز للدَّفتر» تطبيق أندرويد لعمل المعلم نفسه، مبني على سير اليوم الدراسي كما يجري فعلًا: تبدأ الحصة، تسجّل الحضور، تكتب درجة، تدوّن ملاحظة سلوك، وفي النهاية تحتاج تقريرًا. كل ما تدخله يبقى على هاتفك، والتطبيق يعمل دون اتصال بالإنترنت.</span></p>
 
@@ -63,11 +63,6 @@ main{padding:32px 0 52px}.intro{font-size:1.08rem;color:var(--muted);margin:0 0 
 <div class="bottom-cta"><p><span class="en">Other teacher tools on the site are ready to use today.</span><span class="ar">أدوات المعلم الأخرى في الموقع جاهزة للاستخدام الآن.</span></p><a class="btn primary" href="/"><span class="en">All tools</span><span class="ar">كل الأدوات</span></a></div>
 </div></main>
 <footer class="footer"><div class="wrap"><a href="/"><span class="en">All tools</span><span class="ar">كل الأدوات</span></a></div></footer>
-<script>
-/* رابط AppGallery: ضع الرابط بين علامتي التنصيص فقط. عند وضعه يتحول زر «قريبًا» إلى زر تنزيل يعمل. */
-/* AppGallery listing URL: paste it between the quotes. The disabled button then becomes a working download button. */
-window.JAHEZ_LILDAFTAR_APPGALLERY_URL = "";
-</script>
 <script>
 /* صور مكونات الدفتر: ضع رابط كل صورة بين علامتي التنصيص، وتظهر وحدها فوق بطاقتها.
    Component screenshots: paste each image URL between the quotes and it appears above its card. */
@@ -120,9 +115,6 @@ window.JAHEZ_LILDAFTAR_CAPTIONS = {
 })();
 </script>
 <script>(function(){
-  var dl=(window.JAHEZ_LILDAFTAR_APPGALLERY_URL||"").trim();
-  var off=document.getElementById("download-disabled"),on=document.getElementById("download-live");
-  if(dl&&off&&on){off.hidden=true;off.setAttribute("aria-hidden","true");on.hidden=false;on.href=dl;on.rel="noopener";}
   var root=document.documentElement;
   var btn=document.getElementById("language");
   var valid=lang=>lang==="ar"||lang==="en";
