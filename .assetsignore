@@ -1,0 +1,3 @@
+# Cloudflare Pages refuses a single asset over 25 MiB.
+# The APKs under dl/ are served by GitHub Pages at rouhous.github.io/dl/.
+dl/
