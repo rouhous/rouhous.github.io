@@ -112,7 +112,23 @@ main{padding:32px 0 52px}.intro{font-size:1.08rem;color:var(--muted);margin:0 0 
 <p class="note"><span class="en">The files are served from our own site. If a link stops working, or you want the latest version of an app, come back to this page.</span><span class="ar">الملفات تُقدَّم من موقعنا. إذا توقف رابط عن العمل، أو أردت أحدث نسخة من تطبيق، فعُد إلى هذه الصفحة.</span></p></section>
 
 </div></main>
-<footer class="footer"><div class="wrap footrow"><div><strong>أدوات المعلم</strong><div class="small">© 2026 أدوات المعلم</div></div><div class="small"><a href="https://rouhous.com/about.html">About / من نحن</a><a href="https://rouhous.com/contact.html">Contact / تواصل</a><a href="https://rouhous.com/privacy.html">Privacy / الخصوصية</a></div></div></footer>
+<footer class="footer"><div class="wrap footrow"><div><strong>أدوات المعلم</strong><div class="small">© 2026 أدوات المعلم</div></div><div class="small"><a href="https://rouhous.com/about.html">About / من نحن</a><a href="https://rouhous.com/contact.html">Contact / تواصل</a><a href="https://rouhous.com/privacy.html">Privacy / الخصوصية</a></div></div><style>
+.social-follow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:16px 0 0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.social-follow .sf-label{font-size:.78rem;line-height:1.3;opacity:.82}
+.social-follow a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;border:1px solid currentColor;color:inherit;opacity:.82;text-decoration:none;transition:opacity .18s ease,transform .18s ease}
+.social-follow a:hover,.social-follow a:focus-visible{opacity:1;transform:translateY(-1px)}
+.social-follow a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.social-follow svg{width:17px;height:17px;display:block}
+.social-follow .en{display:none}
+html[data-lang="en"] .social-follow .en,html[data-l="en"] .social-follow .en{display:inline}
+html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{display:none}
+</style>
+<div class="social-follow">
+<span class="sf-label"><span class="ar">تابع جديدنا</span><span class="en">Follow our news</span></span>
+<a href="https://www.facebook.com/profile.php?id=61597851111714" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg></a>
+<a href="https://www.instagram.com/jahez.learning/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+</div>
+</footer>
 <script>(function(){
   const root=document.documentElement;
   const btn=document.getElementById("language");
