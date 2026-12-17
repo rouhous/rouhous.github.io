@@ -1,8 +1,8 @@
 {
-  "version": "2.9.29",
-  "url": "https://rouhous.github.io/dl/noor/Noor-Unified-2.9.29.xpi",
-  "sha256": "7cfea164e28d33d406f0fb4334e041a7ee781dfa4955800ecd3c6ccfc980adac",
+  "version": "2.9.38",
+  "url": "https://rouhous.github.io/dl/noor/Noor-Unified-2.9.38.xpi",
+  "sha256": "8fb76cd120ed3d2c55eeaf42c99d8a9a9173e06f977fca4908b422da4e2f861f",
   "min_browser": "0.3.0",
   "published_at": "2026-12-17",
-  "notes": "الإصدار الأول من قناة تحديث الإضافة."
+  "notes": "2.9.38 — النسخة الموقّعة الحالية."
 }
