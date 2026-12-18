@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="جاهز للتعليم: أدوات رقمية عملية للمعلمين في جميع المواد والتخصصات، تشمل رحلتي مع الإنجليزية، جاهز لِنُور، جاهز للدَّفتر، وجاهز للاختبارات.">
 <meta name="theme-color" content="#102b46">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/jahez-lilta3leem-logo-180.png">
 <title>جاهز للتعليم | أدوات رقمية للمعلمين في جميع المواد</title>
 <link rel="canonical" href="https://rouhous.com/">
 <meta name="robots" content="noindex,nofollow">
@@ -28,7 +30,8 @@ html[data-lang="en"] .card h3,html[data-lang="en"] .idmini b{text-align:left}
 /* top bar */
 .topbar{background:var(--navy);color:#fff}
 .topbar .row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px}
-.brand{font-weight:800;font-size:.95rem;letter-spacing:.2px}
+.brand{font-weight:800;font-size:.95rem;letter-spacing:.2px;display:inline-flex;align-items:center;gap:8px}
+.brandmark{width:36px;height:36px;border-radius:50%;flex:none;display:block;background:#102b46}
 .lang{border:1px solid #ffffff59;background:transparent;color:#fff;font:inherit;font-size:.78rem;font-weight:700;border-radius:20px;padding:5px 13px;cursor:pointer}
 
 /* intro card: never more than half a phone screen */
@@ -114,12 +117,32 @@ html[data-lang="en"] .card h3,html[data-lang="en"] .idmini b{text-align:left}
   .footer .small{font-size:.78rem}
   .footer nav{font-size:.82rem}
 }
+
+/* home intro text block */
+.introtext{margin-top:2px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 2px 8px #102b4609}
+.introtext p{margin:0 0 10px;font-size:.85rem;line-height:1.85;color:var(--ink)}
+.introtext p:last-child{margin-bottom:0}
+.artlink{display:block;margin-top:12px;text-align:center;border-radius:9px;background:#eef3f7;color:#1c5279;font-size:.78rem;font-weight:800;padding:9px 10px;line-height:1.5}
+/* article page */
+.post{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 6px;box-shadow:0 2px 8px #102b4609}
+.post .byline{margin:0 0 6px;font-size:.72rem;line-height:1.7;color:var(--muted)}
+.post h2{margin:18px 0 8px;font-size:1rem;line-height:1.4;color:var(--navy)}
+.post p{margin:0 0 12px;font-size:.88rem;line-height:1.95;color:var(--ink)}
+@media(min-width:600px){
+  .introtext{padding:18px 20px}
+  .introtext p{font-size:.95rem;line-height:1.9}
+  .artlink{font-size:.88rem}
+  .post{padding:26px 30px 12px}
+  .post .byline{font-size:.8rem}
+  .post h2{font-size:1.12rem;margin-top:24px}
+  .post p{font-size:.98rem;line-height:2}
+}
 </style>
 </head>
 <body>
 
 <div class="topbar"><div class="wrap row">
-  <a class="brand" href="https://rouhous.com/">جاهز للتعليم</a>
+  <a class="brand" href="https://rouhous.com/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="36" height="36">جاهز للتعليم</a>
   <button class="lang" id="language" type="button" aria-label="Switch language">العربية</button>
 </div></div>
 
@@ -205,63 +228,48 @@ html[data-lang="en"] .rhdl .ar{display:none!important}
 <!-- ===================== end promo strip ===================== -->
 
   <nav class="chips" aria-label="روابط سريعة">
-    <a href="#students"><span class="en">Students</span><span class="ar">الطلاب</span></a>
-    <a href="#teachers"><span class="en">Teachers</span><span class="ar">المعلمون</span></a>
+    <a href="/students.html"><span class="en">Students</span><span class="ar">الطلاب</span></a>
+    <a href="/teachers.html"><span class="en">Teachers</span><span class="ar">المعلمون</span></a>
     <a href="/downloads.html"><span class="en">Downloads</span><span class="ar">تحميل التطبيقات</span></a>
     <a href="/about.html"><span class="en">About</span><span class="ar">من نحن</span></a>
   </nav>
 
-  <div class="sections">
-  <section class="section" id="students">
+  <section class="section" id="about-jahez">
     <div class="section-head">
-      <h2><span class="en">For students</span><span class="ar">للطلاب</span></h2>
-      <p><span class="en">Practise, revise and build skills.</span><span class="ar">تدرّب وراجع وطوّر مهاراتك.</span></p>
+      <h2><span class="en">What is Jahez for Education?</span><span class="ar">ما هو «جاهز للتعليم»؟</span></h2>
+    </div>
+    <div class="introtext">
+      <p><span class="en">Jahez for Education is an Omani education project that gathers digital tools built from inside the classroom: apps a student uses to practise and revise, and tools that take repetitive work off the teacher so there is more time for teaching.</span><span class="ar">«جاهز للتعليم» مشروع تعليمي عُماني يجمع أدوات رقمية صُنعت من داخل الصف: تطبيقات يتدرّب بها الطالب ويراجع، وأدوات تختصر على المعلم العمل المتكرر وتترك له وقتًا أكبر للتدريس.</span></p>
+      <p><span class="en">It started from a real need: students who need plenty of practice and quick feedback, and teachers who need time. So every tool here is built around one clear task, works on a phone, and can be used in class or at home.</span><span class="ar">بدأت الفكرة من حاجة واقعية: طلاب يحتاجون تدريبًا كثيرًا وتغذية راجعة سريعة، ومعلمون يحتاجون وقتًا. لذلك تُبنى كل أداة هنا حول مهمة واحدة واضحة، وتعمل على الهاتف، وتُستخدم في الصف أو في البيت.</span></p>
+      <p><span class="en">The site is for students, teachers and parents in Oman, and every app on it is free to start.</span><span class="ar">الموقع موجّه للطلاب والمعلمين وأولياء الأمور في سلطنة عُمان، وكل تطبيق فيه مجاني للبداية.</span></p>
+      <a class="artlink" href="/article-education-development.html"><span class="en">Read: why development in education and teaching aids matter →</span><span class="ar">اقرأ المقال: أهمية التطوير في التعليم والوسائل التعليمية ←</span></a>
+    </div>
+  </section>
+
+  <section class="section" id="start">
+    <div class="section-head">
+      <h2><span class="en">Where do you want to start?</span><span class="ar">من وين تبدأ؟</span></h2>
+      <p><span class="en">Each one has its own page and its own tools.</span><span class="ar">كل فئة لها صفحتها و أدواتها.</span></p>
     </div>
     <div class="cards">
       <article class="card">
         <img src="assets/app-jahez-exams.svg" alt="" loading="lazy" width="640" height="360">
         <div class="body">
-          <h3>جاهز للاختبارات</h3>
-          <p><span class="en">Interactive English exam practice with instant feedback.</span><span class="ar">تدريب تفاعلي على اختبارات الإنجليزية، مع تغذية راجعة فورية.</span></p>
-          <a class="more" href="/apps/jahez-exams.html" aria-label="جاهز للاختبارات: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
+          <h3><span class="en">Students</span><span class="ar">الطلاب</span></h3>
+          <p><span class="en">Practice, revision and English learning with جاهز للاختبارات and رحلتي مع الإنجليزية.</span><span class="ar">تدريب و مراجعة و تعلّم الإنجليزية مع «جاهز للاختبارات» و «رحلتي مع الإنجليزية».</span></p>
+          <a class="more" href="/students.html" aria-label="صفحة الطالب"><span class="en">Student page →</span><span class="ar">صفحة الطالب ←</span></a>
         </div>
       </article>
-      <article class="card">
-        <img src="assets/app-my-english-journey.svg" alt="" loading="lazy" width="640" height="360">
-        <div class="body">
-          <h3>رحلتي مع الإنجليزية</h3>
-          <p><span class="en">A structured course with vocabulary, practice, games and progress rewards.</span><span class="ar">دورة منظمة: مفردات وتدريب وألعاب ومكافآت تقدّم.</span></p>
-          <a class="more" href="/apps/my-english-journey.html" aria-label="رحلتي مع الإنجليزية: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section" id="teachers">
-    <div class="section-head">
-      <h2><span class="en">For teachers</span><span class="ar">للمعلمين</span></h2>
-      <p><span class="en">Less repetitive work, more time for learners.</span><span class="ar">أعمال متكررة أقل، ووقت أكبر للطلاب.</span></p>
-    </div>
-    <div class="cards">
       <article class="card">
         <img src="assets/app-jahez-linoor.svg" alt="" loading="lazy" width="640" height="360">
         <div class="body">
-          <h3>جاهز لِنُور</h3>
-          <p><span class="en">An assistant for plans, activities and assessments, reviewed by you before sending.</span><span class="ar">مساعد لإعداد الخطط والأنشطة والتقييمات قبل إرسالها.</span></p>
-          <a class="more" href="/apps/jahez-linoor.html" aria-label="جاهز لِنُور: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/app-jahez-lildaftar.svg" alt="" loading="lazy" width="640" height="360">
-        <div class="body">
-          <h3>جاهز للدَّفتر</h3>
-          <p><span class="en">A practical digital notebook for everyday school tasks.</span><span class="ar">دفتر رقمي عملي لمهامك المدرسية اليومية.</span></p>
-          <a class="more" href="/apps/jahez-lildaftar.html" aria-label="جاهز للدَّفتر: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
+          <h3><span class="en">Teachers</span><span class="ar">المعلمون</span></h3>
+          <p><span class="en">جاهز لِنور, جاهز للدَّفتر and the teacher portals in one place.</span><span class="ar">جاهز لِنور، جاهز للدَّفتر، و بوابات المعلم في مكان واحد.</span></p>
+          <a class="more" href="/teachers.html" aria-label="صفحة المعلم"><span class="en">Teacher page →</span><span class="ar">صفحة المعلم ←</span></a>
         </div>
       </article>
     </div>
   </section>
-  </div>
 
   <section class="mini">
     <a href="https://rouhous.com/School-Teacher-Notebook-App/">
@@ -298,6 +306,7 @@ html[data-lang="en"] .social-follow .en,html[data-l="en"] .social-follow .en{dis
 html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{display:none}
 </style>
 <div class="social-follow">
+<a href="https://www.youtube.com/@jahezleltaalim" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15.2V8.8l5.2 3.2z"/></svg></a>
 <span class="sf-label"><span class="ar">تابع جديدنا</span><span class="en">Follow our news</span></span>
 <a href="https://www.facebook.com/profile.php?id=61597851111714" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg></a>
 <a href="https://www.instagram.com/jahez.learning/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/></svg></a>

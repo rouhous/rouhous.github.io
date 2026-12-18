@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="صفحة الطالب في جاهز للتعليم: جاهز للاختبارات و رحلتي مع الإنجليزية، للتدريب والمراجعة وتعلّم اللغة الإنجليزية.">
+<meta name="theme-color" content="#102b46">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/jahez-lilta3leem-logo-180.png">
+<title>للطلاب | جاهز للتعليم</title>
+<link rel="canonical" href="https://rouhous.com/students.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="للطلاب | جاهز للتعليم">
+<meta property="og:description" content="أدوات الطالب في جاهز للتعليم: جاهز للاختبارات و رحلتي مع الإنجليزية.">
+<meta property="og:url" content="https://rouhous.com/students.html">
+<style>
+:root{--navy:#102b46;--navy2:#1a4467;--gold:#d3a343;--ink:#172b3d;--muted:#5d6f81;--paper:#f4f7fa;--line:#e2e8ef}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 14px}
+html[data-lang="ar"] .en{display:none!important}
+html[data-lang="en"] .ar{display:none!important}
+html[data-lang="en"] .card h3,html[data-lang="en"] .idmini b{text-align:left}
+
+/* top bar */
+.topbar{background:var(--navy);color:#fff}
+.topbar .row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px}
+.brand{font-weight:800;font-size:.95rem;letter-spacing:.2px;display:inline-flex;align-items:center;gap:8px}
+.brandmark{width:36px;height:36px;border-radius:50%;flex:none;display:block;background:#102b46}
+.lang{border:1px solid #ffffff59;background:transparent;color:#fff;font:inherit;font-size:.78rem;font-weight:700;border-radius:20px;padding:5px 13px;cursor:pointer}
+
+/* intro card: never more than half a phone screen */
+.intro{margin:12px 0 0;border-radius:16px;padding:15px 16px 14px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:grid;gap:9px;overflow:hidden}
+.intro .eyebrow{margin:0;font-size:.62rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#f0cc80}
+.intro h1{margin:0;font-size:1.3rem;line-height:1.25;letter-spacing:-.2px}
+.intro .lead{margin:0;font-size:.82rem;line-height:1.5;color:#dbe7f0}
+.idmini{display:flex;align-items:center;gap:8px;margin:1px 0 0;padding-top:9px;border-top:1px solid #ffffff26}
+.idmini img{width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);flex:none}
+.idmini b{display:block;font-size:.75rem;line-height:1.3;font-weight:700}
+.idmini small{display:block;font-size:.66rem;line-height:1.35;color:#bfd3e3}
+.intro-art{display:none}
+
+/* quick links */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:11px 0 1px}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 10px;font-size:.72rem;font-weight:700;color:#245476}
+
+/* sections and the two-up card grid */
+.section{margin-top:18px}
+.section-head{margin:0 0 9px}
+.section-head h2{margin:0;font-size:.98rem;color:var(--navy)}
+.section-head p{margin:2px 0 0;font-size:.72rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:7px;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
+.card:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
+.card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:#eef3f7}
+.card .body{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.card h3{margin:0;font-size:.85rem;line-height:1.3;color:var(--navy)}
+.card p{margin:0;font-size:.69rem;line-height:1.45;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.more{margin-top:auto;display:block;text-align:center;border-radius:9px;background:#eef3f7;color:#1c5279;font-size:.74rem;font-weight:800;padding:7px 8px}
+.more::after{content:"";position:absolute;inset:0;border-radius:14px}
+.card:hover .more,.card:focus-within .more{background:var(--navy);color:#fff}
+
+/* two small side cards */
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:9px}
+.mini a{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.mini b{display:block;font-size:.79rem;line-height:1.35;color:var(--navy);margin-bottom:2px}
+.mini span{font-size:.67rem;line-height:1.4;color:var(--muted)}
+
+/* footer */
+.footer{margin-top:22px;background:var(--navy);color:#dce7f0;padding:16px 0 18px}
+.footer .row{display:flex;flex-direction:column;gap:7px}
+.footer b{font-size:.85rem}
+.footer .small{font-size:.67rem;color:#b9c9d7}
+.footer nav{display:flex;flex-wrap:wrap;gap:12px;font-size:.75rem}
+.footer nav a{color:#fff}
+
+@media(min-width:760px){
+  body{font-size:16px}
+  .wrap{padding:0 24px}
+  .topbar .row{min-height:62px}
+  .brand{font-size:1.1rem}
+  .lang{font-size:.85rem;padding:7px 16px}
+  .intro{grid-template-columns:minmax(0,1fr) 280px;align-items:center;gap:28px;padding:26px 28px;margin-top:18px;border-radius:20px}
+  .intro-art{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 12px 28px #061b2e55}
+  .intro .eyebrow{font-size:.72rem}
+  .intro h1{font-size:2rem;letter-spacing:-.6px}
+  .intro .lead{font-size:.95rem;max-width:58ch}
+  .idmini{margin-top:6px;padding-top:12px}
+  .idmini img{width:42px;height:42px}
+  .idmini b{font-size:.86rem}
+  .idmini small{font-size:.76rem}
+  .chips{margin:0;padding:16px 0 0;flex-wrap:wrap;gap:8px}
+  .chips a{font-size:.82rem;padding:7px 14px}
+  .sections{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
+  .section{margin-top:0}
+  .section-head{margin-bottom:12px}
+  .section-head h2{font-size:1.1rem}
+  .section-head p{font-size:.82rem}
+  .cards{gap:14px}
+  .card{padding:10px;border-radius:16px}
+  .card h3{font-size:.95rem}
+  .card p{font-size:.78rem}
+  .more{padding:8px 12px;font-size:.78rem}
+  .mini{margin-top:16px;gap:16px}
+  .mini a{padding:16px 18px;border-radius:16px}
+  .mini b{font-size:.95rem}
+  .mini span{font-size:.82rem}
+  .footer{margin-top:32px;padding:22px 0}
+  .footer .row{flex-direction:row;align-items:center;justify-content:space-between}
+  .footer b{font-size:.95rem}
+  .footer .small{font-size:.78rem}
+  .footer nav{font-size:.82rem}
+}
+
+/* home intro text block */
+.introtext{margin-top:2px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 2px 8px #102b4609}
+.introtext p{margin:0 0 10px;font-size:.85rem;line-height:1.85;color:var(--ink)}
+.introtext p:last-child{margin-bottom:0}
+.artlink{display:block;margin-top:12px;text-align:center;border-radius:9px;background:#eef3f7;color:#1c5279;font-size:.78rem;font-weight:800;padding:9px 10px;line-height:1.5}
+/* article page */
+.post{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 6px;box-shadow:0 2px 8px #102b4609}
+.post .byline{margin:0 0 6px;font-size:.72rem;line-height:1.7;color:var(--muted)}
+.post h2{margin:18px 0 8px;font-size:1rem;line-height:1.4;color:var(--navy)}
+.post p{margin:0 0 12px;font-size:.88rem;line-height:1.95;color:var(--ink)}
+@media(min-width:600px){
+  .introtext{padding:18px 20px}
+  .introtext p{font-size:.95rem;line-height:1.9}
+  .artlink{font-size:.88rem}
+  .post{padding:26px 30px 12px}
+  .post .byline{font-size:.8rem}
+  .post h2{font-size:1.12rem;margin-top:24px}
+  .post p{font-size:.98rem;line-height:2}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap row">
+  <a class="brand" href="https://rouhous.com/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="36" height="36">جاهز للتعليم</a>
+  <button class="lang" id="language" type="button" aria-label="Switch language">العربية</button>
+</div></div>
+
+<main class="wrap">
+
+  <section class="intro">
+    <div class="intro-copy">
+      <p class="eyebrow"><span class="en">جاهز للتعليم · Students</span><span class="ar">جاهز للتعليم · الطلاب</span></p>
+      <h1><span class="en">For students.</span><span class="ar">للطلاب.</span></h1>
+      <p class="lead"><span class="en">Practice, revision and English learning, free to start.</span><span class="ar">تدريب و مراجعة و تعلّم الإنجليزية، مجانًا للبداية.</span></p>
+    </div>
+    <img class="intro-art" src="assets/oman-classroom.svg" alt="طلاب في صف دراسي" width="320" height="213">
+  </section>
+
+  <nav class="chips" aria-label="روابط سريعة">
+    <a href="/"><span class="en">Home</span><span class="ar">الرئيسية</span></a>
+    <a href="/downloads.html"><span class="en">Downloads</span><span class="ar">تحميل التطبيقات</span></a>
+    <a href="/about.html"><span class="en">About</span><span class="ar">من نحن</span></a>
+  </nav>
+
+  <section class="section" id="tools">
+    <div class="section-head">
+      <h2><span class="en">Student tools</span><span class="ar">أدوات الطالب</span></h2>
+      <p><span class="en">Two apps, both free to start.</span><span class="ar">تطبيقان، مجانيان للبداية.</span></p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img src="assets/app-jahez-exams.svg" alt="" loading="lazy" width="640" height="360">
+        <div class="body">
+          <h3>جاهز للاختبارات</h3>
+          <p><span class="en">Interactive English exam practice with instant feedback.</span><span class="ar">تدريب تفاعلي على اختبارات الإنجليزية، مع تغذية راجعة فورية.</span></p>
+          <a class="more" href="/apps/jahez-exams.html" aria-label="جاهز للاختبارات: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/app-my-english-journey.svg" alt="" loading="lazy" width="640" height="360">
+        <div class="body">
+          <h3>رحلتي مع الإنجليزية</h3>
+          <p><span class="en">A structured course with vocabulary, practice, games and progress rewards.</span><span class="ar">دورة منظمة: مفردات وتدريب وألعاب ومكافآت تقدّم.</span></p>
+          <a class="more" href="/apps/my-english-journey.html" aria-label="رحلتي مع الإنجليزية: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
+        </div>
+      </article>
+    
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer"><div class="wrap row">
+  <div>
+    <b>جاهز للتعليم</b>
+    <div class="small">© 2026 جاهز للتعليم · جميع الحقوق محفوظة</div>
+  </div>
+  <nav>
+    <a href="/about.html">About / من نحن</a>
+    <a href="/contact.html">Contact / تواصل</a>
+    <a href="/privacy.html">Privacy / الخصوصية</a>
+  </nav>
+</div><style>
+.social-follow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:16px 0 0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.social-follow .sf-label{font-size:.78rem;line-height:1.3;opacity:.82}
+.social-follow a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;border:1px solid currentColor;color:inherit;opacity:.82;text-decoration:none;transition:opacity .18s ease,transform .18s ease}
+.social-follow a:hover,.social-follow a:focus-visible{opacity:1;transform:translateY(-1px)}
+.social-follow a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.social-follow svg{width:17px;height:17px;display:block}
+.social-follow .en{display:none}
+html[data-lang="en"] .social-follow .en,html[data-l="en"] .social-follow .en{display:inline}
+html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{display:none}
+</style>
+<div class="social-follow">
+<a href="https://www.youtube.com/@jahezleltaalim" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15.2V8.8l5.2 3.2z"/></svg></a>
+<span class="sf-label"><span class="ar">تابع جديدنا</span><span class="en">Follow our news</span></span>
+<a href="https://www.facebook.com/profile.php?id=61597851111714" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg></a>
+<a href="https://www.instagram.com/jahez.learning/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+</div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("language");
+  var key="rouhous-sample-language";
+  function valid(l){return l==="ar"||l==="en";}
+  function read(){try{return localStorage.getItem(key);}catch(e){return null;}}
+  function write(l){try{localStorage.setItem(key,l);}catch(e){}}
+  function setLang(l,updateUrl){
+    if(!valid(l)) l="en";
+    root.dataset.lang=l; root.lang=l; root.dir=(l==="ar")?"rtl":"ltr";
+    if(btn) btn.textContent=(l==="ar")?"English":"العربية";
+    write(l);
+    if(updateUrl){
+      var u=new URL(location.href);
+      u.searchParams.set("lang",l);
+      history.replaceState(null,"",u.pathname+u.search+u.hash);
+    }
+  }
+  var params=new URLSearchParams(location.search), fromUrl=params.get("lang");
+  var initial=valid(fromUrl)?fromUrl:(valid(read())?read():(valid(root.dataset.lang)?root.dataset.lang:"en"));
+  setLang(initial,false);
+  if(!valid(fromUrl)){
+    var u2=new URL(location.href);
+    u2.searchParams.set("lang",initial);
+    history.replaceState(null,"",u2.pathname+u2.search+u2.hash);
+  }
+  if(btn) btn.addEventListener("click",function(){ setLang(root.dataset.lang==="ar"?"en":"ar",true); });
+})();
+</script>
+<script>window.MX_VISITS={url:'https://xboracsbzikojobumcke.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhib3JhY3Niemlrb2pvYnVtY2tlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM5NDA3MjAsImV4cCI6MjEwOTUxNjcyMH0.75KssvQblAX-1eOjmlSjkRM42Gn7oysGccLfUp8-qik',enabled:true,table:'visits'};</script>
+<script src="/shared/visits.js" defer></script>
+<script src="shared/site-identity.js" defer></script>
+</body></html>
