@@ -1,4 +1,4 @@
-# v2: thumbnail first, capped PDF fallback
+# v3: thumbnail first, then render page 1 for big books
 name: library-covers
 on:
   workflow_dispatch:
