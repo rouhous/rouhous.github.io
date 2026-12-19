@@ -90,6 +90,19 @@ html[data-lang="en"] .ar{display:none!important}
 .crumbs span.sep{opacity:.45}
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid.grouped{display:block}
+.sgroup{margin:0 0 18px}
+.sgroup:last-child{margin-bottom:4px}
+.shead{display:flex;align-items:center;gap:8px;margin:0 0 9px}
+.shead .sicon{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;flex:none;box-shadow:0 2px 6px #102b4626}
+.shead .sicon svg{width:17px;height:17px;display:block}
+.shead b{font-size:.9rem;color:var(--navy)}
+.shead small{font-size:.72rem;color:var(--muted)}
+.srow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:600px){
+  .srow{grid-template-columns:repeat(3,minmax(0,250px));gap:12px;justify-content:start}
+  .srow.four{grid-template-columns:repeat(4,minmax(0,205px))}
+}
 .lcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
 .lcard:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
 .lcover{position:relative;display:block;background:#0d2438;aspect-ratio:3/4;overflow:hidden}
@@ -418,15 +431,13 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
 
   function itemsOf(sec){return bySection[sec]||[];}
   function atLeaf(){
-    if(state.sec==="books") return state.grade!=null && state.subj!=null;
-    if(state.sec==="guides") return state.subj!=null;
+    if(state.sec==="books") return state.grade!=null;
     return true;
   }
   function match(it){
     if(it.s!==state.sec) return false;
     if(it.s!=="assess" && it.p!==state.part) return false;
-    if(state.grade!=null && it.g!==state.grade) return false;
-    if(state.subj && it.subj!==state.subj) return false;
+    if(state.sec==="books" && state.grade!=null && it.g!==state.grade) return false;
     return true;
   }
   function countWhere(fn){return itemsOf(state.sec).filter(fn).length;}
@@ -487,8 +498,10 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     return row;
   }
 
-  function navUnit(sec){
-    return sec==="books"?t("كتاب","books"):(sec==="guides"?t("دليل","guides"):t("وثيقة","documents"));
+  function navUnit(sec,n){
+    if(sec==="books") return t("كتاب", n===1?"book":"books");
+    if(sec==="guides") return t("دليل", n===1?"guide":"guides");
+    return t("وثيقة", n===1?"document":"documents");
   }
   function poolOf(sec,part){
     return itemsOf(sec).filter(function(it){return sec==="assess"||it.p===part;});
@@ -544,43 +557,64 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       })));
       return;
     }
-    if((sec==="books" && state.grade!=null && state.subj==null) || (sec==="guides" && state.subj==null)){
-      var src=sec==="books"?pool.filter(function(it){return it.g===state.grade;}):pool;
-      var counts={}; src.forEach(function(it){counts[it.subj]=(counts[it.subj]||0)+1;});
-      var keys=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a];});
-      filtersEl.appendChild(navGrid(keys.map(function(k){
-        var sj=SUBJ[k]||SUBJ.general;
-        return navCard(subjLabel(k), counts[k]+" "+navUnit(sec), sj, sj.icon, function(){ state.subj=k; render(); });
-      })));
-    }
+  }
+
+  function groupBy(list){
+    var order=[], map={};
+    list.forEach(function(it){
+      var k=it.subj||"general";
+      if(!map[k]){ map[k]=[]; order.push(k); }
+      map[k].push(it);
+    });
+    order.sort(function(a,b){ return subjLabel(a)<subjLabel(b)?-1:1; });
+    return order.map(function(k){ return {key:k, items:map[k]}; });
+  }
+  function subjectGroup(g){
+    var sj=SUBJ[g.key]||SUBJ.general;
+    var box=el("section","sgroup");
+    var head=el("div","shead");
+    var ic=el("span","sicon");
+    ic.style.background="linear-gradient(135deg,"+sj.c1+","+sj.c2+")";
+    ic.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[sj.icon]||ICONS.doc)+'</svg>';
+    head.appendChild(ic);
+    head.appendChild(el("b",null,subjLabel(g.key)));
+    head.appendChild(el("small",null,g.items.length+" "+navUnit(state.sec,g.items.length)));
+    box.appendChild(head);
+    var row=el("div","srow"+(g.items.length===4?" four":""));
+    g.items.forEach(function(it){ row.appendChild(card(it)); });
+    box.appendChild(row);
+    return box;
   }
 
   function renderGrid(){
     gridEl.innerHTML=""; stateEl.innerHTML="";
-    var list=[];
-    if(atLeaf()){
-      list=items.filter(match);
-      list.sort(function(a,b){
+    gridEl.className="grid";
+    var list=items.filter(match);
+    var grouped=(state.sec==="books" && state.grade!=null) || state.sec==="guides";
+    list.sort(function(a,b){
+      if(state.sec==="assess"){
         if((a.p||0)!==(b.p||0)) return (a.p||0)-(b.p||0);
-        if(state.sec==="guides"||state.sec==="assess"){
-          if(a.subj!==b.subj) return subjLabel(a.subj)<subjLabel(b.subj)?-1:1;
-          if((a.g||0)!==(b.g||0)) return (a.g||0)-(b.g||0);
-        } else {
-          if(a.g!==b.g) return (a.g||0)-(b.g||0);
-          if(a.subj!==b.subj) return subjLabel(a.subj)<subjLabel(b.subj)?-1:1;
-        }
+        if(a.subj!==b.subj) return subjLabel(a.subj)<subjLabel(b.subj)?-1:1;
+        if((a.g||0)!==(b.g||0)) return (a.g||0)-(b.g||0);
         return (a.t||"")<(b.t||"")?-1:1;
-      });
-      if(!list.length){
-        var box=el("div","state");
-        box.appendChild(el("b",null,t("ما فماش ملفات هنا توّا","Nothing here yet")));
-        box.appendChild(document.createTextNode(t("هذا القسم لسّا ما وصلتوش ملفات.","This part has no files yet.")));
-        stateEl.appendChild(box);
-      } else {
-        var frag=document.createDocumentFragment();
-        list.forEach(function(it){frag.appendChild(card(it));});
-        gridEl.appendChild(frag);
       }
+      if((a.g||0)!==(b.g||0)) return (a.g||0)-(b.g||0);
+      return (a.t||"")<(b.t||"")?-1:1;
+    });
+    if(!list.length){
+      var box=el("div","state");
+      box.appendChild(el("b",null,t("ما فماش ملفات هنا توّا","Nothing here yet")));
+      box.appendChild(document.createTextNode(t("هذا القسم لسّا ما وصلتوش ملفات.","This part has no files yet.")));
+      stateEl.appendChild(box);
+    } else if(grouped){
+      gridEl.className="grid grouped";
+      var frag=document.createDocumentFragment();
+      groupBy(list).forEach(function(g){ frag.appendChild(subjectGroup(g)); });
+      gridEl.appendChild(frag);
+    } else {
+      var frag2=document.createDocumentFragment();
+      list.forEach(function(it){frag2.appendChild(card(it));});
+      gridEl.appendChild(frag2);
     }
     rheadEl.innerHTML="";
     var crumbs=el("div","crumbs");
@@ -590,22 +624,24 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       else b.addEventListener("click",onClick);
       crumbs.appendChild(b);
     }
-    var rootLast=(state.sec==="assess")||(state.grade==null&&state.subj==null);
-    crumb(t(AR[state.sec],EN[state.sec]),function(){ state.grade=null; state.subj=null; render(); }, rootLast);
-    if(!rootLast){
-      crumbs.appendChild(el("span","sep","\u203A"));
-      crumb(partLabel(state.part),function(){ state.grade=null; state.subj=null; render(); }, state.grade==null&&state.subj==null);
-    }
-    if(state.sec==="books" && state.grade!=null){
-      crumbs.appendChild(el("span","sep","\u203A"));
-      crumb(gradeLabel(state.grade),function(){ state.subj=null; render(); }, state.subj==null);
-    }
-    if(state.subj){
-      crumbs.appendChild(el("span","sep","\u203A"));
-      crumb(subjLabel(state.subj),function(){}, true);
+    function sep(){ crumbs.appendChild(el("span","sep","\u203A")); }
+    if(state.sec==="assess"){
+      crumb(t(AR.assess,EN.assess),null,true);
+    } else if(state.sec==="guides"){
+      crumb(t(AR.guides,EN.guides),null,true);
+      sep();
+      crumb(partLabel(state.part),null,true);
+    } else {
+      crumb(t(AR.books,EN.books),function(){ state.grade=null; render(); },state.grade==null);
+      if(state.grade!=null){
+        sep();
+        crumb(partLabel(state.part),function(){ state.grade=null; render(); },false);
+        sep();
+        crumb(gradeLabel(state.grade),null,true);
+      }
     }
     rheadEl.appendChild(crumbs);
-    if(atLeaf()){ rcountEl.style.display=""; rcountEl.textContent=list.length+" "+navUnit(state.sec); }
+    if(atLeaf()){ rcountEl.style.display=""; rcountEl.textContent=list.length+" "+navUnit(state.sec,list.length); }
     else { rcountEl.style.display="none"; rcountEl.textContent=""; }
   }
 

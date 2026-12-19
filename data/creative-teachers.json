@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "updated": "2026-12-19",
+  "note": "بطاقات صفحة «معلمون مبدعون» /creative-teachers.html. الحقول: name و name_en (الاسم)، subject و subject_en (المادة)، school و school_en (المدرسة)، bio و bio_en (سطرين عن العمل)، photo (مسار داخل الموقع يبدي بـ/ أو رابط كامل)، links[{label,label_en,url}]، contact{email,whatsapp,url}. ترتيب البطاقات = ترتيب هذي القائمة. ما تزيدش معلم قبل موافقته.",
+  "teachers": []
+}
