@@ -1,3 +1,4 @@
+# v2: thumbnail first, capped PDF fallback
 name: library-covers
 on:
   workflow_dispatch:
