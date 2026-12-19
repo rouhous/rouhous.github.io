@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="معلمون مبدعون: بطاقات لمعلمين لهم أعمال و صفحات و مواقع، في مكان واحد. لكل بطاقة اسم المعلم و مادته و مدرسته و روابط أعماله و وسيلة تواصل.">
+<meta name="theme-color" content="#102b46">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/jahez-lilta3leem-logo-180.png">
+<title>معلمون مبدعون | جاهز للتعليم</title>
+<link rel="canonical" href="https://rouhous.com/creative-teachers.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="معلمون مبدعون | جاهز للتعليم">
+<meta property="og:description" content="بطاقات لمعلمين لهم أعمال تستحق أن تُعرف: صفحة، قناة، ملف، أو فكرة طبّقوها في صفّهم.">
+<meta property="og:url" content="https://rouhous.com/creative-teachers.html">
+<style>
+:root{--navy:#102b46;--navy2:#1a4467;--gold:#d3a343;--ink:#172b3d;--muted:#5d6f81;--paper:#f4f7fa;--line:#e2e8ef}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 14px}
+html[data-lang="ar"] .en{display:none!important}
+html[data-lang="en"] .ar{display:none!important}
+html[data-lang="en"] .tcard h3{text-align:left}
+
+/* top bar */
+.topbar{background:var(--navy);color:#fff}
+.topbar .row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px}
+.brand{font-weight:800;font-size:.95rem;letter-spacing:.2px;display:inline-flex;align-items:center;gap:8px}
+.brandmark{width:36px;height:36px;border-radius:50%;flex:none;display:block;background:#102b46}
+.lang{border:1px solid #ffffff59;background:transparent;color:#fff;font:inherit;font-size:.78rem;font-weight:700;border-radius:20px;padding:5px 13px;cursor:pointer}
+
+/* intro card: never more than half a phone screen */
+.intro{margin:12px 0 0;border-radius:16px;padding:15px 16px 14px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:grid;gap:9px;overflow:hidden}
+.intro .eyebrow{margin:0;font-size:.62rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#f0cc80}
+.intro h1{margin:0;font-size:1.3rem;line-height:1.25;letter-spacing:-.2px}
+.intro .lead{margin:0;font-size:.82rem;line-height:1.55;color:#dbe7f0}
+.intro-art{display:none}
+
+/* quick links */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:11px 0 1px}
+.chips a{flex:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 10px;font-size:.72rem;font-weight:700;color:#245476}
+
+/* section head */
+.section{margin-top:18px}
+.section-head{margin:0 0 9px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.section-head h2{margin:0;font-size:.98rem;color:var(--navy)}
+.section-head p{margin:2px 0 0;font-size:.72rem;color:var(--muted)}
+.count{white-space:nowrap;font-size:.7rem;font-weight:800;color:#245476;background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 10px;flex:none}
+
+/* teacher cards */
+.tgrid{display:grid;grid-template-columns:1fr;gap:10px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:9px;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
+.tcard:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
+.thead{display:flex;align-items:center;gap:10px;min-width:0}
+.tavatar{width:48px;height:48px;border-radius:50%;flex:none;border:2px solid var(--gold);background:#eef3f7;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:var(--navy);overflow:hidden}
+.tavatar img{width:100%;height:100%;object-fit:cover}
+.tcard h3{margin:0;font-size:.9rem;line-height:1.35;color:var(--navy)}
+.tmeta{margin:2px 0 0;font-size:.7rem;line-height:1.4;color:var(--muted)}
+.tbio{margin:0;font-size:.8rem;line-height:1.65;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tlinks{display:flex;flex-wrap:wrap;gap:6px}
+.tlinks a{display:inline-flex;align-items:center;gap:4px;background:#eef3f7;color:#1c5279;border-radius:20px;padding:4px 10px;font-size:.7rem;font-weight:700;max-width:100%}
+.tlinks a:hover{background:#e2ebf3}
+.tlinks svg{width:11px;height:11px;flex:none}
+.tfoot{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding-top:2px}
+.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:1 1 auto;background:var(--navy);color:#fff;border-radius:9px;font-size:.75rem;font-weight:800;padding:8px 12px;text-align:center}
+.tbtn:hover{background:var(--navy2)}
+.tbtn.ghost{background:#eef3f7;color:#1c5279}
+.tbtn svg{width:13px;height:13px;flex:none}
+
+/* states: loading, empty, error */
+.state{margin-top:10px}
+.state .panel{background:#fff;border:1px dashed #cdd9e4;border-radius:14px;padding:18px 16px;text-align:center;display:grid;gap:8px;justify-items:center;max-width:720px;margin-inline:auto}
+.state .panel .eicon{width:46px;height:46px;border-radius:50%;background:#eef3f7;color:#245476;display:grid;place-items:center}
+.state .panel .eicon svg{width:22px;height:22px}
+.state .panel b{font-size:.92rem;color:var(--navy)}
+.state .panel p{margin:0;font-size:.78rem;line-height:1.7;color:var(--muted);max-width:52ch}
+.state .panel .btn{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;border-radius:9px;font-size:.78rem;font-weight:800;padding:8px 14px;margin-top:2px}
+.state .panel .btn:hover{background:var(--navy2)}
+.state .panel .btn svg{width:13px;height:13px}
+.state .note{margin:8px 0 0;font-size:.72rem;color:var(--muted);text-align:center}
+.loading{font-size:.75rem;color:var(--muted);padding:4px 2px}
+
+/* join section */
+.join{margin-top:18px}
+.join .panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 16px;box-shadow:0 2px 8px #102b4609;display:grid;gap:8px}
+.join h2{margin:0;font-size:.95rem;color:var(--navy)}
+.join p{margin:0;font-size:.8rem;line-height:1.75;color:var(--ink);max-width:82ch}
+.join .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--gold);color:#3a2a06;border-radius:9px;font-size:.8rem;font-weight:800;padding:9px 14px;justify-self:start}
+.join .btn:hover{background:#c99a39}
+html[dir="rtl"] .join .btn svg{transform:scaleX(-1)}
+.join .btn svg{width:14px;height:14px}
+.join .small{font-size:.72rem;color:var(--muted)}
+.join .small a{font-weight:800;color:#245476;text-decoration:underline}
+
+/* footer */
+.footer{margin-top:22px;background:var(--navy);color:#dce7f0;padding:16px 0 18px}
+.footer .row{display:flex;flex-direction:column;gap:7px}
+.footer b{font-size:.85rem}
+.footer .small{font-size:.67rem;color:#b9c9d7}
+.footer nav{display:flex;flex-wrap:wrap;gap:12px;font-size:.75rem}
+.footer nav a{color:#fff}
+
+@media(min-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 24px}
+  .topbar .row{min-height:62px}
+  .brand{font-size:1.1rem}
+  .lang{font-size:.85rem;padding:7px 16px}
+  .intro{grid-template-columns:minmax(0,1fr) 240px;align-items:center;gap:24px;padding:22px 26px;margin-top:18px;border-radius:20px}
+  .intro-art{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 12px 28px #061b2e55}
+  .intro .eyebrow{font-size:.72rem}
+  .intro h1{font-size:1.9rem;letter-spacing:-.6px}
+  .intro .lead{font-size:.95rem;max-width:58ch}
+  .chips{padding:16px 0 0;gap:8px}
+  .chips a{font-size:.82rem;padding:7px 14px}
+  .section{margin-top:26px}
+  .section-head h2{font-size:1.1rem}
+  .section-head p{font-size:.82rem}
+  .tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .tcard{padding:14px;border-radius:16px;gap:10px}
+  .tavatar{width:56px;height:56px;font-size:1.05rem}
+  .tcard h3{font-size:1rem}
+  .tmeta{font-size:.78rem}
+  .tbio{font-size:.85rem}
+  .tlinks a{font-size:.76rem;padding:5px 12px}
+  .tbtn{font-size:.8rem;padding:9px 14px}
+  .join .panel{padding:22px 24px;gap:10px}
+  .join h2{font-size:1.1rem}
+  .join p{font-size:.9rem}
+  .join .btn{font-size:.85rem;padding:10px 18px}
+  .join .small{font-size:.78rem}
+  .state .panel{padding:26px 22px}
+  .state .panel b{font-size:1rem}
+  .state .panel p{font-size:.85rem}
+  .footer{margin-top:32px;padding:22px 0}
+  .footer .row{flex-direction:row;align-items:center;justify-content:space-between}
+  .footer b{font-size:.95rem}
+  .footer .small{font-size:.78rem}
+  .footer nav{font-size:.82rem}
+}
+@media(min-width:960px){
+  .tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap row">
+  <a class="brand" href="https://rouhous.com/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="36" height="36">جاهز للتعليم</a>
+  <button class="lang" id="language" type="button" aria-label="Switch language">العربية</button>
+</div></div>
+
+<main class="wrap">
+
+  <section class="intro">
+    <div class="intro-copy">
+      <p class="eyebrow"><span class="en">جاهز للتعليم · Creative teachers</span><span class="ar">جاهز للتعليم · معلمون مبدعون</span></p>
+      <h1><span class="en">Creative teachers.</span><span class="ar">معلمون مبدعون.</span></h1>
+      <p class="lead"><span class="en">Teachers whose work deserves to be seen: a page, a channel, a file, or an idea they put to work in their classroom.</span><span class="ar">معلمون لهم أعمال تستحق أن تُعرف: صفحة، قناة، ملف، أو فكرة طبّقوها في صفّهم.</span></p>
+    </div>
+    <img class="intro-art" src="assets/oman-classroom.svg" alt="صف دراسي" width="320" height="213">
+  </section>
+
+  <nav class="chips" aria-label="روابط سريعة">
+    <a href="/"><span class="en">Home</span><span class="ar">الرئيسية</span></a>
+    <a href="/teachers.html"><span class="en">Teachers</span><span class="ar">للمعلمين</span></a>
+    <a href="/downloads.html"><span class="en">Downloads</span><span class="ar">تحميل التطبيقات</span></a>
+    <a href="/about.html"><span class="en">About</span><span class="ar">من نحن</span></a>
+  </nav>
+
+  <section class="section" id="cards">
+    <div class="section-head">
+      <div>
+        <h2><span class="en">Teacher cards</span><span class="ar">بطاقات المعلمين</span></h2>
+        <p><span class="en">Each card: the name, the subject and school, one line about the teacher, and links to their work.</span><span class="ar">كل بطاقة: الاسم، المادة و المدرسة، سطر عن صاحبها، و روابط لأعماله.</span></p>
+      </div>
+      <span class="count" id="tcount" hidden></span>
+    </div>
+
+    <div class="loading" id="tloading"><span class="en">Loading the cards…</span><span class="ar">نجيب البطاقات…</span></div>
+
+    <div class="tgrid" id="tgrid"></div>
+
+    <div class="state" id="tstate" hidden>
+      <div class="panel" id="tstate-panel"></div>
+      <p class="note" id="tstate-note" hidden></p>
+    </div>
+  </section>
+
+  <section class="section join" id="join">
+    <div class="panel">
+      <h2><span class="en">Are you a creative teacher?</span><span class="ar">هل أنت معلم مبدع؟</span></h2>
+      <p><span class="en">Send the name, the subject, the school, two lines about the work, and the links (a site, a page, a channel, or a file). We read it, then publish the card. Adding a card is free.</span><span class="ar">أرسل الاسم، المادة، المدرسة، سطرين عن العمل، و الروابط (موقع، صفحة، قناة، أو ملف). نقرأها و من بعد ننشر البطاقة. الإضافة مجانية.</span></p>
+      <a class="btn" id="join-btn" href="mailto:rouhous@gmail.com">
+        <span class="en">Send your details</span><span class="ar">أرسل بياناتك</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+      </a>
+      <p class="small"><span class="en">Or write to </span><span class="ar">أو راسلنا على </span><a href="mailto:rouhous@gmail.com">rouhous@gmail.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer"><div class="wrap row">
+  <div>
+    <b>جاهز للتعليم</b>
+    <div class="small">© 2026 جاهز للتعليم · جميع الحقوق محفوظة</div>
+  </div>
+  <nav>
+    <a href="/about.html">About / من نحن</a>
+    <a href="/contact.html">Contact / تواصل</a>
+    <a href="/privacy.html">Privacy / الخصوصية</a>
+  </nav>
+</div><style>
+.social-follow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:16px 0 0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.social-follow .sf-label{font-size:.78rem;line-height:1.3;opacity:.82}
+.social-follow a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;border:1px solid currentColor;color:inherit;opacity:.82;text-decoration:none;transition:opacity .18s ease,transform .18s ease}
+.social-follow a:hover,.social-follow a:focus-visible{opacity:1;transform:translateY(-1px)}
+.social-follow a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.social-follow svg{width:17px;height:17px;display:block}
+.social-follow .en{display:none}
+html[data-lang="en"] .social-follow .en,html[data-l="en"] .social-follow .en{display:inline}
+html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{display:none}
+</style>
+<div class="social-follow">
+<a href="https://www.youtube.com/@jahezleltaalim" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15.2V8.8l5.2 3.2z"/></svg></a>
+<span class="sf-label"><span class="ar">تابع جديدنا</span><span class="en">Follow our news</span></span>
+<a href="https://www.facebook.com/profile.php?id=61597851111714" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg></a>
+<a href="https://www.instagram.com/jahez.learning/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+</div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("language");
+  var key="rouhous-sample-language";
+  function valid(l){return l==="ar"||l==="en";}
+  function read(){try{return localStorage.getItem(key);}catch(e){return null;}}
+  function write(l){try{localStorage.setItem(key,l);}catch(e){}}
+  function setLang(l,updateUrl){
+    if(!valid(l)) l="en";
+    root.dataset.lang=l; root.lang=l; root.dir=(l==="ar")?"rtl":"ltr";
+    if(btn) btn.textContent=(l==="ar")?"English":"العربية";
+    write(l);
+    if(updateUrl){
+      var u=new URL(location.href);
+      u.searchParams.set("lang",l);
+      history.replaceState(null,"",u.pathname+u.search+u.hash);
+    }
+  }
+  var params=new URLSearchParams(location.search), fromUrl=params.get("lang");
+  var initial=valid(fromUrl)?fromUrl:(valid(read())?read():(valid(root.dataset.lang)?root.dataset.lang:"en"));
+  setLang(initial,false);
+  if(!valid(fromUrl)){
+    var u2=new URL(location.href);
+    u2.searchParams.set("lang",initial);
+    history.replaceState(null,"",u2.pathname+u2.search+u2.hash);
+  }
+  if(btn) btn.addEventListener("click",function(){ setLang(root.dataset.lang==="ar"?"en":"ar",true); });
+})();
+</script>
+<script>
+/* Teacher cards: everything on the page comes from data/creative-teachers.json.
+   To add a teacher, add an object to "teachers" in that file. No HTML change. */
+(function(){
+  var DATA_URL="data/creative-teachers.json";
+  var grid=document.getElementById("tgrid");
+  var loading=document.getElementById("tloading");
+  var stateBox=document.getElementById("tstate");
+  var panel=document.getElementById("tstate-panel");
+  var note=document.getElementById("tstate-note");
+  var count=document.getElementById("tcount");
+  var joinBtn=document.getElementById("join-btn");
+  var EMAIL="rouhous@gmail.com";
+  var FIELDS=["الاسم:","المادة:","المدرسة:","نبذة قصيرة (سطرين):","الروابط (موقع، صفحة، قناة، أو ملف أعمال):","وسيلة التواصل التي تريد ظهورها:"];
+  var FIELDS_EN=["Name:","Subject:","School:","Short line about your work:","Links (site, page, channel, or portfolio file):","Contact you want shown:"];
+
+  /* the "add your card" mail, with the fields already written */
+  function paintJoin(){
+    var ar=document.documentElement.dataset.lang!=="en";
+    var subject=ar?"طلب إضافة بطاقة معلم — معلمون مبدعون":"Card request — Creative teachers";
+    var body=(ar?FIELDS:FIELDS_EN).join("\n");
+    if(joinBtn) joinBtn.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  }
+  paintJoin();
+  var langBtn=document.getElementById("language");
+  if(langBtn) langBtn.addEventListener("click",function(){ setTimeout(paintJoin,0); });
+
+  function el(tag,cls,text){var n=document.createElement(tag); if(cls)n.className=cls; if(text!=null)n.textContent=text; return n;}
+  function dual(tag,cls,ar,en){
+    var n=el(tag,cls), a=el("span","ar",ar||en||""), e=el("span","en",en||ar||"");
+    n.appendChild(a); n.appendChild(e); return n;
+  }
+  function isLink(u){return /^https?:\/\//i.test(u)||/^\//.test(u)||/^[a-z0-9._\-\/]+\.(html|pdf|jpg|jpeg|png|webp)$/i.test(u);}
+  function safeUrl(u){
+    if(!u) return "";
+    if(/^https?:\/\//i.test(u)) return u;
+    if(/^\//.test(u)) return u;
+    if(/^mailto:/i.test(u)||/^tel:/i.test(u)) return u;
+    return "/"+String(u).replace(/^\.?\//,"");
+  }
+  function initials(name){
+    var parts=String(name||"").trim().split(/\s+/).filter(Boolean);
+    if(!parts.length) return "؟";
+    if(parts.length===1) return parts[0].slice(0,2);
+    return parts[0].charAt(0)+parts[1].charAt(0);
+  }
+  var ICON_LINK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+  var ICON_MAIL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>';
+  var ICON_WA='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.6.8c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.1s.9 2.5 1 2.7c.1.2 1.7 2.7 4.2 3.7 1.5.6 2.1.7 2.9.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.2z"/></svg>';
+  var ICON_CARD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10.5" r="2.2"/><path d="M5.5 17c.6-1.7 1.9-2.6 3.5-2.6s2.9.9 3.5 2.6"/><path d="M15 9.5h3.5M15 13h3.5"/></svg>';
+  var ICON_ALERT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16h.01"/></svg>';
+  var ICON_ADD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+
+  function svg(host,markup){ host.innerHTML=markup; return host; }
+
+  function card(t){
+    var art=el("article","tcard");
+    var head=el("div","thead");
+    var av=el("div","tavatar");
+    if(t.photo){
+      var im=document.createElement("img");
+      im.src=safeUrl(t.photo); im.alt=""; im.loading="lazy";
+      im.onerror=function(){ av.textContent=initials(t.name||t.name_en); };
+      av.appendChild(im);
+    } else {
+      av.textContent=initials(t.name||t.name_en);
+    }
+    av.setAttribute("aria-hidden","true");
+    head.appendChild(av);
+
+    var who=el("div");
+    who.style.minWidth="0";
+    who.appendChild(dual("h3",null,t.name,t.name_en));
+    var bits=[];
+    if(t.subject||t.subject_en) bits.push(dual("span",null,t.subject,t.subject_en).outerHTML);
+    if(t.school||t.school_en) bits.push(dual("span",null,t.school,t.school_en).outerHTML);
+    var meta=el("p","tmeta");
+    meta.innerHTML=bits.join(" · ");
+    who.appendChild(meta);
+    head.appendChild(who);
+    art.appendChild(head);
+
+    if(t.bio||t.bio_en) art.appendChild(dual("p","tbio",t.bio,t.bio_en));
+
+    var links=(t.links||[]).filter(function(l){return l&&l.url;});
+    if(links.length){
+      var row=el("div","tlinks");
+      links.forEach(function(l){
+        var a=document.createElement("a");
+        a.href=safeUrl(l.url);
+        var external=/^https?:\/\//i.test(l.url);
+        if(external){a.target="_blank"; a.rel="noopener noreferrer";}
+        a.appendChild(dual("span",null,l.label||"رابط",l.label_en||l.label||"Link"));
+        if(external) a.insertAdjacentHTML("beforeend",ICON_LINK);
+        row.appendChild(a);
+      });
+      art.appendChild(row);
+    }
+
+    var foot=el("div","tfoot");
+    var c=t.contact||{};
+    if(c.whatsapp){
+      var wa=document.createElement("a");
+      wa.className="tbtn"; wa.href="https://wa.me/"+String(c.whatsapp).replace(/[^0-9]/g,"");
+      wa.target="_blank"; wa.rel="noopener noreferrer";
+      wa.appendChild(dual("span",null,"واتساب","WhatsApp"));
+      wa.insertAdjacentHTML("beforeend",ICON_WA);
+      foot.appendChild(wa);
+    }
+    if(c.email){
+      var em=document.createElement("a");
+      em.className="tbtn"+(c.whatsapp?" ghost":"");
+      em.href="mailto:"+c.email;
+      em.appendChild(dual("span",null,"تواصل","Contact"));
+      em.insertAdjacentHTML("beforeend",ICON_MAIL);
+      foot.appendChild(em);
+    }
+    if(c.url){
+      var cu=document.createElement("a");
+      cu.className="tbtn"+(c.whatsapp||c.email?" ghost":"");
+      cu.href=safeUrl(c.url); cu.target="_blank"; cu.rel="noopener noreferrer";
+      cu.appendChild(dual("span",null,"صفحة التواصل","Contact page"));
+      cu.insertAdjacentHTML("beforeend",ICON_LINK);
+      foot.appendChild(cu);
+    }
+    if(foot.childNodes.length) art.appendChild(foot);
+    return art;
+  }
+
+  function showEmpty(){
+    panel.textContent="";
+    var ic=svg(el("span","eicon"),ICON_CARD);
+    panel.appendChild(ic);
+    panel.appendChild(dual("b",null,"أول البطاقات في الطريق","The first cards are on their way"));
+    panel.appendChild(dual("p",null,
+      "الصفحة جاهزة، و لسّا ما أضفنا أسماء. إذا تعرف معلمًا له عمل يستحق أن يُعرف، أو كنت أنت صاحب العمل، أرسل بياناته و ننشر البطاقة بعد المراجعة.",
+      "The page is ready, and no names have been added yet. If you know a teacher whose work deserves to be seen, or that teacher is you, send the details and we publish the card after a quick review."));
+    var b=document.createElement("a");
+    b.className="btn"; b.href="#join";
+    b.appendChild(dual("span",null,"أضف بطاقتك","Add your card"));
+    b.insertAdjacentHTML("beforeend",ICON_ADD);
+    panel.appendChild(b);
+    stateBox.hidden=false;
+  }
+
+  function showError(){
+    panel.textContent="";
+    panel.appendChild(svg(el("span","eicon"),ICON_ALERT));
+    panel.appendChild(dual("b",null,"ما قدرناش نجيب البطاقات","We couldn't load the cards"));
+    panel.appendChild(dual("p",null,
+      "يمكن المشكلة في الاتصال. عاود تحديث الصفحة، و إذا بقيت، راسلنا و نرسل لك القائمة.",
+      "This may be a connection problem. Reload the page, and if it stays like this, write to us and we'll send the list."));
+    var b=document.createElement("a");
+    b.className="btn"; b.href="mailto:"+EMAIL;
+    b.appendChild(dual("span",null,"راسلنا","Write to us"));
+    b.insertAdjacentHTML("beforeend",ICON_MAIL);
+    panel.appendChild(b);
+    stateBox.hidden=false;
+    note.hidden=false;
+    note.textContent="";
+    note.appendChild(dual("span",null,"أو راجع صفحة التواصل","or see the contact page"));
+  }
+
+  function arCount(n){
+    if(n===1) return "بطاقة واحدة";
+    if(n===2) return "بطاقتان";
+    if(n>=3&&n<=10) return n+" بطاقات";
+    return n+" بطاقة";
+  }
+  function render(list){
+    grid.textContent="";
+    if(!list.length){ showEmpty(); return; }
+    var frag=document.createDocumentFragment();
+    list.forEach(function(t){ if(t&&(t.name||t.name_en)) frag.appendChild(card(t)); });
+    grid.appendChild(frag);
+    count.hidden=false;
+    count.textContent="";
+    count.appendChild(dual("span",null,arCount(list.length),list.length+(list.length===1?" card":" cards")));
+  }
+
+  fetch(DATA_URL,{cache:"no-store"})
+    .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+    .then(function(data){
+      var list=(data&&Array.isArray(data.teachers))?data.teachers:[];
+      loading.hidden=true;
+      render(list);
+    })
+    .catch(function(){
+      loading.hidden=true;
+      showError();
+    });
+})();
+</script>
+<script>window.MX_VISITS={url:'https://xboracsbzikojobumcke.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhib3JhY3Niemlrb2pvYnVtY2tlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM5NDA3MjAsImV4cCI6MjEwOTUxNjcyMH0.75KssvQblAX-1eOjmlSjkRM42Gn7oysGccLfUp8-qik',enabled:true,table:'visits'};</script>
+<script src="/shared/visits.js" defer></script>
+<script src="shared/site-identity.js" defer></script>
+</body></html>
