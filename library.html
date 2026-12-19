@@ -71,6 +71,23 @@ html[data-lang="en"] .ar{display:none!important}
 .rline h2{margin:0;font-size:.95rem;color:var(--navy)}
 .rline .rcount{font-size:.7rem;font-weight:800;color:#245476;background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 10px;white-space:nowrap}
 
+/* browse cards */
+.terms{display:flex;gap:8px;margin:0 0 10px}
+.term{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font:inherit;font-size:.78rem;font-weight:800;color:#245476;cursor:pointer}
+.term[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.navgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media(min-width:640px){.navgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ncard{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;text-align:start;font:inherit;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
+.ncard:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
+.nicon{width:34px;height:34px;border-radius:10px;flex:none;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#2a6ea8,#102b46)}
+.nicon svg{width:20px;height:20px}
+.ntext{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ntext b{font-size:.8rem;color:var(--navy);line-height:1.3}
+.ntext small{font-size:.64rem;color:var(--muted)}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.74rem;font-weight:800;color:var(--navy)}
+.crumbs button{background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 10px;font:inherit;font-size:.72rem;font-weight:800;color:#245476;cursor:pointer}
+.crumbs button:hover{border-color:var(--gold)}
+.crumbs span.sep{opacity:.45}
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .lcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
@@ -364,7 +381,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       im.onerror=function(){ cover.classList.remove("hasimg"); this.remove(); };
       cover.appendChild(im);
     }
-    cover.appendChild(el("span","ltag",partLabel(item.p)));
+    if(item.s!=="assess") cover.appendChild(el("span","ltag",partLabel(item.p)));
     var open=el("span","lopen"); open.textContent=t("افتح","Open"); cover.appendChild(open);
     var coverLabel = item.s==="assess"
       ? (item.rng ? t("الصفوف "+String.fromCharCode(0x2066)+item.rng+String.fromCharCode(0x2069),"Grades "+item.rng) : t("عام","General"))
@@ -400,11 +417,16 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
   }
 
   function itemsOf(sec){return bySection[sec]||[];}
-  function match(it,except){
+  function atLeaf(){
+    if(state.sec==="books") return state.grade!=null && state.subj!=null;
+    if(state.sec==="guides") return state.subj!=null;
+    return true;
+  }
+  function match(it){
     if(it.s!==state.sec) return false;
-    if(except!=="part" && it.p!==state.part) return false;
-    if(except!=="grade" && state.grade!=null && it.g!==state.grade) return false;
-    if(except!=="subj" && state.subj && it.subj!==state.subj) return false;
+    if(it.s!=="assess" && it.p!==state.part) return false;
+    if(state.grade!=null && it.g!==state.grade) return false;
+    if(state.subj && it.subj!==state.subj) return false;
     return true;
   }
   function countWhere(fn){return itemsOf(state.sec).filter(fn).length;}
@@ -465,76 +487,126 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     return row;
   }
 
-  function renderFilters(){
+  function navUnit(sec){
+    return sec==="books"?t("كتاب","books"):(sec==="guides"?t("دليل","guides"):t("وثيقة","documents"));
+  }
+  function poolOf(sec,part){
+    return itemsOf(sec).filter(function(it){return sec==="assess"||it.p===part;});
+  }
+  function navCard(label,sub,color,icon,onClick){
+    var b=el("button","ncard"); b.type="button";
+    var ic=el("span","nicon");
+    if(color) ic.style.background="linear-gradient(135deg,"+color.c1+","+color.c2+")";
+    ic.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[icon]||ICONS.doc)+'</svg>';
+    b.appendChild(ic);
+    var tx=el("span","ntext");
+    tx.appendChild(el("b",null,label));
+    tx.appendChild(el("small",null,sub));
+    b.appendChild(tx);
+    b.addEventListener("click",function(){onClick();});
+    return b;
+  }
+  function navGrid(cards){
+    var g=el("div","navgrid");
+    cards.forEach(function(c){g.appendChild(c);});
+    return g;
+  }
+  function termChips(){
+    var row=el("div","terms");
+    [1,2].forEach(function(p){
+      var b=el("button","term");
+      b.type="button";
+      b.setAttribute("aria-pressed",String(state.part===p));
+      b.textContent=partLabel(p);
+      b.addEventListener("click",function(){
+        if(state.part===p) return;
+        state.part=p; state.grade=null; state.subj=null; render();
+      });
+      row.appendChild(b);
+    });
+    return row;
+  }
+  function renderBrowse(){
     filtersEl.innerHTML="";
     var sec=state.sec;
-    // part
-    var parts=[1,2].map(function(p){
-      return {value:p,label:partLabel(p),count:countWhere(function(it){return it.p===p;})};
-    });
-    filtersEl.appendChild(chipRow(t("الفصل","Semester"),parts,state.part,function(v){
-      state.part=v;
-      // keep selections only if still valid
-      if(state.grade!=null && !itemsOf(sec).some(function(it){return it.p===state.part&&it.g===state.grade;})) state.grade=null;
-      if(state.subj && !itemsOf(sec).some(function(it){return it.p===state.part&&it.subj===state.subj;})) state.subj=null;
-      render();
-    }));
-
-    var grades=[null,5,6,7,8,9,10,11,12];
-    function gradeOpts(){
-      return grades.map(function(g){
-        var c=g===null?countWhere(function(it){return it.p===state.part;})
-                      :countWhere(function(it){return it.p===state.part&&it.g===g;});
-        return {value:g,label:g===null?t("كل الصفوف","All grades"):gradeLabel(g),count:null};
-      });
+    if(sec!=="assess") filtersEl.appendChild(termChips());
+    var pool=poolOf(sec,state.part);
+    if(sec==="books" && state.grade==null){
+      var grades=[];
+      pool.forEach(function(it){ if(grades.indexOf(it.g)<0) grades.push(it.g); });
+      grades.sort(function(a,b){return a-b;});
+      filtersEl.appendChild(navGrid(grades.map(function(g){
+        var list=pool.filter(function(it){return it.g===g;});
+        var subs={}; list.forEach(function(it){subs[it.subj]=1;});
+        return navCard(gradeLabel(g), list.length+" "+t("كتاب","books")+" · "+Object.keys(subs).length+" "+t("مادة","subjects"), null, "book", function(){
+          state.grade=g; state.subj=null; render();
+        });
+      })));
+      return;
     }
-    function subjOpts(){
-      var seen={};
-      itemsOf(sec).forEach(function(it){ if(it.p===state.part) seen[it.subj]=true; });
-      var arr=Object.keys(seen).map(function(k){
-        var c=countWhere(function(it){return it.p===state.part&&it.subj===k&&(state.grade==null||it.g===state.grade);});
-        return {value:k,label:subjLabel(k),count:c};
-      });
-      arr.sort(function(a,b){return b.count-a.count;});
-      return [{value:null,label:t("كل المواد","All subjects"),count:countWhere(function(it){return it.p===state.part&&(state.grade==null||it.g===state.grade);})}].concat(arr);
-    }
-
-    if(sec==="books"){
-      filtersEl.appendChild(chipRow(t("الصف","Grade"),gradeOpts(),state.grade,function(v){state.grade=v;render();},true));
-      filtersEl.appendChild(chipRow(t("المادة","Subject"),subjOpts(),state.subj,function(v){state.subj=v;render();},true));
-    } else if(sec==="guides"){
-      filtersEl.appendChild(chipRow(t("المادة","Subject"),subjOpts(),state.subj,function(v){
-        state.subj=v;
-        if(state.grade!=null && !itemsOf(sec).some(function(it){return it.p===state.part&&it.subj===v&&it.g===state.grade;})) state.grade=null;
-        render();
-      },true));
-      filtersEl.appendChild(chipRow(t("الصف","Grade"),gradeOpts(),state.grade,function(v){state.grade=v;render();},true));
-    } else {
-      filtersEl.appendChild(chipRow(t("المادة","Subject"),subjOpts(),state.subj,function(v){state.subj=v;render();},true));
+    if((sec==="books" && state.grade!=null && state.subj==null) || (sec==="guides" && state.subj==null)){
+      var src=sec==="books"?pool.filter(function(it){return it.g===state.grade;}):pool;
+      var counts={}; src.forEach(function(it){counts[it.subj]=(counts[it.subj]||0)+1;});
+      var keys=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a];});
+      filtersEl.appendChild(navGrid(keys.map(function(k){
+        var sj=SUBJ[k]||SUBJ.general;
+        return navCard(subjLabel(k), counts[k]+" "+navUnit(sec), sj, sj.icon, function(){ state.subj=k; render(); });
+      })));
     }
   }
 
   function renderGrid(){
-    var list=items.filter(function(it){return match(it);});
-    gridEl.innerHTML="";
-    stateEl.innerHTML="";
-    if(!list.length){
-      var box=el("div","state");
-      box.appendChild(el("b",null,t("ما فماش ملفات هنا توّا","Nothing here yet")));
-      box.appendChild(document.createTextNode(t("هذا القسم لسّا ما وصلتوش ملفات. جرّب فصل آخر ولا مادة أخرى.","This part has no files yet. Try another semester or subject.")));
-      stateEl.appendChild(box);
-    } else {
-      var frag=document.createDocumentFragment();
-      list.forEach(function(it){frag.appendChild(card(it));});
-      gridEl.appendChild(frag);
+    gridEl.innerHTML=""; stateEl.innerHTML="";
+    var list=[];
+    if(atLeaf()){
+      list=items.filter(match);
+      list.sort(function(a,b){
+        if((a.p||0)!==(b.p||0)) return (a.p||0)-(b.p||0);
+        if(state.sec==="guides"||state.sec==="assess"){
+          if(a.subj!==b.subj) return subjLabel(a.subj)<subjLabel(b.subj)?-1:1;
+          if((a.g||0)!==(b.g||0)) return (a.g||0)-(b.g||0);
+        } else {
+          if(a.g!==b.g) return (a.g||0)-(b.g||0);
+          if(a.subj!==b.subj) return subjLabel(a.subj)<subjLabel(b.subj)?-1:1;
+        }
+        return (a.t||"")<(b.t||"")?-1:1;
+      });
+      if(!list.length){
+        var box=el("div","state");
+        box.appendChild(el("b",null,t("ما فماش ملفات هنا توّا","Nothing here yet")));
+        box.appendChild(document.createTextNode(t("هذا القسم لسّا ما وصلتوش ملفات.","This part has no files yet.")));
+        stateEl.appendChild(box);
+      } else {
+        var frag=document.createDocumentFragment();
+        list.forEach(function(it){frag.appendChild(card(it));});
+        gridEl.appendChild(frag);
+      }
     }
-    var secName=t(AR[state.sec],EN[state.sec]);
-    var bits=[secName,partLabel(state.part)];
-    if(state.sec!=="assess"&&state.grade!=null) bits.push(gradeLabel(state.grade));
-    if(state.subj) bits.push(subjLabel(state.subj));
-    rheadEl.textContent=bits.join(" · ");
-    var unit=state.sec==="books"?t("كتاب","books"):(state.sec==="guides"?t("دليل","guides"):t("وثيقة","documents"));
-    rcountEl.textContent=list.length+" "+unit;
+    rheadEl.innerHTML="";
+    var crumbs=el("div","crumbs");
+    function crumb(label,onClick,isLast){
+      var b=el("button",null,label); b.type="button";
+      if(isLast){ b.disabled=true; b.style.opacity="1"; b.style.borderColor="var(--gold)"; }
+      else b.addEventListener("click",onClick);
+      crumbs.appendChild(b);
+    }
+    var rootLast=(state.sec==="assess")||(state.grade==null&&state.subj==null);
+    crumb(t(AR[state.sec],EN[state.sec]),function(){ state.grade=null; state.subj=null; render(); }, rootLast);
+    if(!rootLast){
+      crumbs.appendChild(el("span","sep","\u203A"));
+      crumb(partLabel(state.part),function(){ state.grade=null; state.subj=null; render(); }, state.grade==null&&state.subj==null);
+    }
+    if(state.sec==="books" && state.grade!=null){
+      crumbs.appendChild(el("span","sep","\u203A"));
+      crumb(gradeLabel(state.grade),function(){ state.subj=null; render(); }, state.subj==null);
+    }
+    if(state.subj){
+      crumbs.appendChild(el("span","sep","\u203A"));
+      crumb(subjLabel(state.subj),function(){}, true);
+    }
+    rheadEl.appendChild(crumbs);
+    if(atLeaf()){ rcountEl.style.display=""; rcountEl.textContent=list.length+" "+navUnit(state.sec); }
+    else { rcountEl.style.display="none"; rcountEl.textContent=""; }
   }
 
   function renderStats(){
@@ -547,7 +619,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
   }
 
   function render(){
-    renderTabs(); renderFilters(); renderGrid();
+    renderTabs(); renderBrowse(); renderGrid();
     window.__render=render;
   }
 
