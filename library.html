@@ -498,8 +498,10 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     return row;
   }
 
-  function navUnit(sec){
-    return sec==="books"?t("كتاب","books"):(sec==="guides"?t("دليل","guides"):t("وثيقة","documents"));
+  function navUnit(sec,n){
+    if(sec==="books") return t("كتاب", n===1?"book":"books");
+    if(sec==="guides") return t("دليل", n===1?"guide":"guides");
+    return t("وثيقة", n===1?"document":"documents");
   }
   function poolOf(sec,part){
     return itemsOf(sec).filter(function(it){return sec==="assess"||it.p===part;});
@@ -576,7 +578,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     ic.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[sj.icon]||ICONS.doc)+'</svg>';
     head.appendChild(ic);
     head.appendChild(el("b",null,subjLabel(g.key)));
-    head.appendChild(el("small",null,g.items.length+" "+navUnit(state.sec)));
+    head.appendChild(el("small",null,g.items.length+" "+navUnit(state.sec,g.items.length)));
     box.appendChild(head);
     var row=el("div","srow"+(g.items.length===4?" four":""));
     g.items.forEach(function(it){ row.appendChild(card(it)); });
@@ -639,7 +641,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       }
     }
     rheadEl.appendChild(crumbs);
-    if(atLeaf()){ rcountEl.style.display=""; rcountEl.textContent=list.length+" "+navUnit(state.sec); }
+    if(atLeaf()){ rcountEl.style.display=""; rcountEl.textContent=list.length+" "+navUnit(state.sec,list.length); }
     else { rcountEl.style.display="none"; rcountEl.textContent=""; }
   }
 
