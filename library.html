@@ -100,8 +100,8 @@ html[data-lang="en"] .ar{display:none!important}
 .shead small{font-size:.72rem;color:var(--muted)}
 .srow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(min-width:600px){
-  .srow{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-  .srow.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .srow{grid-template-columns:repeat(3,minmax(0,250px));gap:12px;justify-content:start}
+  .srow.four{grid-template-columns:repeat(4,minmax(0,205px))}
 }
 .lcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
 .lcard:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
