@@ -14,8 +14,8 @@
       "lessons": 9,
       "file": "index_Gold_Gxperience_Oman_StudentBook_9A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/Gold_Gxperience_Oman_StudentBook_9A/files/downloads/Gold_Gxperience_Oman_StudentBook_9A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=16VKnbxmfkP63V2_TGNbH7Whfdisu1r-x",
-      "pdf_drive_id": "16VKnbxmfkP63V2_TGNbH7Whfdisu1r-x"
+      "pdf": "https://drive.google.com/uc?export=download&id=16VKnbxmfkP63V2_TGNbH7Whfdisu1r-x",
+      "pdf_id": "16VKnbxmfkP63V2_TGNbH7Whfdisu1r-x"
     },
     {
       "id": "Gold_Gxperience_Oman_WorkBook_9A",
@@ -28,8 +28,8 @@
       "lessons": 4,
       "file": "index_Gold_Gxperience_Oman_WorkBook_9A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/Gold_Gxperience_Oman_WorkBook_9A/files/downloads/Gold_Gxperience_Oman_WorkBook_9A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1MSeQLsAOr1Z1iYHg3PpJTFB-BgzjouYN",
-      "pdf_drive_id": "1MSeQLsAOr1Z1iYHg3PpJTFB-BgzjouYN"
+      "pdf": "https://drive.google.com/uc?export=download&id=1MSeQLsAOr1Z1iYHg3PpJTFB-BgzjouYN",
+      "pdf_id": "1MSeQLsAOr1Z1iYHg3PpJTFB-BgzjouYN"
     },
     {
       "id": "cls8_Arabic_P1",
@@ -42,8 +42,8 @@
       "lessons": 0,
       "file": "index_cls8_Arabic_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Arabic_P1/files/downloads/cls8_Arabic_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1rIAK4QCEsyrf6rHeAqugByfDO2IaU3Df",
-      "pdf_drive_id": "1rIAK4QCEsyrf6rHeAqugByfDO2IaU3Df"
+      "pdf": "https://drive.google.com/uc?export=download&id=1rIAK4QCEsyrf6rHeAqugByfDO2IaU3Df",
+      "pdf_id": "1rIAK4QCEsyrf6rHeAqugByfDO2IaU3Df"
     },
     {
       "id": "cls8_Arabic_P2",
@@ -55,7 +55,9 @@
       "readable": false,
       "lessons": 0,
       "file": "index_cls8_Arabic_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Arabic_P2/files/downloads/cls8_Arabic_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Arabic_P2/files/downloads/cls8_Arabic_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1WYvAkh7vgaj-iRksRMUVf5htrOdOglyr",
+      "pdf_id": "1WYvAkh7vgaj-iRksRMUVf5htrOdOglyr"
     },
     {
       "id": "cls8_Islamic_P1",
@@ -92,8 +94,8 @@
       "lessons": 0,
       "file": "index_cls8_Math_nashat_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Math_nashat_p1/files/downloads/cls8_Math_nashat_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1haZD0cEAtCFvGYwXDLo8AWVjWWzWFkuU",
-      "pdf_drive_id": "1haZD0cEAtCFvGYwXDLo8AWVjWWzWFkuU"
+      "pdf": "https://drive.google.com/uc?export=download&id=1haZD0cEAtCFvGYwXDLo8AWVjWWzWFkuU",
+      "pdf_id": "1haZD0cEAtCFvGYwXDLo8AWVjWWzWFkuU"
     },
     {
       "id": "cls8_Math_talib_p1",
@@ -106,8 +108,8 @@
       "lessons": 35,
       "file": "index_cls8_Math_talib_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Math_talib_p1/files/downloads/cls8_Math_talib_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1TDDhdEQgHqxD4zvCg-P4YEu_42fzlxT3",
-      "pdf_drive_id": "1TDDhdEQgHqxD4zvCg-P4YEu_42fzlxT3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1TDDhdEQgHqxD4zvCg-P4YEu_42fzlxT3",
+      "pdf_id": "1TDDhdEQgHqxD4zvCg-P4YEu_42fzlxT3"
     },
     {
       "id": "cls8_P2_mathSkills",
@@ -120,8 +122,8 @@
       "lessons": 32,
       "file": "index_cls8_P2_mathSkills.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_P2_mathSkills/files/downloads/cls8_P2_mathSkills.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Y9fVDubFS3PhFXBWiyW9DT_EDi2l8KM3",
-      "pdf_drive_id": "1Y9fVDubFS3PhFXBWiyW9DT_EDi2l8KM3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Y9fVDubFS3PhFXBWiyW9DT_EDi2l8KM3",
+      "pdf_id": "1Y9fVDubFS3PhFXBWiyW9DT_EDi2l8KM3"
     },
     {
       "id": "cls8_P2_mathStudent",
@@ -134,8 +136,8 @@
       "lessons": 32,
       "file": "index_cls8_P2_mathStudent.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_P2_mathStudent/files/downloads/cls8_P2_mathStudent.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1ZFT69xeotoeyV1ru4icup7_TPE6gbGRA",
-      "pdf_drive_id": "1ZFT69xeotoeyV1ru4icup7_TPE6gbGRA"
+      "pdf": "https://drive.google.com/uc?export=download&id=1ZFT69xeotoeyV1ru4icup7_TPE6gbGRA",
+      "pdf_id": "1ZFT69xeotoeyV1ru4icup7_TPE6gbGRA"
     },
     {
       "id": "cls8_SciSkills_P2",
@@ -148,8 +150,8 @@
       "lessons": 0,
       "file": "index_cls8_SciSkills_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_SciSkills_P2/files/downloads/cls8_SciSkills_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1pFQO1FmSJdVqglMU72aI_XESHouBidUn",
-      "pdf_drive_id": "1pFQO1FmSJdVqglMU72aI_XESHouBidUn"
+      "pdf": "https://drive.google.com/uc?export=download&id=1pFQO1FmSJdVqglMU72aI_XESHouBidUn",
+      "pdf_id": "1pFQO1FmSJdVqglMU72aI_XESHouBidUn"
     },
     {
       "id": "cls8_Sci_SB_P1",
@@ -162,8 +164,8 @@
       "lessons": 45,
       "file": "index_cls8_Sci_SB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Sci_SB_P1/files/downloads/cls8_Sci_SB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1q9c3DiYJVxNxzk306FTm5obL8FTFM8cH",
-      "pdf_drive_id": "1q9c3DiYJVxNxzk306FTm5obL8FTFM8cH"
+      "pdf": "https://drive.google.com/uc?export=download&id=1q9c3DiYJVxNxzk306FTm5obL8FTFM8cH",
+      "pdf_id": "1q9c3DiYJVxNxzk306FTm5obL8FTFM8cH"
     },
     {
       "id": "cls8_Sci_SB_P2",
@@ -176,8 +178,8 @@
       "lessons": 34,
       "file": "index_cls8_Sci_SB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Sci_SB_P2/files/downloads/cls8_Sci_SB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1QmHCuAvbOslPTVBGorxzw94rVhk3XosN",
-      "pdf_drive_id": "1QmHCuAvbOslPTVBGorxzw94rVhk3XosN"
+      "pdf": "https://drive.google.com/uc?export=download&id=1QmHCuAvbOslPTVBGorxzw94rVhk3XosN",
+      "pdf_id": "1QmHCuAvbOslPTVBGorxzw94rVhk3XosN"
     },
     {
       "id": "cls8_Science_nashat_p1",
@@ -190,8 +192,8 @@
       "lessons": 0,
       "file": "index_cls8_Science_nashat_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Science_nashat_p1/files/downloads/cls8_Science_nashat_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1R73F8JiPNi_g6X7hZ0tsoGdDL3pKJXEb",
-      "pdf_drive_id": "1R73F8JiPNi_g6X7hZ0tsoGdDL3pKJXEb"
+      "pdf": "https://drive.google.com/uc?export=download&id=1R73F8JiPNi_g6X7hZ0tsoGdDL3pKJXEb",
+      "pdf_id": "1R73F8JiPNi_g6X7hZ0tsoGdDL3pKJXEb"
     },
     {
       "id": "cls8_Social_Studies_P1",
@@ -204,8 +206,8 @@
       "lessons": 8,
       "file": "index_cls8_Social_Studies_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Social_Studies_P1/files/downloads/cls8_Social_Studies_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1k2a1-214ZVqUDn8Da63cuWNpYzyIhYI3",
-      "pdf_drive_id": "1k2a1-214ZVqUDn8Da63cuWNpYzyIhYI3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1k2a1-214ZVqUDn8Da63cuWNpYzyIhYI3",
+      "pdf_id": "1k2a1-214ZVqUDn8Da63cuWNpYzyIhYI3"
     },
     {
       "id": "cls8_Social_Studies_P2",
@@ -218,8 +220,8 @@
       "lessons": 12,
       "file": "index_cls8_Social_Studies_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_Social_Studies_P2/files/downloads/cls8_Social_Studies_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1QEut5y0evns7s7FJSnbKy6R8zAlEqnx3",
-      "pdf_drive_id": "1QEut5y0evns7s7FJSnbKy6R8zAlEqnx3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1QEut5y0evns7s7FJSnbKy6R8zAlEqnx3",
+      "pdf_id": "1QEut5y0evns7s7FJSnbKy6R8zAlEqnx3"
     },
     {
       "id": "cls8_cb_8A",
@@ -232,8 +234,8 @@
       "lessons": 33,
       "file": "index_cls8_cb_8A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_cb_8A/files/downloads/cls8_cb_8A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1NYneUEvIqAgYZb_Tx7gbiz_ByI7QKIJ6",
-      "pdf_drive_id": "1NYneUEvIqAgYZb_Tx7gbiz_ByI7QKIJ6"
+      "pdf": "https://drive.google.com/uc?export=download&id=1NYneUEvIqAgYZb_Tx7gbiz_ByI7QKIJ6",
+      "pdf_id": "1NYneUEvIqAgYZb_Tx7gbiz_ByI7QKIJ6"
     },
     {
       "id": "cls9_Activity_P1_bio",
@@ -246,8 +248,8 @@
       "lessons": 0,
       "file": "index_cls9_Activity_P1_bio.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Activity_P1_bio/files/downloads/cls9_Activity_P1_bio.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1xqBZLUDjhjDXEuMMnkIcN7Cyizak0Hv1",
-      "pdf_drive_id": "1xqBZLUDjhjDXEuMMnkIcN7Cyizak0Hv1"
+      "pdf": "https://drive.google.com/uc?export=download&id=1xqBZLUDjhjDXEuMMnkIcN7Cyizak0Hv1",
+      "pdf_id": "1xqBZLUDjhjDXEuMMnkIcN7Cyizak0Hv1"
     },
     {
       "id": "cls9_Activity_P1_chemistry",
@@ -260,8 +262,8 @@
       "lessons": 0,
       "file": "index_cls9_Activity_P1_chemistry.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Activity_P1_chemistry/files/downloads/cls9_Activity_P1_chemistry.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1dahZdoFsB3hxxcTddMRg9uqtAVC41d3L",
-      "pdf_drive_id": "1dahZdoFsB3hxxcTddMRg9uqtAVC41d3L"
+      "pdf": "https://drive.google.com/uc?export=download&id=1dahZdoFsB3hxxcTddMRg9uqtAVC41d3L",
+      "pdf_id": "1dahZdoFsB3hxxcTddMRg9uqtAVC41d3L"
     },
     {
       "id": "cls9_Activity_P1_physics",
@@ -274,8 +276,8 @@
       "lessons": 0,
       "file": "index_cls9_Activity_P1_physics.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Activity_P1_physics/files/downloads/cls9_Activity_P1_physics.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1n8IJLosf3rp-jznF8upVAGzgvSE1kbAh",
-      "pdf_drive_id": "1n8IJLosf3rp-jznF8upVAGzgvSE1kbAh"
+      "pdf": "https://drive.google.com/uc?export=download&id=1n8IJLosf3rp-jznF8upVAGzgvSE1kbAh",
+      "pdf_id": "1n8IJLosf3rp-jznF8upVAGzgvSE1kbAh"
     },
     {
       "id": "cls9_Bio_P2_Act",
@@ -288,8 +290,8 @@
       "lessons": 17,
       "file": "index_cls9_Bio_P2_Act.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Bio_P2_Act/files/downloads/cls9_Bio_P2_Act.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Rfv3oK7gI5aw4c5DJFZ3q3rOjPoES1W7",
-      "pdf_drive_id": "1Rfv3oK7gI5aw4c5DJFZ3q3rOjPoES1W7"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Rfv3oK7gI5aw4c5DJFZ3q3rOjPoES1W7",
+      "pdf_id": "1Rfv3oK7gI5aw4c5DJFZ3q3rOjPoES1W7"
     },
     {
       "id": "cls9_Bio_P2_Student",
@@ -302,8 +304,8 @@
       "lessons": 14,
       "file": "index_cls9_Bio_P2_Student.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Bio_P2_Student/files/downloads/cls9_Bio_P2_Student.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1RvDjxzrhPQM1p8udEdfk0VxcSHpNNcvr",
-      "pdf_drive_id": "1RvDjxzrhPQM1p8udEdfk0VxcSHpNNcvr"
+      "pdf": "https://drive.google.com/uc?export=download&id=1RvDjxzrhPQM1p8udEdfk0VxcSHpNNcvr",
+      "pdf_id": "1RvDjxzrhPQM1p8udEdfk0VxcSHpNNcvr"
     },
     {
       "id": "cls9_Chem_P2_Act",
@@ -316,8 +318,8 @@
       "lessons": 23,
       "file": "index_cls9_Chem_P2_Act.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Chem_P2_Act/files/downloads/cls9_Chem_P2_Act.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1fCYR2-Hhp504nZ2yxnPeRZZd3Sk8mcNp",
-      "pdf_drive_id": "1fCYR2-Hhp504nZ2yxnPeRZZd3Sk8mcNp"
+      "pdf": "https://drive.google.com/uc?export=download&id=1fCYR2-Hhp504nZ2yxnPeRZZd3Sk8mcNp",
+      "pdf_id": "1fCYR2-Hhp504nZ2yxnPeRZZd3Sk8mcNp"
     },
     {
       "id": "cls9_Chem_P2_Student",
@@ -330,8 +332,8 @@
       "lessons": 17,
       "file": "index_cls9_Chem_P2_Student.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Chem_P2_Student/files/downloads/cls9_Chem_P2_Student.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1QztIJZ2f_adPZCnOmcjhtm2KZLPjVKi7",
-      "pdf_drive_id": "1QztIJZ2f_adPZCnOmcjhtm2KZLPjVKi7"
+      "pdf": "https://drive.google.com/uc?export=download&id=1QztIJZ2f_adPZCnOmcjhtm2KZLPjVKi7",
+      "pdf_id": "1QztIJZ2f_adPZCnOmcjhtm2KZLPjVKi7"
     },
     {
       "id": "cls9_Islamic_S1_book",
@@ -344,8 +346,8 @@
       "lessons": 25,
       "file": "index_cls9_Islamic_S1_book.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Islamic_S1_book/files/downloads/cls9_Islamic_S1_book.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1aiH9DKshMLL7SRbFh_yVVancM-_KRlLX",
-      "pdf_drive_id": "1aiH9DKshMLL7SRbFh_yVVancM-_KRlLX"
+      "pdf": "https://drive.google.com/uc?export=download&id=1aiH9DKshMLL7SRbFh_yVVancM-_KRlLX",
+      "pdf_id": "1aiH9DKshMLL7SRbFh_yVVancM-_KRlLX"
     },
     {
       "id": "cls9_Islamic_S2_book",
@@ -357,7 +359,9 @@
       "readable": false,
       "lessons": 23,
       "file": "index_cls9_Islamic_S2_book.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Islamic_S2_book/files/downloads/cls9_Islamic_S2_book.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Islamic_S2_book/files/downloads/cls9_Islamic_S2_book.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1M4Zsz8as2ycRPjYqchjrl7ztNIYVuNEb",
+      "pdf_id": "1M4Zsz8as2ycRPjYqchjrl7ztNIYVuNEb"
     },
     {
       "id": "cls9_MathSkills_P2",
@@ -370,8 +374,8 @@
       "lessons": 29,
       "file": "index_cls9_MathSkills_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_MathSkills_P2/files/downloads/cls9_MathSkills_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1apdDwm3DrlmWnz7DhwO-TSZqVIaeWFV1",
-      "pdf_drive_id": "1apdDwm3DrlmWnz7DhwO-TSZqVIaeWFV1"
+      "pdf": "https://drive.google.com/uc?export=download&id=1apdDwm3DrlmWnz7DhwO-TSZqVIaeWFV1",
+      "pdf_id": "1apdDwm3DrlmWnz7DhwO-TSZqVIaeWFV1"
     },
     {
       "id": "cls9_Math_HearingP2",
@@ -384,8 +388,8 @@
       "lessons": 8,
       "file": "index_cls9_Math_HearingP2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Math_HearingP2/files/downloads/cls9_Math_HearingP2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1lav5jvDggLlQM7EzXj6JdmgrFzH9Z5pv",
-      "pdf_drive_id": "1lav5jvDggLlQM7EzXj6JdmgrFzH9Z5pv"
+      "pdf": "https://drive.google.com/uc?export=download&id=1lav5jvDggLlQM7EzXj6JdmgrFzH9Z5pv",
+      "pdf_id": "1lav5jvDggLlQM7EzXj6JdmgrFzH9Z5pv"
     },
     {
       "id": "cls9_Math_Student_S1_book",
@@ -398,8 +402,8 @@
       "lessons": 41,
       "file": "index_cls9_Math_Student_S1_book.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Math_Student_S1_book/files/downloads/cls9_Math_Student_S1_book.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=15CJBwM3ujtqG1AthkhNx1-Sw3APq9WJJ",
-      "pdf_drive_id": "15CJBwM3ujtqG1AthkhNx1-Sw3APq9WJJ"
+      "pdf": "https://drive.google.com/uc?export=download&id=15CJBwM3ujtqG1AthkhNx1-Sw3APq9WJJ",
+      "pdf_id": "15CJBwM3ujtqG1AthkhNx1-Sw3APq9WJJ"
     },
     {
       "id": "cls9_Math_Student_S2_book",
@@ -412,8 +416,8 @@
       "lessons": 29,
       "file": "index_cls9_Math_Student_S2_book.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Math_Student_S2_book/files/downloads/cls9_Math_Student_S2_book.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=13QbuPiwUKQ-b-hB33PTfC_YX3g_4gdpt",
-      "pdf_drive_id": "13QbuPiwUKQ-b-hB33PTfC_YX3g_4gdpt"
+      "pdf": "https://drive.google.com/uc?export=download&id=13QbuPiwUKQ-b-hB33PTfC_YX3g_4gdpt",
+      "pdf_id": "13QbuPiwUKQ-b-hB33PTfC_YX3g_4gdpt"
     },
     {
       "id": "cls9_Phys_P2_Act",
@@ -426,8 +430,8 @@
       "lessons": 21,
       "file": "index_cls9_Phys_P2_Act.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Phys_P2_Act/files/downloads/cls9_Phys_P2_Act.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1RSdKp2-YO-y3xHKmNPQ6TuK2m6GxoHMH",
-      "pdf_drive_id": "1RSdKp2-YO-y3xHKmNPQ6TuK2m6GxoHMH"
+      "pdf": "https://drive.google.com/uc?export=download&id=1RSdKp2-YO-y3xHKmNPQ6TuK2m6GxoHMH",
+      "pdf_id": "1RSdKp2-YO-y3xHKmNPQ6TuK2m6GxoHMH"
     },
     {
       "id": "cls9_Phys_P2_Student",
@@ -440,8 +444,8 @@
       "lessons": 14,
       "file": "index_cls9_Phys_P2_Student.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Phys_P2_Student/files/downloads/cls9_Phys_P2_Student.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1d8x42-lUGeqDMoiGv2oJZoxc9ANyWpBQ",
-      "pdf_drive_id": "1d8x42-lUGeqDMoiGv2oJZoxc9ANyWpBQ"
+      "pdf": "https://drive.google.com/uc?export=download&id=1d8x42-lUGeqDMoiGv2oJZoxc9ANyWpBQ",
+      "pdf_id": "1d8x42-lUGeqDMoiGv2oJZoxc9ANyWpBQ"
     },
     {
       "id": "cls9_Skills",
@@ -454,8 +458,8 @@
       "lessons": 9,
       "file": "index_cls9_Skills.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Skills/files/downloads/cls9_Skills.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1RZAjsfD2v04FBIQZ9zqYFM-_bP2eF3eG",
-      "pdf_drive_id": "1RZAjsfD2v04FBIQZ9zqYFM-_bP2eF3eG"
+      "pdf": "https://drive.google.com/uc?export=download&id=1RZAjsfD2v04FBIQZ9zqYFM-_bP2eF3eG",
+      "pdf_id": "1RZAjsfD2v04FBIQZ9zqYFM-_bP2eF3eG"
     },
     {
       "id": "cls9_Social_Studies_P1",
@@ -468,8 +472,8 @@
       "lessons": 12,
       "file": "index_cls9_Social_Studies_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Social_Studies_P1/files/downloads/cls9_Social_Studies_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1eS-yNQYQUzs-csMHYZZZLGdNTl_mD0P2",
-      "pdf_drive_id": "1eS-yNQYQUzs-csMHYZZZLGdNTl_mD0P2"
+      "pdf": "https://drive.google.com/uc?export=download&id=1eS-yNQYQUzs-csMHYZZZLGdNTl_mD0P2",
+      "pdf_id": "1eS-yNQYQUzs-csMHYZZZLGdNTl_mD0P2"
     },
     {
       "id": "cls9_Social_Studies_P2",
@@ -482,8 +486,8 @@
       "lessons": 11,
       "file": "index_cls9_Social_Studies_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Social_Studies_P2/files/downloads/cls9_Social_Studies_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1IAzCK0EVTfIkOypioIaGz8DvICQnZLgW",
-      "pdf_drive_id": "1IAzCK0EVTfIkOypioIaGz8DvICQnZLgW"
+      "pdf": "https://drive.google.com/uc?export=download&id=1IAzCK0EVTfIkOypioIaGz8DvICQnZLgW",
+      "pdf_id": "1IAzCK0EVTfIkOypioIaGz8DvICQnZLgW"
     },
     {
       "id": "cls9_Student_P1_bio",
@@ -496,8 +500,8 @@
       "lessons": 19,
       "file": "index_cls9_Student_P1_bio.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Student_P1_bio/files/downloads/cls9_Student_P1_bio.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1yy7-BP815y8xP6DfvqQWEQ8DGN3pajRJ",
-      "pdf_drive_id": "1yy7-BP815y8xP6DfvqQWEQ8DGN3pajRJ"
+      "pdf": "https://drive.google.com/uc?export=download&id=1yy7-BP815y8xP6DfvqQWEQ8DGN3pajRJ",
+      "pdf_id": "1yy7-BP815y8xP6DfvqQWEQ8DGN3pajRJ"
     },
     {
       "id": "cls9_Student_P1_chemistry",
@@ -510,8 +514,8 @@
       "lessons": 13,
       "file": "index_cls9_Student_P1_chemistry.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Student_P1_chemistry/files/downloads/cls9_Student_P1_chemistry.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1H8IK_64vFLVGcxp-q3aSIgAIZkks5L0g",
-      "pdf_drive_id": "1H8IK_64vFLVGcxp-q3aSIgAIZkks5L0g"
+      "pdf": "https://drive.google.com/uc?export=download&id=1H8IK_64vFLVGcxp-q3aSIgAIZkks5L0g",
+      "pdf_id": "1H8IK_64vFLVGcxp-q3aSIgAIZkks5L0g"
     },
     {
       "id": "cls9_Student_P1_physics",
@@ -524,8 +528,8 @@
       "lessons": 26,
       "file": "index_cls9_Student_P1_physics.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_Student_P1_physics/files/downloads/cls9_Student_P1_physics.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Rsd1kVBJ8KgpjKN1R85uHBhVsMl1BRn-",
-      "pdf_drive_id": "1Rsd1kVBJ8KgpjKN1R85uHBhVsMl1BRn-"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Rsd1kVBJ8KgpjKN1R85uHBhVsMl1BRn-",
+      "pdf_id": "1Rsd1kVBJ8KgpjKN1R85uHBhVsMl1BRn-"
     },
     {
       "id": "cls9_cb_9B",
@@ -538,8 +542,8 @@
       "lessons": 5,
       "file": "index_cls9_cb_9B.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_cb_9B/files/downloads/cls9_cb_9B.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1f4kN4KGlzmFD3VDdoNfKWgdkRykw7V4L",
-      "pdf_drive_id": "1f4kN4KGlzmFD3VDdoNfKWgdkRykw7V4L"
+      "pdf": "https://drive.google.com/uc?export=download&id=1f4kN4KGlzmFD3VDdoNfKWgdkRykw7V4L",
+      "pdf_id": "1f4kN4KGlzmFD3VDdoNfKWgdkRykw7V4L"
     },
     {
       "id": "cls9_it_p1",
@@ -552,8 +556,8 @@
       "lessons": 13,
       "file": "index_cls9_it_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_it_p1/files/downloads/cls9_it_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1l4CUjYCwpLbLjlIorhaCW-ughYU8bgs4",
-      "pdf_drive_id": "1l4CUjYCwpLbLjlIorhaCW-ughYU8bgs4"
+      "pdf": "https://drive.google.com/uc?export=download&id=1l4CUjYCwpLbLjlIorhaCW-ughYU8bgs4",
+      "pdf_id": "1l4CUjYCwpLbLjlIorhaCW-ughYU8bgs4"
     },
     {
       "id": "cls9_math_ActivityBook_S1",
@@ -566,8 +570,8 @@
       "lessons": 38,
       "file": "index_cls9_math_ActivityBook_S1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_math_ActivityBook_S1/files/downloads/cls9_math_ActivityBook_S1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1OvUqkL9ZZhnV-dYnwMSbbpFskhekxB85",
-      "pdf_drive_id": "1OvUqkL9ZZhnV-dYnwMSbbpFskhekxB85"
+      "pdf": "https://drive.google.com/uc?export=download&id=1OvUqkL9ZZhnV-dYnwMSbbpFskhekxB85",
+      "pdf_id": "1OvUqkL9ZZhnV-dYnwMSbbpFskhekxB85"
     },
     {
       "id": "cls9_sb_9B",
@@ -580,8 +584,8 @@
       "lessons": 11,
       "file": "index_cls9_sb_9B.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_sb_9B/files/downloads/cls9_sb_9B.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=11m-ZHKKCULQ4WWXvliS9uNPuXtNZjri-",
-      "pdf_drive_id": "11m-ZHKKCULQ4WWXvliS9uNPuXtNZjri-"
+      "pdf": "https://drive.google.com/uc?export=download&id=11m-ZHKKCULQ4WWXvliS9uNPuXtNZjri-",
+      "pdf_id": "11m-ZHKKCULQ4WWXvliS9uNPuXtNZjri-"
     },
     {
       "id": "lugati_jamila_g10p1_Classical",
@@ -594,8 +598,8 @@
       "lessons": 42,
       "file": "index_lugati_jamila_g10p1_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/lugati_jamila_g10p1_Classical/files/downloads/lugati_jamila_g10p1_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1nhGl4r5G46I4Dsba5wR04wyBeyIM1FI4",
-      "pdf_drive_id": "1nhGl4r5G46I4Dsba5wR04wyBeyIM1FI4"
+      "pdf": "https://drive.google.com/uc?export=download&id=1nhGl4r5G46I4Dsba5wR04wyBeyIM1FI4",
+      "pdf_id": "1nhGl4r5G46I4Dsba5wR04wyBeyIM1FI4"
     },
     {
       "id": "cls10_cb_10A",
@@ -608,8 +612,8 @@
       "lessons": 4,
       "file": "index_cls10_cb_10A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_cb_10A/files/downloads/cls10_cb_10A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Wac8xB1Ok2wHDQTKRNHzRoQl3Pm67GEJ",
-      "pdf_drive_id": "1Wac8xB1Ok2wHDQTKRNHzRoQl3Pm67GEJ"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Wac8xB1Ok2wHDQTKRNHzRoQl3Pm67GEJ",
+      "pdf_id": "1Wac8xB1Ok2wHDQTKRNHzRoQl3Pm67GEJ"
     },
     {
       "id": "cls10_sb_10A",
@@ -622,8 +626,8 @@
       "lessons": 4,
       "file": "index_cls10_sb_10A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_sb_10A/files/downloads/cls10_sb_10A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1LNHFz0EdUhqnl7Y5TQjvJp99zR0RAsSr",
-      "pdf_drive_id": "1LNHFz0EdUhqnl7Y5TQjvJp99zR0RAsSr"
+      "pdf": "https://drive.google.com/uc?export=download&id=1LNHFz0EdUhqnl7Y5TQjvJp99zR0RAsSr",
+      "pdf_id": "1LNHFz0EdUhqnl7Y5TQjvJp99zR0RAsSr"
     },
     {
       "id": "cls10_Social_P1",
@@ -636,8 +640,8 @@
       "lessons": 13,
       "file": "index_cls10_Social_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Social_P1/files/downloads/cls10_Social_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1eV4YqwujyO3jfcBN26JoEfLRdsuoCqOi",
-      "pdf_drive_id": "1eV4YqwujyO3jfcBN26JoEfLRdsuoCqOi"
+      "pdf": "https://drive.google.com/uc?export=download&id=1eV4YqwujyO3jfcBN26JoEfLRdsuoCqOi",
+      "pdf_id": "1eV4YqwujyO3jfcBN26JoEfLRdsuoCqOi"
     },
     {
       "id": "cls10_Social_P2",
@@ -649,7 +653,9 @@
       "readable": false,
       "lessons": 16,
       "file": "index_cls10_Social_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Social_P2/files/downloads/cls10_Social_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Social_P2/files/downloads/cls10_Social_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1MrXYiwnWMeo08SImfryNoTUB5Fos2ZZq",
+      "pdf_id": "1MrXYiwnWMeo08SImfryNoTUB5Fos2ZZq"
     },
     {
       "id": "cls10_Math_S1_book",
@@ -662,8 +668,8 @@
       "lessons": 20,
       "file": "index_cls10_Math_S1_book.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Math_S1_book/files/downloads/cls10_Math_S1_book.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1oXn4wpk46JEXP1MmLW-xfMWLNfdv8Y5e",
-      "pdf_drive_id": "1oXn4wpk46JEXP1MmLW-xfMWLNfdv8Y5e"
+      "pdf": "https://drive.google.com/uc?export=download&id=1oXn4wpk46JEXP1MmLW-xfMWLNfdv8Y5e",
+      "pdf_id": "1oXn4wpk46JEXP1MmLW-xfMWLNfdv8Y5e"
     },
     {
       "id": "cls10_Math_SB_P2",
@@ -676,8 +682,8 @@
       "lessons": 28,
       "file": "index_cls10_Math_SB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Math_SB_P2/files/downloads/cls10_Math_SB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1WTXRa6t6aUeBbx_BdDWjYzuR-iawpKnR",
-      "pdf_drive_id": "1WTXRa6t6aUeBbx_BdDWjYzuR-iawpKnR"
+      "pdf": "https://drive.google.com/uc?export=download&id=1WTXRa6t6aUeBbx_BdDWjYzuR-iawpKnR",
+      "pdf_id": "1WTXRa6t6aUeBbx_BdDWjYzuR-iawpKnR"
     },
     {
       "id": "cls10_Math_AB_P1",
@@ -690,8 +696,8 @@
       "lessons": 26,
       "file": "index_cls10_Math_AB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Math_AB_P1/files/downloads/cls10_Math_AB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1LW6MBGS5QLFQLUCd5fOVNBD5AnEWYLWL",
-      "pdf_drive_id": "1LW6MBGS5QLFQLUCd5fOVNBD5AnEWYLWL"
+      "pdf": "https://drive.google.com/uc?export=download&id=1LW6MBGS5QLFQLUCd5fOVNBD5AnEWYLWL",
+      "pdf_id": "1LW6MBGS5QLFQLUCd5fOVNBD5AnEWYLWL"
     },
     {
       "id": "cls10_Math_AB_P2",
@@ -704,8 +710,8 @@
       "lessons": 33,
       "file": "index_cls10_Math_AB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Math_AB_P2/files/downloads/cls10_Math_AB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1eGzlfAOm3Z4UJu2E31HUxgSaEL1eflJj",
-      "pdf_drive_id": "1eGzlfAOm3Z4UJu2E31HUxgSaEL1eflJj"
+      "pdf": "https://drive.google.com/uc?export=download&id=1eGzlfAOm3Z4UJu2E31HUxgSaEL1eflJj",
+      "pdf_id": "1eGzlfAOm3Z4UJu2E31HUxgSaEL1eflJj"
     },
     {
       "id": "cls10_Math_HearingP2",
@@ -718,8 +724,8 @@
       "lessons": 19,
       "file": "index_cls10_Math_HearingP2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Math_HearingP2/files/downloads/cls10_Math_HearingP2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1tc4Da0j_mdcNJSdzyJHZnlp6rTLmyDAR",
-      "pdf_drive_id": "1tc4Da0j_mdcNJSdzyJHZnlp6rTLmyDAR"
+      "pdf": "https://drive.google.com/uc?export=download&id=1tc4Da0j_mdcNJSdzyJHZnlp6rTLmyDAR",
+      "pdf_id": "1tc4Da0j_mdcNJSdzyJHZnlp6rTLmyDAR"
     },
     {
       "id": "cls10_Bio_SB_P1",
@@ -732,8 +738,8 @@
       "lessons": 14,
       "file": "index_cls10_Bio_SB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Bio_SB_P1/files/downloads/cls10_Bio_SB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1O2tcU26H2vqwGY5_Qu-_CiQycsKXug5d",
-      "pdf_drive_id": "1O2tcU26H2vqwGY5_Qu-_CiQycsKXug5d"
+      "pdf": "https://drive.google.com/uc?export=download&id=1O2tcU26H2vqwGY5_Qu-_CiQycsKXug5d",
+      "pdf_id": "1O2tcU26H2vqwGY5_Qu-_CiQycsKXug5d"
     },
     {
       "id": "cls10_Bio_Talib_P2",
@@ -746,8 +752,8 @@
       "lessons": 12,
       "file": "index_cls10_Bio_Talib_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Bio_Talib_P2/files/downloads/cls10_Bio_Talib_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1j6lyT0XCcrRTgskZR9ECLRpMn6lS-lH9",
-      "pdf_drive_id": "1j6lyT0XCcrRTgskZR9ECLRpMn6lS-lH9"
+      "pdf": "https://drive.google.com/uc?export=download&id=1j6lyT0XCcrRTgskZR9ECLRpMn6lS-lH9",
+      "pdf_id": "1j6lyT0XCcrRTgskZR9ECLRpMn6lS-lH9"
     },
     {
       "id": "cls10_Bio_AB_P1",
@@ -760,8 +766,8 @@
       "lessons": 18,
       "file": "index_cls10_Bio_AB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Bio_AB_P1/files/downloads/cls10_Bio_AB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1jE1YqOpN5nMp2Jbsrq-uJ8ac1sP68N41",
-      "pdf_drive_id": "1jE1YqOpN5nMp2Jbsrq-uJ8ac1sP68N41"
+      "pdf": "https://drive.google.com/uc?export=download&id=1jE1YqOpN5nMp2Jbsrq-uJ8ac1sP68N41",
+      "pdf_id": "1jE1YqOpN5nMp2Jbsrq-uJ8ac1sP68N41"
     },
     {
       "id": "cls10_Bio_AB_P2",
@@ -774,8 +780,8 @@
       "lessons": 15,
       "file": "index_cls10_Bio_AB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Bio_AB_P2/files/downloads/cls10_Bio_AB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1JwXKLaEbOsWqu2jGEC17nXlhOJ2FhHfY",
-      "pdf_drive_id": "1JwXKLaEbOsWqu2jGEC17nXlhOJ2FhHfY"
+      "pdf": "https://drive.google.com/uc?export=download&id=1JwXKLaEbOsWqu2jGEC17nXlhOJ2FhHfY",
+      "pdf_id": "1JwXKLaEbOsWqu2jGEC17nXlhOJ2FhHfY"
     },
     {
       "id": "cls10_Chem_SB_P1",
@@ -788,8 +794,8 @@
       "lessons": 18,
       "file": "index_cls10_Chem_SB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Chem_SB_P1/files/downloads/cls10_Chem_SB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Uch0gk86OqXsmSBYEi3eA3KZx9eeTL-q",
-      "pdf_drive_id": "1Uch0gk86OqXsmSBYEi3eA3KZx9eeTL-q"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Uch0gk86OqXsmSBYEi3eA3KZx9eeTL-q",
+      "pdf_id": "1Uch0gk86OqXsmSBYEi3eA3KZx9eeTL-q"
     },
     {
       "id": "cls10_Chem_SB_P2",
@@ -802,8 +808,8 @@
       "lessons": 13,
       "file": "index_cls10_Chem_SB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Chem_SB_P2/files/downloads/cls10_Chem_SB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=12khwai0OK8Wb57-LyV5Sf65XtMcx5kME",
-      "pdf_drive_id": "12khwai0OK8Wb57-LyV5Sf65XtMcx5kME"
+      "pdf": "https://drive.google.com/uc?export=download&id=12khwai0OK8Wb57-LyV5Sf65XtMcx5kME",
+      "pdf_id": "12khwai0OK8Wb57-LyV5Sf65XtMcx5kME"
     },
     {
       "id": "cls10_Chem_AB_P1",
@@ -816,8 +822,8 @@
       "lessons": 29,
       "file": "index_cls10_Chem_AB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Chem_AB_P1/files/downloads/cls10_Chem_AB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1XyJID9YE3hBR36Snh_-V2AgSvLtiQuCQ",
-      "pdf_drive_id": "1XyJID9YE3hBR36Snh_-V2AgSvLtiQuCQ"
+      "pdf": "https://drive.google.com/uc?export=download&id=1XyJID9YE3hBR36Snh_-V2AgSvLtiQuCQ",
+      "pdf_id": "1XyJID9YE3hBR36Snh_-V2AgSvLtiQuCQ"
     },
     {
       "id": "cls10_Chem_AB_P2",
@@ -830,8 +836,8 @@
       "lessons": 32,
       "file": "index_cls10_Chem_AB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Chem_AB_P2/files/downloads/cls10_Chem_AB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1ucjdcZBTEuP2bz1o3PK41dxBjaMcUdYF",
-      "pdf_drive_id": "1ucjdcZBTEuP2bz1o3PK41dxBjaMcUdYF"
+      "pdf": "https://drive.google.com/uc?export=download&id=1ucjdcZBTEuP2bz1o3PK41dxBjaMcUdYF",
+      "pdf_id": "1ucjdcZBTEuP2bz1o3PK41dxBjaMcUdYF"
     },
     {
       "id": "cls10_Phys_SB_P1",
@@ -844,8 +850,8 @@
       "lessons": 31,
       "file": "index_cls10_Phys_SB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Phys_SB_P1/files/downloads/cls10_Phys_SB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1hh0bXZ1KTPF64DnohPZLTJumcdB2vShb",
-      "pdf_drive_id": "1hh0bXZ1KTPF64DnohPZLTJumcdB2vShb"
+      "pdf": "https://drive.google.com/uc?export=download&id=1hh0bXZ1KTPF64DnohPZLTJumcdB2vShb",
+      "pdf_id": "1hh0bXZ1KTPF64DnohPZLTJumcdB2vShb"
     },
     {
       "id": "cls10_Physics_Talib_P2",
@@ -858,8 +864,8 @@
       "lessons": 19,
       "file": "index_cls10_Physics_Talib_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Physics_Talib_P2/files/downloads/cls10_Physics_Talib_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1kll7vtjvI_PNRpAq4hoaOyUxECO3DoUI",
-      "pdf_drive_id": "1kll7vtjvI_PNRpAq4hoaOyUxECO3DoUI"
+      "pdf": "https://drive.google.com/uc?export=download&id=1kll7vtjvI_PNRpAq4hoaOyUxECO3DoUI",
+      "pdf_id": "1kll7vtjvI_PNRpAq4hoaOyUxECO3DoUI"
     },
     {
       "id": "cls10_Phys_AB_P1",
@@ -872,8 +878,8 @@
       "lessons": 37,
       "file": "index_cls10_Phys_AB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Phys_AB_P1/files/downloads/cls10_Phys_AB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=12he5rKV8KzXvXzFWCEEf3sGYpHynjZ2u",
-      "pdf_drive_id": "12he5rKV8KzXvXzFWCEEf3sGYpHynjZ2u"
+      "pdf": "https://drive.google.com/uc?export=download&id=12he5rKV8KzXvXzFWCEEf3sGYpHynjZ2u",
+      "pdf_id": "12he5rKV8KzXvXzFWCEEf3sGYpHynjZ2u"
     },
     {
       "id": "cls10_Physics_Nshat_P2",
@@ -886,8 +892,8 @@
       "lessons": 20,
       "file": "index_cls10_Physics_Nshat_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Physics_Nshat_P2/files/downloads/cls10_Physics_Nshat_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1hD1Hgw55l28H5MlpKXjg4ML_yL-ZwLzh",
-      "pdf_drive_id": "1hD1Hgw55l28H5MlpKXjg4ML_yL-ZwLzh"
+      "pdf": "https://drive.google.com/uc?export=download&id=1hD1Hgw55l28H5MlpKXjg4ML_yL-ZwLzh",
+      "pdf_id": "1hD1Hgw55l28H5MlpKXjg4ML_yL-ZwLzh"
     },
     {
       "id": "cls10_IT_P2",
@@ -900,8 +906,8 @@
       "lessons": 5,
       "file": "index_cls10_IT_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_IT_P2/files/downloads/cls10_IT_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1zRO0xfqNt0CrFamIH4uw95YqbuVyVfnb",
-      "pdf_drive_id": "1zRO0xfqNt0CrFamIH4uw95YqbuVyVfnb"
+      "pdf": "https://drive.google.com/uc?export=download&id=1zRO0xfqNt0CrFamIH4uw95YqbuVyVfnb",
+      "pdf_id": "1zRO0xfqNt0CrFamIH4uw95YqbuVyVfnb"
     },
     {
       "id": "Islamic_g10p1_Classical",
@@ -914,8 +920,8 @@
       "lessons": 24,
       "file": "index_Islamic_g10p1_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/Islamic_g10p1_Classical/files/downloads/Islamic_g10p1_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1bgzZj9-HNBXOkGw934N9frv9d1NlFn9m",
-      "pdf_drive_id": "1bgzZj9-HNBXOkGw934N9frv9d1NlFn9m"
+      "pdf": "https://drive.google.com/uc?export=download&id=1bgzZj9-HNBXOkGw934N9frv9d1NlFn9m",
+      "pdf_id": "1bgzZj9-HNBXOkGw934N9frv9d1NlFn9m"
     },
     {
       "id": "Islamic_g10p2",
@@ -928,8 +934,8 @@
       "lessons": 24,
       "file": "index_Islamic_g10p2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/Islamic_g10p2/files/downloads/Islamic_g10p2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1eT-6e__MiDdu5MJQz-UU5zFIKNOyZS8T",
-      "pdf_drive_id": "1eT-6e__MiDdu5MJQz-UU5zFIKNOyZS8T"
+      "pdf": "https://drive.google.com/uc?export=download&id=1eT-6e__MiDdu5MJQz-UU5zFIKNOyZS8T",
+      "pdf_id": "1eT-6e__MiDdu5MJQz-UU5zFIKNOyZS8T"
     },
     {
       "id": "cls10_Skills",
@@ -942,8 +948,8 @@
       "lessons": 9,
       "file": "index_cls10_Skills.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Skills/files/downloads/cls10_Skills.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1LPU6p8nzGEueET_ccm42TeAO451rcbo-",
-      "pdf_drive_id": "1LPU6p8nzGEueET_ccm42TeAO451rcbo-"
+      "pdf": "https://drive.google.com/uc?export=download&id=1LPU6p8nzGEueET_ccm42TeAO451rcbo-",
+      "pdf_id": "1LPU6p8nzGEueET_ccm42TeAO451rcbo-"
     },
     {
       "id": "cls10_Skills_SB",
@@ -956,8 +962,8 @@
       "lessons": 8,
       "file": "index_cls10_Skills_SB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Skills_SB/files/downloads/cls10_Skills_SB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1LC3JNWZXUdB_nA2E1dc8L2yf9qWmDu3y",
-      "pdf_drive_id": "1LC3JNWZXUdB_nA2E1dc8L2yf9qWmDu3y"
+      "pdf": "https://drive.google.com/uc?export=download&id=1LC3JNWZXUdB_nA2E1dc8L2yf9qWmDu3y",
+      "pdf_id": "1LC3JNWZXUdB_nA2E1dc8L2yf9qWmDu3y"
     },
     {
       "id": "cls10_Art",
@@ -970,8 +976,8 @@
       "lessons": 12,
       "file": "index_cls10_Art.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Art/files/downloads/cls10_Art.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1gcfcYV7RQ9CxbszurNp6DFRMp1DSufau",
-      "pdf_drive_id": "1gcfcYV7RQ9CxbszurNp6DFRMp1DSufau"
+      "pdf": "https://drive.google.com/uc?export=download&id=1gcfcYV7RQ9CxbszurNp6DFRMp1DSufau",
+      "pdf_id": "1gcfcYV7RQ9CxbszurNp6DFRMp1DSufau"
     },
     {
       "id": "cls10_Tawjeh",
@@ -984,8 +990,8 @@
       "lessons": 15,
       "file": "index_cls10_Tawjeh.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_Tawjeh/files/downloads/cls10_Tawjeh.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1C5jrfSWu6ygNsg-j0O87sSgcwWSa0oIT",
-      "pdf_drive_id": "1C5jrfSWu6ygNsg-j0O87sSgcwWSa0oIT"
+      "pdf": "https://drive.google.com/uc?export=download&id=1C5jrfSWu6ygNsg-j0O87sSgcwWSa0oIT",
+      "pdf_id": "1C5jrfSWu6ygNsg-j0O87sSgcwWSa0oIT"
     },
     {
       "id": "cls10_msarakAlmehani",
@@ -998,8 +1004,8 @@
       "lessons": 11,
       "file": "index_cls10_msarakAlmehani.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/10/cls10_msarakAlmehani/files/downloads/cls10_msarakAlmehani.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1pYO7V5J8IYfWv8Ykj6NhUZCXHyZ-jkqj",
-      "pdf_drive_id": "1pYO7V5J8IYfWv8Ykj6NhUZCXHyZ-jkqj"
+      "pdf": "https://drive.google.com/uc?export=download&id=1pYO7V5J8IYfWv8Ykj6NhUZCXHyZ-jkqj",
+      "pdf_id": "1pYO7V5J8IYfWv8Ykj6NhUZCXHyZ-jkqj"
     },
     {
       "id": "lugati_jamila_g10p2_Classical",
@@ -1011,7 +1017,9 @@
       "readable": false,
       "lessons": 42,
       "file": "index_lugati_jamila_g10p2_Classical.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/10/lugati_jamila_g10p2_Classical/files/downloads/lugati_jamila_g10p2_Classical.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/10/lugati_jamila_g10p2_Classical/files/downloads/lugati_jamila_g10p2_Classical.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1rwBuI3gfXMubHVsFG3oR8_LS2QB0Er2h",
+      "pdf_id": "1rwBuI3gfXMubHVsFG3oR8_LS2QB0Er2h"
     },
     {
       "id": "lugati_jamila_g9p1_Classical",
@@ -1023,7 +1031,9 @@
       "readable": false,
       "lessons": 46,
       "file": "index_lugati_jamila_g9p1_Classical.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/9/lugati_jamila_g9p1_Classical/files/downloads/lugati_jamila_g9p1_Classical.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/9/lugati_jamila_g9p1_Classical/files/downloads/lugati_jamila_g9p1_Classical.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1Gw3VhgEG0WSZxE_w1jhKsVC4HeFGTUYN",
+      "pdf_id": "1Gw3VhgEG0WSZxE_w1jhKsVC4HeFGTUYN"
     },
     {
       "id": "lugati_jamila_g9p2_Classical",
@@ -1036,8 +1046,8 @@
       "lessons": 44,
       "file": "index_lugati_jamila_g9p2_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/lugati_jamila_g9p2_Classical/files/downloads/lugati_jamila_g9p2_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1sA6dIazFDquk_8zxBMiugczL1HA-NC2c",
-      "pdf_drive_id": "1sA6dIazFDquk_8zxBMiugczL1HA-NC2c"
+      "pdf": "https://drive.google.com/uc?export=download&id=1sA6dIazFDquk_8zxBMiugczL1HA-NC2c",
+      "pdf_id": "1sA6dIazFDquk_8zxBMiugczL1HA-NC2c"
     },
     {
       "id": "muunis_g11p1_vol1_Classical",
@@ -1050,8 +1060,8 @@
       "lessons": 36,
       "file": "index_muunis_g11p1_vol1_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/muunis_g11p1_vol1_Classical/files/downloads/muunis_g11p1_vol1_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1yfp-obQYl6aC3KABk-FwQiuhkfrqn2w6",
-      "pdf_drive_id": "1yfp-obQYl6aC3KABk-FwQiuhkfrqn2w6"
+      "pdf": "https://drive.google.com/uc?export=download&id=1yfp-obQYl6aC3KABk-FwQiuhkfrqn2w6",
+      "pdf_id": "1yfp-obQYl6aC3KABk-FwQiuhkfrqn2w6"
     },
     {
       "id": "mufeed_g11_Classical",
@@ -1064,8 +1074,8 @@
       "lessons": 40,
       "file": "index_mufeed_g11_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/mufeed_g11_Classical/files/downloads/mufeed_g11_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1AGq7HB7em4jCE40rSqz51M7kHn6L6GVw",
-      "pdf_drive_id": "1AGq7HB7em4jCE40rSqz51M7kHn6L6GVw"
+      "pdf": "https://drive.google.com/uc?export=download&id=1AGq7HB7em4jCE40rSqz51M7kHn6L6GVw",
+      "pdf_id": "1AGq7HB7em4jCE40rSqz51M7kHn6L6GVw"
     },
     {
       "id": "cls11_p1_islamic",
@@ -1077,7 +1087,9 @@
       "readable": false,
       "lessons": 29,
       "file": "index_cls11_p1_islamic.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_p1_islamic/files/downloads/cls11_p1_islamic.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_p1_islamic/files/downloads/cls11_p1_islamic.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=15-s6K7H7JixsKyk-8nRioeJHzvzDP3jM",
+      "pdf_id": "15-s6K7H7JixsKyk-8nRioeJHzvzDP3jM"
     },
     {
       "id": "Islamic_g11p2_Classical",
@@ -1090,8 +1102,8 @@
       "lessons": 27,
       "file": "index_Islamic_g11p2_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/Islamic_g11p2_Classical/files/downloads/Islamic_g11p2_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=15v2pV60vFjCVTBIX-eP3jEI5SqGrFrLC",
-      "pdf_drive_id": "15v2pV60vFjCVTBIX-eP3jEI5SqGrFrLC"
+      "pdf": "https://drive.google.com/uc?export=download&id=15v2pV60vFjCVTBIX-eP3jEI5SqGrFrLC",
+      "pdf_id": "15v2pV60vFjCVTBIX-eP3jEI5SqGrFrLC"
     },
     {
       "id": "cls11_ArabicMunes_P2",
@@ -1104,8 +1116,8 @@
       "lessons": 39,
       "file": "index_cls11_ArabicMunes_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_ArabicMunes_P2/files/downloads/cls11_ArabicMunes_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1upUqVB-qgVVE5sqTpOd4BLCM5AYMZVrB",
-      "pdf_drive_id": "1upUqVB-qgVVE5sqTpOd4BLCM5AYMZVrB"
+      "pdf": "https://drive.google.com/uc?export=download&id=1upUqVB-qgVVE5sqTpOd4BLCM5AYMZVrB",
+      "pdf_id": "1upUqVB-qgVVE5sqTpOd4BLCM5AYMZVrB"
     },
     {
       "id": "cls11_Bio_P1",
@@ -1118,8 +1130,8 @@
       "lessons": 26,
       "file": "index_cls11_Bio_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Bio_P1/files/downloads/cls11_Bio_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1-0xMxogx6K_VWUgs71NTzM3Q1COKF1sh",
-      "pdf_drive_id": "1-0xMxogx6K_VWUgs71NTzM3Q1COKF1sh"
+      "pdf": "https://drive.google.com/uc?export=download&id=1-0xMxogx6K_VWUgs71NTzM3Q1COKF1sh",
+      "pdf_id": "1-0xMxogx6K_VWUgs71NTzM3Q1COKF1sh"
     },
     {
       "id": "cls11_Bio_P2",
@@ -1132,8 +1144,8 @@
       "lessons": 15,
       "file": "index_cls11_Bio_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Bio_P2/files/downloads/cls11_Bio_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1GWuJhGnt0UxiEuErFuAJi6_tacwWXCjX",
-      "pdf_drive_id": "1GWuJhGnt0UxiEuErFuAJi6_tacwWXCjX"
+      "pdf": "https://drive.google.com/uc?export=download&id=1GWuJhGnt0UxiEuErFuAJi6_tacwWXCjX",
+      "pdf_id": "1GWuJhGnt0UxiEuErFuAJi6_tacwWXCjX"
     },
     {
       "id": "cls11_BioWB_P1",
@@ -1146,8 +1158,8 @@
       "lessons": 30,
       "file": "index_cls11_BioWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_BioWB_P1/files/downloads/cls11_BioWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1rjxN3I3MdbyI4tHbKxuU8tOL68leH6J2",
-      "pdf_drive_id": "1rjxN3I3MdbyI4tHbKxuU8tOL68leH6J2"
+      "pdf": "https://drive.google.com/uc?export=download&id=1rjxN3I3MdbyI4tHbKxuU8tOL68leH6J2",
+      "pdf_id": "1rjxN3I3MdbyI4tHbKxuU8tOL68leH6J2"
     },
     {
       "id": "cls11_BioWB_P2",
@@ -1160,8 +1172,8 @@
       "lessons": 26,
       "file": "index_cls11_BioWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_BioWB_P2/files/downloads/cls11_BioWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=14Ns9QL47-SFVg1Ug2TFmPXr1rkv0cxsQ",
-      "pdf_drive_id": "14Ns9QL47-SFVg1Ug2TFmPXr1rkv0cxsQ"
+      "pdf": "https://drive.google.com/uc?export=download&id=14Ns9QL47-SFVg1Ug2TFmPXr1rkv0cxsQ",
+      "pdf_id": "14Ns9QL47-SFVg1Ug2TFmPXr1rkv0cxsQ"
     },
     {
       "id": "cls11_ChemCB_P1",
@@ -1174,8 +1186,8 @@
       "lessons": 27,
       "file": "index_cls11_ChemCB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_ChemCB_P1/files/downloads/cls11_ChemCB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=16IzRuQJVTzLvJir_hK_lZxGCDmzP7GVK",
-      "pdf_drive_id": "16IzRuQJVTzLvJir_hK_lZxGCDmzP7GVK"
+      "pdf": "https://drive.google.com/uc?export=download&id=16IzRuQJVTzLvJir_hK_lZxGCDmzP7GVK",
+      "pdf_id": "16IzRuQJVTzLvJir_hK_lZxGCDmzP7GVK"
     },
     {
       "id": "cls11_ChemWB_P1",
@@ -1188,8 +1200,8 @@
       "lessons": 30,
       "file": "index_cls11_ChemWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_ChemWB_P1/files/downloads/cls11_ChemWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1svj-kn-Qu3LFZXcmjWaW3iFAEhdAaAGZ",
-      "pdf_drive_id": "1svj-kn-Qu3LFZXcmjWaW3iFAEhdAaAGZ"
+      "pdf": "https://drive.google.com/uc?export=download&id=1svj-kn-Qu3LFZXcmjWaW3iFAEhdAaAGZ",
+      "pdf_id": "1svj-kn-Qu3LFZXcmjWaW3iFAEhdAaAGZ"
     },
     {
       "id": "cls11_ChemCB_P2",
@@ -1202,8 +1214,8 @@
       "lessons": 20,
       "file": "index_cls11_ChemCB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_ChemCB_P2/files/downloads/cls11_ChemCB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1_qixPgDl30bPO530DyXiU8ZjIJFGQz8t",
-      "pdf_drive_id": "1_qixPgDl30bPO530DyXiU8ZjIJFGQz8t"
+      "pdf": "https://drive.google.com/uc?export=download&id=1_qixPgDl30bPO530DyXiU8ZjIJFGQz8t",
+      "pdf_id": "1_qixPgDl30bPO530DyXiU8ZjIJFGQz8t"
     },
     {
       "id": "cls11_ChemWB_P2",
@@ -1216,8 +1228,8 @@
       "lessons": 28,
       "file": "index_cls11_ChemWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_ChemWB_P2/files/downloads/cls11_ChemWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1pvXk8npxeo0zlsX8BiHoDmz_cgphazwu",
-      "pdf_drive_id": "1pvXk8npxeo0zlsX8BiHoDmz_cgphazwu"
+      "pdf": "https://drive.google.com/uc?export=download&id=1pvXk8npxeo0zlsX8BiHoDmz_cgphazwu",
+      "pdf_id": "1pvXk8npxeo0zlsX8BiHoDmz_cgphazwu"
     },
     {
       "id": "cls11_Phys_P1",
@@ -1230,8 +1242,8 @@
       "lessons": 38,
       "file": "index_cls11_Phys_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Phys_P1/files/downloads/cls11_Phys_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=12qBRRTeIzwmBhBMO7Rl_mZaZFdOcq6lr",
-      "pdf_drive_id": "12qBRRTeIzwmBhBMO7Rl_mZaZFdOcq6lr"
+      "pdf": "https://drive.google.com/uc?export=download&id=12qBRRTeIzwmBhBMO7Rl_mZaZFdOcq6lr",
+      "pdf_id": "12qBRRTeIzwmBhBMO7Rl_mZaZFdOcq6lr"
     },
     {
       "id": "cls11_PhysWB_P1",
@@ -1244,8 +1256,8 @@
       "lessons": 26,
       "file": "index_cls11_PhysWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_PhysWB_P1/files/downloads/cls11_PhysWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Rc-DzKiGwGi4CvC_GVKf8kKcwzdGEfV9",
-      "pdf_drive_id": "1Rc-DzKiGwGi4CvC_GVKf8kKcwzdGEfV9"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Rc-DzKiGwGi4CvC_GVKf8kKcwzdGEfV9",
+      "pdf_id": "1Rc-DzKiGwGi4CvC_GVKf8kKcwzdGEfV9"
     },
     {
       "id": "cls11_Phys_P2",
@@ -1258,8 +1270,8 @@
       "lessons": 36,
       "file": "index_cls11_Phys_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Phys_P2/files/downloads/cls11_Phys_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1zEtj2eyLTNUR2niG25kOu95A_e7lSxo3",
-      "pdf_drive_id": "1zEtj2eyLTNUR2niG25kOu95A_e7lSxo3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1zEtj2eyLTNUR2niG25kOu95A_e7lSxo3",
+      "pdf_id": "1zEtj2eyLTNUR2niG25kOu95A_e7lSxo3"
     },
     {
       "id": "cls11_PhysWB_P2",
@@ -1272,8 +1284,8 @@
       "lessons": 22,
       "file": "index_cls11_PhysWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_PhysWB_P2/files/downloads/cls11_PhysWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1wIRLXxvD7sR_r9h0ZJh2UCYztIPnH3fU",
-      "pdf_drive_id": "1wIRLXxvD7sR_r9h0ZJh2UCYztIPnH3fU"
+      "pdf": "https://drive.google.com/uc?export=download&id=1wIRLXxvD7sR_r9h0ZJh2UCYztIPnH3fU",
+      "pdf_id": "1wIRLXxvD7sR_r9h0ZJh2UCYztIPnH3fU"
     },
     {
       "id": "cls11_Student_Science_Environment",
@@ -1286,8 +1298,8 @@
       "lessons": 11,
       "file": "index_cls11_Student_Science_Environment.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Student_Science_Environment/files/downloads/cls11_Student_Science_Environment.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1GxFH9pm12upGL_biZM389BRBZSjvvNhq",
-      "pdf_drive_id": "1GxFH9pm12upGL_biZM389BRBZSjvvNhq"
+      "pdf": "https://drive.google.com/uc?export=download&id=1GxFH9pm12upGL_biZM389BRBZSjvvNhq",
+      "pdf_id": "1GxFH9pm12upGL_biZM389BRBZSjvvNhq"
     },
     {
       "id": "cls11_Student_Science_Environment_P2",
@@ -1299,7 +1311,9 @@
       "readable": true,
       "lessons": 10,
       "file": "index_cls11_Student_Science_Environment_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Student_Science_Environment_P2/files/downloads/cls11_Student_Science_Environment_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Student_Science_Environment_P2/files/downloads/cls11_Student_Science_Environment_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1GxFH9pm12upGL_biZM389BRBZSjvvNhq",
+      "pdf_id": "1GxFH9pm12upGL_biZM389BRBZSjvvNhq"
     },
     {
       "id": "cls11_EnvironmentSciences_Practical_Experiments_Activities_S1_book",
@@ -1312,8 +1326,8 @@
       "lessons": 22,
       "file": "index_cls11_EnvironmentSciences_Practical_Experiments_Activities_S1_book.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_EnvironmentSciences_Practical_Experiments_Activities_S1_book/files/downloads/cls11_EnvironmentSciences_Practical_Experiments_Activities_S1_book.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=10Y7XeKO3TXDNnMFgo6HVqfQ83WRSU0M7",
-      "pdf_drive_id": "10Y7XeKO3TXDNnMFgo6HVqfQ83WRSU0M7"
+      "pdf": "https://drive.google.com/uc?export=download&id=10Y7XeKO3TXDNnMFgo6HVqfQ83WRSU0M7",
+      "pdf_id": "10Y7XeKO3TXDNnMFgo6HVqfQ83WRSU0M7"
     },
     {
       "id": "cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book",
@@ -1326,8 +1340,8 @@
       "lessons": 17,
       "file": "index_cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book/files/downloads/cls11_EnvironmentSciences_Practical_Experiments_Activities_S2_book.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1qcr5SeiiJs5tbM__yX2jSToS9lmvnb1q",
-      "pdf_drive_id": "1qcr5SeiiJs5tbM__yX2jSToS9lmvnb1q"
+      "pdf": "https://drive.google.com/uc?export=download&id=1qcr5SeiiJs5tbM__yX2jSToS9lmvnb1q",
+      "pdf_id": "1qcr5SeiiJs5tbM__yX2jSToS9lmvnb1q"
     },
     {
       "id": "cls11_MathBasicStd_P1",
@@ -1340,8 +1354,8 @@
       "lessons": 30,
       "file": "index_cls11_MathBasicStd_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathBasicStd_P1/files/downloads/cls11_MathBasicStd_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1EY-lXUGfIYnk8E7ssvUXXl6cub-ygKPX",
-      "pdf_drive_id": "1EY-lXUGfIYnk8E7ssvUXXl6cub-ygKPX"
+      "pdf": "https://drive.google.com/uc?export=download&id=1EY-lXUGfIYnk8E7ssvUXXl6cub-ygKPX",
+      "pdf_id": "1EY-lXUGfIYnk8E7ssvUXXl6cub-ygKPX"
     },
     {
       "id": "cls11_MathBasicWB_P1",
@@ -1354,8 +1368,8 @@
       "lessons": 26,
       "file": "index_cls11_MathBasicWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathBasicWB_P1/files/downloads/cls11_MathBasicWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1cFhjsw1RY-HWTB5iYZGHdMyQd_dQXshe",
-      "pdf_drive_id": "1cFhjsw1RY-HWTB5iYZGHdMyQd_dQXshe"
+      "pdf": "https://drive.google.com/uc?export=download&id=1cFhjsw1RY-HWTB5iYZGHdMyQd_dQXshe",
+      "pdf_id": "1cFhjsw1RY-HWTB5iYZGHdMyQd_dQXshe"
     },
     {
       "id": "cls11_MathBasicStd_P2",
@@ -1368,8 +1382,8 @@
       "lessons": 26,
       "file": "index_cls11_MathBasicStd_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathBasicStd_P2/files/downloads/cls11_MathBasicStd_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1MuYLpkZnFoXip0i8TYauBXjBjCYtdqH8",
-      "pdf_drive_id": "1MuYLpkZnFoXip0i8TYauBXjBjCYtdqH8"
+      "pdf": "https://drive.google.com/uc?export=download&id=1MuYLpkZnFoXip0i8TYauBXjBjCYtdqH8",
+      "pdf_id": "1MuYLpkZnFoXip0i8TYauBXjBjCYtdqH8"
     },
     {
       "id": "cls11_MathBasicWB_P2",
@@ -1382,8 +1396,8 @@
       "lessons": 23,
       "file": "index_cls11_MathBasicWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathBasicWB_P2/files/downloads/cls11_MathBasicWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1b_90o8aggwEaTuf8H8dypEWKMZmA0mJ2",
-      "pdf_drive_id": "1b_90o8aggwEaTuf8H8dypEWKMZmA0mJ2"
+      "pdf": "https://drive.google.com/uc?export=download&id=1b_90o8aggwEaTuf8H8dypEWKMZmA0mJ2",
+      "pdf_id": "1b_90o8aggwEaTuf8H8dypEWKMZmA0mJ2"
     },
     {
       "id": "cls11_MathAdvanceStd_P1",
@@ -1396,8 +1410,8 @@
       "lessons": 40,
       "file": "index_cls11_MathAdvanceStd_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathAdvanceStd_P1/files/downloads/cls11_MathAdvanceStd_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1ty0fAiipNRdNzGsB2i9Oh590_Ja69yM7",
-      "pdf_drive_id": "1ty0fAiipNRdNzGsB2i9Oh590_Ja69yM7"
+      "pdf": "https://drive.google.com/uc?export=download&id=1ty0fAiipNRdNzGsB2i9Oh590_Ja69yM7",
+      "pdf_id": "1ty0fAiipNRdNzGsB2i9Oh590_Ja69yM7"
     },
     {
       "id": "cls11_MathAdvanceWB_P1",
@@ -1410,8 +1424,8 @@
       "lessons": 38,
       "file": "index_cls11_MathAdvanceWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathAdvanceWB_P1/files/downloads/cls11_MathAdvanceWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1DRyky8onPgWTgcH9nc-8eChmnzDjqkEF",
-      "pdf_drive_id": "1DRyky8onPgWTgcH9nc-8eChmnzDjqkEF"
+      "pdf": "https://drive.google.com/uc?export=download&id=1DRyky8onPgWTgcH9nc-8eChmnzDjqkEF",
+      "pdf_id": "1DRyky8onPgWTgcH9nc-8eChmnzDjqkEF"
     },
     {
       "id": "cls11_MathAdvanceStd_P2",
@@ -1424,8 +1438,8 @@
       "lessons": 37,
       "file": "index_cls11_MathAdvanceStd_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathAdvanceStd_P2/files/downloads/cls11_MathAdvanceStd_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1uagDo8BbgNJaud5STTWjNC8xR3UI80nh",
-      "pdf_drive_id": "1uagDo8BbgNJaud5STTWjNC8xR3UI80nh"
+      "pdf": "https://drive.google.com/uc?export=download&id=1uagDo8BbgNJaud5STTWjNC8xR3UI80nh",
+      "pdf_id": "1uagDo8BbgNJaud5STTWjNC8xR3UI80nh"
     },
     {
       "id": "cls11_MathAdvanceWB_P2",
@@ -1438,8 +1452,8 @@
       "lessons": 36,
       "file": "index_cls11_MathAdvanceWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_MathAdvanceWB_P2/files/downloads/cls11_MathAdvanceWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1jRyAu0q_efHX0Bdpsa2TL6K6HQ_xzR7_",
-      "pdf_drive_id": "1jRyAu0q_efHX0Bdpsa2TL6K6HQ_xzR7_"
+      "pdf": "https://drive.google.com/uc?export=download&id=1jRyAu0q_efHX0Bdpsa2TL6K6HQ_xzR7_",
+      "pdf_id": "1jRyAu0q_efHX0Bdpsa2TL6K6HQ_xzR7_"
     },
     {
       "id": "english_courseb_g11p1_Classical",
@@ -1452,8 +1466,8 @@
       "lessons": 38,
       "file": "index_english_courseb_g11p1_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/english_courseb_g11p1_Classical/files/downloads/english_courseb_g11p1_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1l3_Vt02VjLBXrVG24m4bAlZf0eW8n8PW",
-      "pdf_drive_id": "1l3_Vt02VjLBXrVG24m4bAlZf0eW8n8PW"
+      "pdf": "https://drive.google.com/uc?export=download&id=1l3_Vt02VjLBXrVG24m4bAlZf0eW8n8PW",
+      "pdf_id": "1l3_Vt02VjLBXrVG24m4bAlZf0eW8n8PW"
     },
     {
       "id": "english_courseb_g11p2_Classical",
@@ -1466,8 +1480,8 @@
       "lessons": 38,
       "file": "index_english_courseb_g11p2_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/english_courseb_g11p2_Classical/files/downloads/english_courseb_g11p2_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1SAdhxE_B_20j2mp9zGoqaiWtHI_nztfX",
-      "pdf_drive_id": "1SAdhxE_B_20j2mp9zGoqaiWtHI_nztfX"
+      "pdf": "https://drive.google.com/uc?export=download&id=1SAdhxE_B_20j2mp9zGoqaiWtHI_nztfX",
+      "pdf_id": "1SAdhxE_B_20j2mp9zGoqaiWtHI_nztfX"
     },
     {
       "id": "english_workb_g11p1_Classical",
@@ -1480,8 +1494,8 @@
       "lessons": 38,
       "file": "index_english_workb_g11p1_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/english_workb_g11p1_Classical/files/downloads/english_workb_g11p1_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1xa26bV7vtE8ORHZvjoaiyhZyelm1IUxq",
-      "pdf_drive_id": "1xa26bV7vtE8ORHZvjoaiyhZyelm1IUxq"
+      "pdf": "https://drive.google.com/uc?export=download&id=1xa26bV7vtE8ORHZvjoaiyhZyelm1IUxq",
+      "pdf_id": "1xa26bV7vtE8ORHZvjoaiyhZyelm1IUxq"
     },
     {
       "id": "cls11_wb_11B",
@@ -1494,8 +1508,8 @@
       "lessons": 39,
       "file": "index_cls11_wb_11B.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_wb_11B/files/downloads/cls11_wb_11B.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1YO3ydSDF_bH9jSzBIrPFmron0gMMLaOg",
-      "pdf_drive_id": "1YO3ydSDF_bH9jSzBIrPFmron0gMMLaOg"
+      "pdf": "https://drive.google.com/uc?export=download&id=1YO3ydSDF_bH9jSzBIrPFmron0gMMLaOg",
+      "pdf_id": "1YO3ydSDF_bH9jSzBIrPFmron0gMMLaOg"
     },
     {
       "id": "cls11_Insights2_SB",
@@ -1508,8 +1522,8 @@
       "lessons": 66,
       "file": "index_cls11_Insights2_SB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Insights2_SB/files/downloads/cls11_Insights2_SB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1mwYxzLVWSvc8e5BiQALNvPu6dQOhDTax",
-      "pdf_drive_id": "1mwYxzLVWSvc8e5BiQALNvPu6dQOhDTax"
+      "pdf": "https://drive.google.com/uc?export=download&id=1mwYxzLVWSvc8e5BiQALNvPu6dQOhDTax",
+      "pdf_id": "1mwYxzLVWSvc8e5BiQALNvPu6dQOhDTax"
     },
     {
       "id": "cls11_Insights2_WB",
@@ -1522,8 +1536,8 @@
       "lessons": 70,
       "file": "index_cls11_Insights2_WB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Insights2_WB/files/downloads/cls11_Insights2_WB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1jkxYHVWpPgx5qD_gSkuYkmc8EahEG_of",
-      "pdf_drive_id": "1jkxYHVWpPgx5qD_gSkuYkmc8EahEG_of"
+      "pdf": "https://drive.google.com/uc?export=download&id=1jkxYHVWpPgx5qD_gSkuYkmc8EahEG_of",
+      "pdf_id": "1jkxYHVWpPgx5qD_gSkuYkmc8EahEG_of"
     },
     {
       "id": "G11_story_reader_Classical",
@@ -1536,8 +1550,8 @@
       "lessons": 24,
       "file": "index_G11_story_reader_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/G11%20story%20reader_Classical/files/downloads/G11%20story%20reader_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1zxi7VTS5UqZdDbN1HCboreqvzR59PEfe",
-      "pdf_drive_id": "1zxi7VTS5UqZdDbN1HCboreqvzR59PEfe"
+      "pdf": "https://drive.google.com/uc?export=download&id=1zxi7VTS5UqZdDbN1HCboreqvzR59PEfe",
+      "pdf_id": "1zxi7VTS5UqZdDbN1HCboreqvzR59PEfe"
     },
     {
       "id": "cls11_Watani",
@@ -1550,8 +1564,8 @@
       "lessons": 13,
       "file": "index_cls11_Watani.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Watani/files/downloads/cls11_Watani.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1scy7j7pzffTKqKCfhtE7bnPlcbxCPDLr",
-      "pdf_drive_id": "1scy7j7pzffTKqKCfhtE7bnPlcbxCPDLr"
+      "pdf": "https://drive.google.com/uc?export=download&id=1scy7j7pzffTKqKCfhtE7bnPlcbxCPDLr",
+      "pdf_id": "1scy7j7pzffTKqKCfhtE7bnPlcbxCPDLr"
     },
     {
       "id": "cls11_hadhara_Alislamia",
@@ -1563,7 +1577,9 @@
       "readable": true,
       "lessons": 15,
       "file": "index_cls11_hadhara_Alislamia.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_hadhara_Alislamia/files/downloads/cls11_hadhara_Alislamia.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_hadhara_Alislamia/files/downloads/cls11_hadhara_Alislamia.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=19vqriI0DH8IvW7iGxpLFdrirB6--IYMY",
+      "pdf_id": "19vqriI0DH8IvW7iGxpLFdrirB6--IYMY"
     },
     {
       "id": "geograp_iktisad_g11_Classical",
@@ -1576,8 +1592,8 @@
       "lessons": 16,
       "file": "index_geograp_iktisad_g11_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/geograp_iktisad_g11_Classical/files/downloads/geograp_iktisad_g11_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1OF9mKJL06NmJpmtfWLzucWLo_2iMpCCd",
-      "pdf_drive_id": "1OF9mKJL06NmJpmtfWLzucWLo_2iMpCCd"
+      "pdf": "https://drive.google.com/uc?export=download&id=1OF9mKJL06NmJpmtfWLzucWLo_2iMpCCd",
+      "pdf_id": "1OF9mKJL06NmJpmtfWLzucWLo_2iMpCCd"
     },
     {
       "id": "cls11_Art",
@@ -1590,8 +1606,8 @@
       "lessons": 18,
       "file": "index_cls11_Art.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_Art/files/downloads/cls11_Art.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1snZogy5fzYrlD0_ciIBQl5aUFOtMgb-J",
-      "pdf_drive_id": "1snZogy5fzYrlD0_ciIBQl5aUFOtMgb-J"
+      "pdf": "https://drive.google.com/uc?export=download&id=1snZogy5fzYrlD0_ciIBQl5aUFOtMgb-J",
+      "pdf_id": "1snZogy5fzYrlD0_ciIBQl5aUFOtMgb-J"
     },
     {
       "id": "cls12_islamiya_p1",
@@ -1604,8 +1620,8 @@
       "lessons": 34,
       "file": "index_cls12_islamiya_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_islamiya_p1/files/downloads/cls12_islamiya_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1CHfq4RwyxFGQAl8x71ahhbAvyoL3Xduc",
-      "pdf_drive_id": "1CHfq4RwyxFGQAl8x71ahhbAvyoL3Xduc"
+      "pdf": "https://drive.google.com/uc?export=download&id=1CHfq4RwyxFGQAl8x71ahhbAvyoL3Xduc",
+      "pdf_id": "1CHfq4RwyxFGQAl8x71ahhbAvyoL3Xduc"
     },
     {
       "id": "Islamic_g12p2_Classical",
@@ -1618,8 +1634,8 @@
       "lessons": 29,
       "file": "index_Islamic_g12p2_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/Islamic_g12p2_Classical/files/downloads/Islamic_g12p2_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1lwlDYP4svC11Ao6nyrGu2gPsufl1h0EI",
-      "pdf_drive_id": "1lwlDYP4svC11Ao6nyrGu2gPsufl1h0EI"
+      "pdf": "https://drive.google.com/uc?export=download&id=1lwlDYP4svC11Ao6nyrGu2gPsufl1h0EI",
+      "pdf_id": "1lwlDYP4svC11Ao6nyrGu2gPsufl1h0EI"
     },
     {
       "id": "cls12_Almufeed",
@@ -1632,8 +1648,8 @@
       "lessons": 33,
       "file": "index_cls12_Almufeed.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Almufeed/files/downloads/cls12_Almufeed.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1QfQpZ_Ff8IZu2YBbn5BHF5g7iOCPP9zN",
-      "pdf_drive_id": "1QfQpZ_Ff8IZu2YBbn5BHF5g7iOCPP9zN"
+      "pdf": "https://drive.google.com/uc?export=download&id=1QfQpZ_Ff8IZu2YBbn5BHF5g7iOCPP9zN",
+      "pdf_id": "1QfQpZ_Ff8IZu2YBbn5BHF5g7iOCPP9zN"
     },
     {
       "id": "cls12_Muunis_P1",
@@ -1646,8 +1662,8 @@
       "lessons": 37,
       "file": "index_cls12_Muunis_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Muunis_P1/files/downloads/cls12_Muunis_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1bGepK9tZAVq83GnXk-FG5u6CIZWH2ClD",
-      "pdf_drive_id": "1bGepK9tZAVq83GnXk-FG5u6CIZWH2ClD"
+      "pdf": "https://drive.google.com/uc?export=download&id=1bGepK9tZAVq83GnXk-FG5u6CIZWH2ClD",
+      "pdf_id": "1bGepK9tZAVq83GnXk-FG5u6CIZWH2ClD"
     },
     {
       "id": "cls12_Muunis_P2",
@@ -1660,8 +1676,8 @@
       "lessons": 35,
       "file": "index_cls12_Muunis_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Muunis_P2/files/downloads/cls12_Muunis_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1sTQLU2Lhbh9Tq1T5PhycnCxL7qzFw8gY",
-      "pdf_drive_id": "1sTQLU2Lhbh9Tq1T5PhycnCxL7qzFw8gY"
+      "pdf": "https://drive.google.com/uc?export=download&id=1sTQLU2Lhbh9Tq1T5PhycnCxL7qzFw8gY",
+      "pdf_id": "1sTQLU2Lhbh9Tq1T5PhycnCxL7qzFw8gY"
     },
     {
       "id": "cls12_cb_12A",
@@ -1674,8 +1690,8 @@
       "lessons": 25,
       "file": "index_cls12_cb_12A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_cb_12A/files/downloads/cls12_cb_12A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1k_DFUFrXIiSfPaRBEOFuaaurdYf8T1Kd",
-      "pdf_drive_id": "1k_DFUFrXIiSfPaRBEOFuaaurdYf8T1Kd"
+      "pdf": "https://drive.google.com/uc?export=download&id=1k_DFUFrXIiSfPaRBEOFuaaurdYf8T1Kd",
+      "pdf_id": "1k_DFUFrXIiSfPaRBEOFuaaurdYf8T1Kd"
     },
     {
       "id": "english_courseb_g12p2_Classical",
@@ -1688,8 +1704,8 @@
       "lessons": 37,
       "file": "index_english_courseb_g12p2_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/english_courseb_g12p2_Classical/files/downloads/english_courseb_g12p2_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=19hce4eOxIHAEKfYc7YriavFTfOU1Xuxj",
-      "pdf_drive_id": "19hce4eOxIHAEKfYc7YriavFTfOU1Xuxj"
+      "pdf": "https://drive.google.com/uc?export=download&id=19hce4eOxIHAEKfYc7YriavFTfOU1Xuxj",
+      "pdf_id": "19hce4eOxIHAEKfYc7YriavFTfOU1Xuxj"
     },
     {
       "id": "cls12_wb_12A",
@@ -1702,8 +1718,8 @@
       "lessons": 13,
       "file": "index_cls12_wb_12A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_wb_12A/files/downloads/cls12_wb_12A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1X49RqL9cHmWWGk_-xWAYR1crTC1h0qTN",
-      "pdf_drive_id": "1X49RqL9cHmWWGk_-xWAYR1crTC1h0qTN"
+      "pdf": "https://drive.google.com/uc?export=download&id=1X49RqL9cHmWWGk_-xWAYR1crTC1h0qTN",
+      "pdf_id": "1X49RqL9cHmWWGk_-xWAYR1crTC1h0qTN"
     },
     {
       "id": "english_workb_g12p2_Classical",
@@ -1716,8 +1732,8 @@
       "lessons": 40,
       "file": "index_english_workb_g12p2_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/english_workb_g12p2_Classical/files/downloads/english_workb_g12p2_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1LbmYuqaFnMBAxMDNFk96GZWKOvw9f5Ww",
-      "pdf_drive_id": "1LbmYuqaFnMBAxMDNFk96GZWKOvw9f5Ww"
+      "pdf": "https://drive.google.com/uc?export=download&id=1LbmYuqaFnMBAxMDNFk96GZWKOvw9f5Ww",
+      "pdf_id": "1LbmYuqaFnMBAxMDNFk96GZWKOvw9f5Ww"
     },
     {
       "id": "cls12_Insights3_SB",
@@ -1730,8 +1746,8 @@
       "lessons": 26,
       "file": "index_cls12_Insights3_SB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Insights3_SB/files/downloads/cls12_Insights3_SB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1UOkqqWqgtOWsgWxkd5a7XrGegdqukN_-",
-      "pdf_drive_id": "1UOkqqWqgtOWsgWxkd5a7XrGegdqukN_-"
+      "pdf": "https://drive.google.com/uc?export=download&id=1UOkqqWqgtOWsgWxkd5a7XrGegdqukN_-",
+      "pdf_id": "1UOkqqWqgtOWsgWxkd5a7XrGegdqukN_-"
     },
     {
       "id": "cls12_Insights3_WB",
@@ -1744,8 +1760,8 @@
       "lessons": 64,
       "file": "index_cls12_Insights3_WB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Insights3_WB/files/downloads/cls12_Insights3_WB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1usaPKfH6qyM7GZDWHzfoE6CksExY5X9n",
-      "pdf_drive_id": "1usaPKfH6qyM7GZDWHzfoE6CksExY5X9n"
+      "pdf": "https://drive.google.com/uc?export=download&id=1usaPKfH6qyM7GZDWHzfoE6CksExY5X9n",
+      "pdf_id": "1usaPKfH6qyM7GZDWHzfoE6CksExY5X9n"
     },
     {
       "id": "cls12_MathAdvanceStd_P1",
@@ -1757,7 +1773,9 @@
       "readable": true,
       "lessons": 29,
       "file": "index_cls12_MathAdvanceStd_P1.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathAdvanceStd_P1/files/downloads/cls12_MathAdvanceStd_P1.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathAdvanceStd_P1/files/downloads/cls12_MathAdvanceStd_P1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1uagDo8BbgNJaud5STTWjNC8xR3UI80nh",
+      "pdf_id": "1uagDo8BbgNJaud5STTWjNC8xR3UI80nh"
     },
     {
       "id": "cls12_MathAdvanceWB_P1",
@@ -1770,8 +1788,8 @@
       "lessons": 24,
       "file": "index_cls12_MathAdvanceWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathAdvanceWB_P1/files/downloads/cls12_MathAdvanceWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1eoOl9_vlohH9ncheJCxN8K2TEdhLFZkj",
-      "pdf_drive_id": "1eoOl9_vlohH9ncheJCxN8K2TEdhLFZkj"
+      "pdf": "https://drive.google.com/uc?export=download&id=1eoOl9_vlohH9ncheJCxN8K2TEdhLFZkj",
+      "pdf_id": "1eoOl9_vlohH9ncheJCxN8K2TEdhLFZkj"
     },
     {
       "id": "cls12_MathAdvanceCB_P2",
@@ -1784,8 +1802,8 @@
       "lessons": 28,
       "file": "index_cls12_MathAdvanceCB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathAdvanceCB_P2/files/downloads/cls12_MathAdvanceCB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=12aJ-MGuUguUE3ShjK5fiOkRLdxXw7lAw",
-      "pdf_drive_id": "12aJ-MGuUguUE3ShjK5fiOkRLdxXw7lAw"
+      "pdf": "https://drive.google.com/uc?export=download&id=12aJ-MGuUguUE3ShjK5fiOkRLdxXw7lAw",
+      "pdf_id": "12aJ-MGuUguUE3ShjK5fiOkRLdxXw7lAw"
     },
     {
       "id": "cls12_MathAdvanceWB_P2",
@@ -1797,7 +1815,9 @@
       "readable": false,
       "lessons": 27,
       "file": "index_cls12_MathAdvanceWB_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathAdvanceWB_P2/files/downloads/cls12_MathAdvanceWB_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathAdvanceWB_P2/files/downloads/cls12_MathAdvanceWB_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1eoOl9_vlohH9ncheJCxN8K2TEdhLFZkj",
+      "pdf_id": "1eoOl9_vlohH9ncheJCxN8K2TEdhLFZkj"
     },
     {
       "id": "cls12_MathBasicWB_P2",
@@ -1810,8 +1830,8 @@
       "lessons": 17,
       "file": "index_cls12_MathBasicWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathBasicWB_P2/files/downloads/cls12_MathBasicWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1gS486ZA153kQllj1_9EhoxU2zUBAlM4a",
-      "pdf_drive_id": "1gS486ZA153kQllj1_9EhoxU2zUBAlM4a"
+      "pdf": "https://drive.google.com/uc?export=download&id=1gS486ZA153kQllj1_9EhoxU2zUBAlM4a",
+      "pdf_id": "1gS486ZA153kQllj1_9EhoxU2zUBAlM4a"
     },
     {
       "id": "cls12_MathBasicStd_P2",
@@ -1824,8 +1844,8 @@
       "lessons": 19,
       "file": "index_cls12_MathBasicStd_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathBasicStd_P2/files/downloads/cls12_MathBasicStd_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1NtAgEo5kW5qayvyH-ggkCVWRilPxwEyV",
-      "pdf_drive_id": "1NtAgEo5kW5qayvyH-ggkCVWRilPxwEyV"
+      "pdf": "https://drive.google.com/uc?export=download&id=1NtAgEo5kW5qayvyH-ggkCVWRilPxwEyV",
+      "pdf_id": "1NtAgEo5kW5qayvyH-ggkCVWRilPxwEyV"
     },
     {
       "id": "cls12_MathBasicWB_P1",
@@ -1837,7 +1857,9 @@
       "readable": false,
       "lessons": 16,
       "file": "index_cls12_MathBasicWB_P1.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathBasicWB_P1/files/downloads/cls12_MathBasicWB_P1.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathBasicWB_P1/files/downloads/cls12_MathBasicWB_P1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1gS486ZA153kQllj1_9EhoxU2zUBAlM4a",
+      "pdf_id": "1gS486ZA153kQllj1_9EhoxU2zUBAlM4a"
     },
     {
       "id": "cls12_MathBasicStd_P1",
@@ -1849,7 +1871,9 @@
       "readable": true,
       "lessons": 17,
       "file": "index_cls12_MathBasicStd_P1.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathBasicStd_P1/files/downloads/cls12_MathBasicStd_P1.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_MathBasicStd_P1/files/downloads/cls12_MathBasicStd_P1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1EY-lXUGfIYnk8E7ssvUXXl6cub-ygKPX",
+      "pdf_id": "1EY-lXUGfIYnk8E7ssvUXXl6cub-ygKPX"
     },
     {
       "id": "cls12_Phys_P1",
@@ -1862,8 +1886,8 @@
       "lessons": 30,
       "file": "index_cls12_Phys_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Phys_P1/files/downloads/cls12_Phys_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1yd9t8CFqQizhhmv_YN0mbQs-HQxtBfJZ",
-      "pdf_drive_id": "1yd9t8CFqQizhhmv_YN0mbQs-HQxtBfJZ"
+      "pdf": "https://drive.google.com/uc?export=download&id=1yd9t8CFqQizhhmv_YN0mbQs-HQxtBfJZ",
+      "pdf_id": "1yd9t8CFqQizhhmv_YN0mbQs-HQxtBfJZ"
     },
     {
       "id": "cls12_PhysWB_P1",
@@ -1876,8 +1900,8 @@
       "lessons": 36,
       "file": "index_cls12_PhysWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_PhysWB_P1/files/downloads/cls12_PhysWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1D8iIrEV8lMoOpZBC-JMcviZjD8wg2ff6",
-      "pdf_drive_id": "1D8iIrEV8lMoOpZBC-JMcviZjD8wg2ff6"
+      "pdf": "https://drive.google.com/uc?export=download&id=1D8iIrEV8lMoOpZBC-JMcviZjD8wg2ff6",
+      "pdf_id": "1D8iIrEV8lMoOpZBC-JMcviZjD8wg2ff6"
     },
     {
       "id": "cls12_Phys_P2",
@@ -1890,8 +1914,8 @@
       "lessons": 26,
       "file": "index_cls12_Phys_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Phys_P2/files/downloads/cls12_Phys_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1m00U4D-ORlM1v_ItfjBWNQkxKqSe8Wju",
-      "pdf_drive_id": "1m00U4D-ORlM1v_ItfjBWNQkxKqSe8Wju"
+      "pdf": "https://drive.google.com/uc?export=download&id=1m00U4D-ORlM1v_ItfjBWNQkxKqSe8Wju",
+      "pdf_id": "1m00U4D-ORlM1v_ItfjBWNQkxKqSe8Wju"
     },
     {
       "id": "cls12_PhysWB_P2",
@@ -1904,8 +1928,8 @@
       "lessons": 25,
       "file": "index_cls12_PhysWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_PhysWB_P2/files/downloads/cls12_PhysWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1A6ddhpHUps6AdVl0RKpnXwQ5TJ_SZtzy",
-      "pdf_drive_id": "1A6ddhpHUps6AdVl0RKpnXwQ5TJ_SZtzy"
+      "pdf": "https://drive.google.com/uc?export=download&id=1A6ddhpHUps6AdVl0RKpnXwQ5TJ_SZtzy",
+      "pdf_id": "1A6ddhpHUps6AdVl0RKpnXwQ5TJ_SZtzy"
     },
     {
       "id": "cls12_Chem_P1",
@@ -1918,8 +1942,8 @@
       "lessons": 23,
       "file": "index_cls12_Chem_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Chem_P1/files/downloads/cls12_Chem_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1j1rBdRGMHrH-WYLPxyijH4p2i9BrwhcU",
-      "pdf_drive_id": "1j1rBdRGMHrH-WYLPxyijH4p2i9BrwhcU"
+      "pdf": "https://drive.google.com/uc?export=download&id=1j1rBdRGMHrH-WYLPxyijH4p2i9BrwhcU",
+      "pdf_id": "1j1rBdRGMHrH-WYLPxyijH4p2i9BrwhcU"
     },
     {
       "id": "cls12_ChemWB_P1",
@@ -1932,8 +1956,8 @@
       "lessons": 28,
       "file": "index_cls12_ChemWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_ChemWB_P1/files/downloads/cls12_ChemWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1f_et-32TR0YPmjXEsuEgH1qjaGRd8Iho",
-      "pdf_drive_id": "1f_et-32TR0YPmjXEsuEgH1qjaGRd8Iho"
+      "pdf": "https://drive.google.com/uc?export=download&id=1f_et-32TR0YPmjXEsuEgH1qjaGRd8Iho",
+      "pdf_id": "1f_et-32TR0YPmjXEsuEgH1qjaGRd8Iho"
     },
     {
       "id": "cls12_Chem_P2",
@@ -1946,8 +1970,8 @@
       "lessons": 16,
       "file": "index_cls12_Chem_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Chem_P2/files/downloads/cls12_Chem_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1-qrbAZbmf88WAl5sGhsSVpbh4apwl83n",
-      "pdf_drive_id": "1-qrbAZbmf88WAl5sGhsSVpbh4apwl83n"
+      "pdf": "https://drive.google.com/uc?export=download&id=1-qrbAZbmf88WAl5sGhsSVpbh4apwl83n",
+      "pdf_id": "1-qrbAZbmf88WAl5sGhsSVpbh4apwl83n"
     },
     {
       "id": "cls12_ChemWB_P2",
@@ -1960,8 +1984,8 @@
       "lessons": 18,
       "file": "index_cls12_ChemWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_ChemWB_P2/files/downloads/cls12_ChemWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1NsHf8ZTK8TF6OdRnOaYNLAkxAykAI1E1",
-      "pdf_drive_id": "1NsHf8ZTK8TF6OdRnOaYNLAkxAykAI1E1"
+      "pdf": "https://drive.google.com/uc?export=download&id=1NsHf8ZTK8TF6OdRnOaYNLAkxAykAI1E1",
+      "pdf_id": "1NsHf8ZTK8TF6OdRnOaYNLAkxAykAI1E1"
     },
     {
       "id": "cls12_Bio_P1",
@@ -1974,8 +1998,8 @@
       "lessons": 25,
       "file": "index_cls12_Bio_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Bio_P1/files/downloads/cls12_Bio_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1QofU2apEeB_zu--SZMKBGh963-C_emwl",
-      "pdf_drive_id": "1QofU2apEeB_zu--SZMKBGh963-C_emwl"
+      "pdf": "https://drive.google.com/uc?export=download&id=1QofU2apEeB_zu--SZMKBGh963-C_emwl",
+      "pdf_id": "1QofU2apEeB_zu--SZMKBGh963-C_emwl"
     },
     {
       "id": "cls12_BioWB_P1",
@@ -1988,8 +2012,8 @@
       "lessons": 26,
       "file": "index_cls12_BioWB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_BioWB_P1/files/downloads/cls12_BioWB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1vONwkke6tABNTTRT59MkRtFriFNHqJ9M",
-      "pdf_drive_id": "1vONwkke6tABNTTRT59MkRtFriFNHqJ9M"
+      "pdf": "https://drive.google.com/uc?export=download&id=1vONwkke6tABNTTRT59MkRtFriFNHqJ9M",
+      "pdf_id": "1vONwkke6tABNTTRT59MkRtFriFNHqJ9M"
     },
     {
       "id": "cls12_Bio_P2",
@@ -2002,8 +2026,8 @@
       "lessons": 18,
       "file": "index_cls12_Bio_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Bio_P2/files/downloads/cls12_Bio_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1bDILzZT_hNoA816SnI50yY3gI-OhPaic",
-      "pdf_drive_id": "1bDILzZT_hNoA816SnI50yY3gI-OhPaic"
+      "pdf": "https://drive.google.com/uc?export=download&id=1bDILzZT_hNoA816SnI50yY3gI-OhPaic",
+      "pdf_id": "1bDILzZT_hNoA816SnI50yY3gI-OhPaic"
     },
     {
       "id": "cls12_BioWB_P2",
@@ -2016,8 +2040,8 @@
       "lessons": 30,
       "file": "index_cls12_BioWB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_BioWB_P2/files/downloads/cls12_BioWB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1sJWaYiORhpsZCnpFP6GLFsS0S_LPSu89",
-      "pdf_drive_id": "1sJWaYiORhpsZCnpFP6GLFsS0S_LPSu89"
+      "pdf": "https://drive.google.com/uc?export=download&id=1sJWaYiORhpsZCnpFP6GLFsS0S_LPSu89",
+      "pdf_id": "1sJWaYiORhpsZCnpFP6GLFsS0S_LPSu89"
     },
     {
       "id": "cls12_SciStd_P1",
@@ -2030,8 +2054,8 @@
       "lessons": 13,
       "file": "index_cls12_SciStd_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_SciStd_P1/files/downloads/cls12_SciStd_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1w2KmG7CCfbwtkeZbCkMet807dXTnjWKx",
-      "pdf_drive_id": "1w2KmG7CCfbwtkeZbCkMet807dXTnjWKx"
+      "pdf": "https://drive.google.com/uc?export=download&id=1w2KmG7CCfbwtkeZbCkMet807dXTnjWKx",
+      "pdf_id": "1w2KmG7CCfbwtkeZbCkMet807dXTnjWKx"
     },
     {
       "id": "cls12_SciAct_P1",
@@ -2044,8 +2068,8 @@
       "lessons": 23,
       "file": "index_cls12_SciAct_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_SciAct_P1/files/downloads/cls12_SciAct_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Ct_SQDKdDYTnURbE919ynbBfA-tjeHyH",
-      "pdf_drive_id": "1Ct_SQDKdDYTnURbE919ynbBfA-tjeHyH"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Ct_SQDKdDYTnURbE919ynbBfA-tjeHyH",
+      "pdf_id": "1Ct_SQDKdDYTnURbE919ynbBfA-tjeHyH"
     },
     {
       "id": "cls12_SciAct_P2",
@@ -2058,8 +2082,8 @@
       "lessons": 20,
       "file": "index_cls12_SciAct_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_SciAct_P2/files/downloads/cls12_SciAct_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1fP7RVJvKjO4FJvQzrguoAuXuz_tVVOh8",
-      "pdf_drive_id": "1fP7RVJvKjO4FJvQzrguoAuXuz_tVVOh8"
+      "pdf": "https://drive.google.com/uc?export=download&id=1fP7RVJvKjO4FJvQzrguoAuXuz_tVVOh8",
+      "pdf_id": "1fP7RVJvKjO4FJvQzrguoAuXuz_tVVOh8"
     },
     {
       "id": "cls12_Social_It",
@@ -2072,8 +2096,8 @@
       "lessons": 16,
       "file": "index_cls12_Social_It.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Social_It/files/downloads/cls12_Social_It.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1B39uhaSLimP9OBaasIGXWHtuGnUJBF4v",
-      "pdf_drive_id": "1B39uhaSLimP9OBaasIGXWHtuGnUJBF4v"
+      "pdf": "https://drive.google.com/uc?export=download&id=1B39uhaSLimP9OBaasIGXWHtuGnUJBF4v",
+      "pdf_id": "1B39uhaSLimP9OBaasIGXWHtuGnUJBF4v"
     },
     {
       "id": "cls12_alaalm_hawli",
@@ -2085,7 +2109,9 @@
       "readable": true,
       "lessons": 19,
       "file": "index_cls12_alaalm_hawli.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_alaalm_hawli/files/downloads/cls12_alaalm_hawli.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_alaalm_hawli/files/downloads/cls12_alaalm_hawli.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1JgZbeirZEo0FRbE_oiRawAa6OSqSghSw",
+      "pdf_id": "1JgZbeirZEo0FRbE_oiRawAa6OSqSghSw"
     },
     {
       "id": "cls12_Watani",
@@ -2098,8 +2124,8 @@
       "lessons": 12,
       "file": "index_cls12_Watani.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Watani/files/downloads/cls12_Watani.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1_MYc7bEADLuajshRSxA_k_iiT7WBlma3",
-      "pdf_drive_id": "1_MYc7bEADLuajshRSxA_k_iiT7WBlma3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1_MYc7bEADLuajshRSxA_k_iiT7WBlma3",
+      "pdf_id": "1_MYc7bEADLuajshRSxA_k_iiT7WBlma3"
     },
     {
       "id": "cls12_Masarak",
@@ -2112,8 +2138,8 @@
       "lessons": 10,
       "file": "index_cls12_Masarak.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_Masarak/files/downloads/cls12_Masarak.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Peixn7whOAqfugb8_6yYzt2lVFJ90Zrm",
-      "pdf_drive_id": "1Peixn7whOAqfugb8_6yYzt2lVFJ90Zrm"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Peixn7whOAqfugb8_6yYzt2lVFJ90Zrm",
+      "pdf_id": "1Peixn7whOAqfugb8_6yYzt2lVFJ90Zrm"
     },
     {
       "id": "cls12_artBook",
@@ -2125,7 +2151,9 @@
       "readable": false,
       "lessons": 23,
       "file": "index_cls12_artBook.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_artBook/files/downloads/cls12_artBook.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_artBook/files/downloads/cls12_artBook.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1gcfcYV7RQ9CxbszurNp6DFRMp1DSufau",
+      "pdf_id": "1gcfcYV7RQ9CxbszurNp6DFRMp1DSufau"
     },
     {
       "id": "sport cls12",
@@ -2138,8 +2166,8 @@
       "lessons": 22,
       "file": "index_sport cls12.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/sport%20cls12/files/downloads/sport%20cls12.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=17rkKr3mQrN_Mcx4fybHexAPhUQewiAWb",
-      "pdf_drive_id": "17rkKr3mQrN_Mcx4fybHexAPhUQewiAWb"
+      "pdf": "https://drive.google.com/uc?export=download&id=17rkKr3mQrN_Mcx4fybHexAPhUQewiAWb",
+      "pdf_id": "17rkKr3mQrN_Mcx4fybHexAPhUQewiAWb"
     },
     {
       "id": "cls12_IT_P2",
@@ -2152,8 +2180,8 @@
       "lessons": 13,
       "file": "index_cls12_IT_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_IT_P2/files/downloads/cls12_IT_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1osk_Ugx2kW6D0OibUOPbLbORXvNkM3wT",
-      "pdf_drive_id": "1osk_Ugx2kW6D0OibUOPbLbORXvNkM3wT"
+      "pdf": "https://drive.google.com/uc?export=download&id=1osk_Ugx2kW6D0OibUOPbLbORXvNkM3wT",
+      "pdf_id": "1osk_Ugx2kW6D0OibUOPbLbORXvNkM3wT"
     },
     {
       "id": "cls5_Islamic_P1",
@@ -2166,8 +2194,8 @@
       "lessons": 22,
       "file": "index_cls5_Islamic_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Islamic_P1/files/downloads/cls5_Islamic_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=15SUkfBth9ZaHU4amdC-cSW5-LuUPhzIN",
-      "pdf_drive_id": "15SUkfBth9ZaHU4amdC-cSW5-LuUPhzIN"
+      "pdf": "https://drive.google.com/uc?export=download&id=15SUkfBth9ZaHU4amdC-cSW5-LuUPhzIN",
+      "pdf_id": "15SUkfBth9ZaHU4amdC-cSW5-LuUPhzIN"
     },
     {
       "id": "cls5_Islamic_P2",
@@ -2180,8 +2208,8 @@
       "lessons": 28,
       "file": "index_cls5_Islamic_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Islamic_P2/files/downloads/cls5_Islamic_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1_qd59RrkmOo-drhYcApHolFpUR1Xdanl",
-      "pdf_drive_id": "1_qd59RrkmOo-drhYcApHolFpUR1Xdanl"
+      "pdf": "https://drive.google.com/uc?export=download&id=1_qd59RrkmOo-drhYcApHolFpUR1Xdanl",
+      "pdf_id": "1_qd59RrkmOo-drhYcApHolFpUR1Xdanl"
     },
     {
       "id": "cls5_Arabic_P1",
@@ -2194,8 +2222,8 @@
       "lessons": 27,
       "file": "index_cls5_Arabic_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Arabic_P1/files/downloads/cls5_Arabic_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1LTUOpeUUPEWePGEyxHpWx4i_VZW69hEN",
-      "pdf_drive_id": "1LTUOpeUUPEWePGEyxHpWx4i_VZW69hEN"
+      "pdf": "https://drive.google.com/uc?export=download&id=1LTUOpeUUPEWePGEyxHpWx4i_VZW69hEN",
+      "pdf_id": "1LTUOpeUUPEWePGEyxHpWx4i_VZW69hEN"
     },
     {
       "id": "cls5_Arabic_P2",
@@ -2208,8 +2236,8 @@
       "lessons": 27,
       "file": "index_cls5_Arabic_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Arabic_P2/files/downloads/cls5_Arabic_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1CpPL6AbTh_qWZ-Y46c8yrcMYNEN9kRZE",
-      "pdf_drive_id": "1CpPL6AbTh_qWZ-Y46c8yrcMYNEN9kRZE"
+      "pdf": "https://drive.google.com/uc?export=download&id=1CpPL6AbTh_qWZ-Y46c8yrcMYNEN9kRZE",
+      "pdf_id": "1CpPL6AbTh_qWZ-Y46c8yrcMYNEN9kRZE"
     },
     {
       "id": "cls5_cb_5A",
@@ -2222,8 +2250,8 @@
       "lessons": 15,
       "file": "index_cls5_cb_5A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_cb_5A/files/downloads/cls5_cb_5A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1pm561Bh-WJQ_nf9pu7WM1mrc97dEpjIs",
-      "pdf_drive_id": "1pm561Bh-WJQ_nf9pu7WM1mrc97dEpjIs"
+      "pdf": "https://drive.google.com/uc?export=download&id=1pm561Bh-WJQ_nf9pu7WM1mrc97dEpjIs",
+      "pdf_id": "1pm561Bh-WJQ_nf9pu7WM1mrc97dEpjIs"
     },
     {
       "id": "cls5_Activity_5A",
@@ -2236,8 +2264,8 @@
       "lessons": 13,
       "file": "index_cls5_Activity_5A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Activity_5A/files/downloads/cls5_Activity_5A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Of6Yf0QivZWCix_eiPxxYHxs63Y4ZaP6",
-      "pdf_drive_id": "1Of6Yf0QivZWCix_eiPxxYHxs63Y4ZaP6"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Of6Yf0QivZWCix_eiPxxYHxs63Y4ZaP6",
+      "pdf_id": "1Of6Yf0QivZWCix_eiPxxYHxs63Y4ZaP6"
     },
     {
       "id": "cls5_CB_5B",
@@ -2250,8 +2278,8 @@
       "lessons": 13,
       "file": "index_cls5_CB_5B.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_CB_5B/files/downloads/cls5_CB_5B.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1-zdfZFzKoHRAlxXPMRpCNF2FZYfrwFyA",
-      "pdf_drive_id": "1-zdfZFzKoHRAlxXPMRpCNF2FZYfrwFyA"
+      "pdf": "https://drive.google.com/uc?export=download&id=1-zdfZFzKoHRAlxXPMRpCNF2FZYfrwFyA",
+      "pdf_id": "1-zdfZFzKoHRAlxXPMRpCNF2FZYfrwFyA"
     },
     {
       "id": "cls5B_AB",
@@ -2264,8 +2292,8 @@
       "lessons": 11,
       "file": "index_cls5B_AB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5B_AB/files/downloads/cls5B_AB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1UDskIFwfISM-7aWt0mx5KuANbZibP2gv",
-      "pdf_drive_id": "1UDskIFwfISM-7aWt0mx5KuANbZibP2gv"
+      "pdf": "https://drive.google.com/uc?export=download&id=1UDskIFwfISM-7aWt0mx5KuANbZibP2gv",
+      "pdf_id": "1UDskIFwfISM-7aWt0mx5KuANbZibP2gv"
     },
     {
       "id": "Math Talib cls5 p1",
@@ -2278,8 +2306,8 @@
       "lessons": 33,
       "file": "index_Math Talib cls5 p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/Math%20Talib%20cls5%20p1/files/downloads/Math%20Talib%20cls5%20p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=16kgBlWvKU2_c-iMavQbLfZPQsq_fCWqo",
-      "pdf_drive_id": "16kgBlWvKU2_c-iMavQbLfZPQsq_fCWqo"
+      "pdf": "https://drive.google.com/uc?export=download&id=16kgBlWvKU2_c-iMavQbLfZPQsq_fCWqo",
+      "pdf_id": "16kgBlWvKU2_c-iMavQbLfZPQsq_fCWqo"
     },
     {
       "id": "cls5_Math_AB_P1",
@@ -2292,8 +2320,8 @@
       "lessons": 51,
       "file": "index_cls5_Math_AB_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Math_AB_P1/files/downloads/cls5_Math_AB_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=12sCA0K3P_1llfx-eUiKt6XaBCamtRByM",
-      "pdf_drive_id": "12sCA0K3P_1llfx-eUiKt6XaBCamtRByM"
+      "pdf": "https://drive.google.com/uc?export=download&id=12sCA0K3P_1llfx-eUiKt6XaBCamtRByM",
+      "pdf_id": "12sCA0K3P_1llfx-eUiKt6XaBCamtRByM"
     },
     {
       "id": "cls5_Math_SB_P2",
@@ -2306,8 +2334,8 @@
       "lessons": 28,
       "file": "index_cls5_Math_SB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Math_SB_P2/files/downloads/cls5_Math_SB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=12BnCvc4x_XLlaom0i_PZNmvu_LbjYfb-",
-      "pdf_drive_id": "12BnCvc4x_XLlaom0i_PZNmvu_LbjYfb-"
+      "pdf": "https://drive.google.com/uc?export=download&id=12BnCvc4x_XLlaom0i_PZNmvu_LbjYfb-",
+      "pdf_id": "12BnCvc4x_XLlaom0i_PZNmvu_LbjYfb-"
     },
     {
       "id": "cls5_Math_AB_P2",
@@ -2320,8 +2348,8 @@
       "lessons": 49,
       "file": "index_cls5_Math_AB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Math_AB_P2/files/downloads/cls5_Math_AB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Gg8FrXHHzfnadyjT-JSCSos6q7G-xnAH",
-      "pdf_drive_id": "1Gg8FrXHHzfnadyjT-JSCSos6q7G-xnAH"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Gg8FrXHHzfnadyjT-JSCSos6q7G-xnAH",
+      "pdf_id": "1Gg8FrXHHzfnadyjT-JSCSos6q7G-xnAH"
     },
     {
       "id": "cls5_SciStudent_P1",
@@ -2334,8 +2362,8 @@
       "lessons": 27,
       "file": "index_cls5_SciStudent_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_SciStudent_P1/files/downloads/cls5_SciStudent_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=13WB1Dd6scJMM8f9MWnM94gvY7OSMzpUC",
-      "pdf_drive_id": "13WB1Dd6scJMM8f9MWnM94gvY7OSMzpUC"
+      "pdf": "https://drive.google.com/uc?export=download&id=13WB1Dd6scJMM8f9MWnM94gvY7OSMzpUC",
+      "pdf_id": "13WB1Dd6scJMM8f9MWnM94gvY7OSMzpUC"
     },
     {
       "id": "cls5_SciActivity_P1",
@@ -2348,8 +2376,8 @@
       "lessons": 47,
       "file": "index_cls5_SciActivity_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_SciActivity_P1/files/downloads/cls5_SciActivity_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=14QePDi1Inz7qUljqbpDOWoQWlO0maOPv",
-      "pdf_drive_id": "14QePDi1Inz7qUljqbpDOWoQWlO0maOPv"
+      "pdf": "https://drive.google.com/uc?export=download&id=14QePDi1Inz7qUljqbpDOWoQWlO0maOPv",
+      "pdf_id": "14QePDi1Inz7qUljqbpDOWoQWlO0maOPv"
     },
     {
       "id": "cls5_F2_Science_StudentBook",
@@ -2362,8 +2390,8 @@
       "lessons": 25,
       "file": "index_cls5_F2_Science_StudentBook.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_F2_Science_StudentBook/files/downloads/cls5_F2_Science_StudentBook.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1PIbN4SvmEeLu2_pPgRx6wOr2iCSPD0Z_",
-      "pdf_drive_id": "1PIbN4SvmEeLu2_pPgRx6wOr2iCSPD0Z_"
+      "pdf": "https://drive.google.com/uc?export=download&id=1PIbN4SvmEeLu2_pPgRx6wOr2iCSPD0Z_",
+      "pdf_id": "1PIbN4SvmEeLu2_pPgRx6wOr2iCSPD0Z_"
     },
     {
       "id": "cls5_Sci_AB_P2",
@@ -2376,8 +2404,8 @@
       "lessons": 48,
       "file": "index_cls5_Sci_AB_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Sci_AB_P2/files/downloads/cls5_Sci_AB_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1wsRTuyEik75JLZGouvqQAW73DvY6ZptP",
-      "pdf_drive_id": "1wsRTuyEik75JLZGouvqQAW73DvY6ZptP"
+      "pdf": "https://drive.google.com/uc?export=download&id=1wsRTuyEik75JLZGouvqQAW73DvY6ZptP",
+      "pdf_id": "1wsRTuyEik75JLZGouvqQAW73DvY6ZptP"
     },
     {
       "id": "cls5_Social_P1",
@@ -2390,8 +2418,8 @@
       "lessons": 12,
       "file": "index_cls5_Social_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Social_P1/files/downloads/cls5_Social_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1AsM9uRNqEStrXermOkGYfdgwN3xlb8NQ",
-      "pdf_drive_id": "1AsM9uRNqEStrXermOkGYfdgwN3xlb8NQ"
+      "pdf": "https://drive.google.com/uc?export=download&id=1AsM9uRNqEStrXermOkGYfdgwN3xlb8NQ",
+      "pdf_id": "1AsM9uRNqEStrXermOkGYfdgwN3xlb8NQ"
     },
     {
       "id": "cls5_Social_P2",
@@ -2404,8 +2432,8 @@
       "lessons": 12,
       "file": "index_cls5_Social_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_Social_P2/files/downloads/cls5_Social_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1PUkz1x6GrMzLGeuOnDqUKgVKQvtHzk3R",
-      "pdf_drive_id": "1PUkz1x6GrMzLGeuOnDqUKgVKQvtHzk3R"
+      "pdf": "https://drive.google.com/uc?export=download&id=1PUkz1x6GrMzLGeuOnDqUKgVKQvtHzk3R",
+      "pdf_id": "1PUkz1x6GrMzLGeuOnDqUKgVKQvtHzk3R"
     },
     {
       "id": "maharat_g5_Classical",
@@ -2418,8 +2446,8 @@
       "lessons": 9,
       "file": "index_maharat_g5_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/5/maharat_g5_Classical/files/downloads/maharat_g5_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1TXz_D2PX6WtmZixETSdrSU8X-6wfrTVz",
-      "pdf_drive_id": "1TXz_D2PX6WtmZixETSdrSU8X-6wfrTVz"
+      "pdf": "https://drive.google.com/uc?export=download&id=1TXz_D2PX6WtmZixETSdrSU8X-6wfrTVz",
+      "pdf_id": "1TXz_D2PX6WtmZixETSdrSU8X-6wfrTVz"
     },
     {
       "id": "cls6_Islamic_P1",
@@ -2432,8 +2460,8 @@
       "lessons": 28,
       "file": "index_cls6_Islamic_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_Islamic_P1/files/downloads/cls6_Islamic_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1FZwIyDHsYID2gLC2F54DtXtwJhxKqHCP",
-      "pdf_drive_id": "1FZwIyDHsYID2gLC2F54DtXtwJhxKqHCP"
+      "pdf": "https://drive.google.com/uc?export=download&id=1FZwIyDHsYID2gLC2F54DtXtwJhxKqHCP",
+      "pdf_id": "1FZwIyDHsYID2gLC2F54DtXtwJhxKqHCP"
     },
     {
       "id": "cls6_IslamicP2",
@@ -2446,8 +2474,8 @@
       "lessons": 28,
       "file": "index_cls6_IslamicP2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_IslamicP2/files/downloads/cls6_IslamicP2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1etFA5XEE4IpUIo0r49npWS10ZqXoap6w",
-      "pdf_drive_id": "1etFA5XEE4IpUIo0r49npWS10ZqXoap6w"
+      "pdf": "https://drive.google.com/uc?export=download&id=1etFA5XEE4IpUIo0r49npWS10ZqXoap6w",
+      "pdf_id": "1etFA5XEE4IpUIo0r49npWS10ZqXoap6w"
     },
     {
       "id": "cls6_Arabic_P1",
@@ -2460,8 +2488,8 @@
       "lessons": 51,
       "file": "index_cls6_Arabic_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_Arabic_P1/files/downloads/cls6_Arabic_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1_yNfD90j8C0a1hL9qqd9tfyA2kJvf7cU",
-      "pdf_drive_id": "1_yNfD90j8C0a1hL9qqd9tfyA2kJvf7cU"
+      "pdf": "https://drive.google.com/uc?export=download&id=1_yNfD90j8C0a1hL9qqd9tfyA2kJvf7cU",
+      "pdf_id": "1_yNfD90j8C0a1hL9qqd9tfyA2kJvf7cU"
     },
     {
       "id": "cls6_Arabic_P2",
@@ -2474,8 +2502,8 @@
       "lessons": 51,
       "file": "index_cls6_Arabic_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_Arabic_P2/files/downloads/cls6_Arabic_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1wjAO8R0QAjdCqY4F6Ce2bRkLb0bUx8Y4",
-      "pdf_drive_id": "1wjAO8R0QAjdCqY4F6Ce2bRkLb0bUx8Y4"
+      "pdf": "https://drive.google.com/uc?export=download&id=1wjAO8R0QAjdCqY4F6Ce2bRkLb0bUx8Y4",
+      "pdf_id": "1wjAO8R0QAjdCqY4F6Ce2bRkLb0bUx8Y4"
     },
     {
       "id": "cls6_cb_6A",
@@ -2488,8 +2516,8 @@
       "lessons": 15,
       "file": "index_cls6_cb_6A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_cb_6A/files/downloads/cls6_cb_6A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1XvbTdnTCOmMraV4SyvSHrjb1XPMXLOk3",
-      "pdf_drive_id": "1XvbTdnTCOmMraV4SyvSHrjb1XPMXLOk3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1XvbTdnTCOmMraV4SyvSHrjb1XPMXLOk3",
+      "pdf_id": "1XvbTdnTCOmMraV4SyvSHrjb1XPMXLOk3"
     },
     {
       "id": "cls6_Activity_Book_6A",
@@ -2502,8 +2530,8 @@
       "lessons": 12,
       "file": "index_cls6_Activity_Book_6A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_Activity_Book_6A/files/downloads/cls6_Activity_Book_6A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1t0XxWgosbivjRKfNVVNB8pz3Z2M8y-WB",
-      "pdf_drive_id": "1t0XxWgosbivjRKfNVVNB8pz3Z2M8y-WB"
+      "pdf": "https://drive.google.com/uc?export=download&id=1t0XxWgosbivjRKfNVVNB8pz3Z2M8y-WB",
+      "pdf_id": "1t0XxWgosbivjRKfNVVNB8pz3Z2M8y-WB"
     },
     {
       "id": "cls2B_CB",
@@ -2516,8 +2544,8 @@
       "lessons": 15,
       "file": "index_cls2B_CB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls2B_CB/files/downloads/cls2B_CB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1ebA2XBB9MInmnW1sweQrIf1YKYSk1aNl",
-      "pdf_drive_id": "1ebA2XBB9MInmnW1sweQrIf1YKYSk1aNl"
+      "pdf": "https://drive.google.com/uc?export=download&id=1ebA2XBB9MInmnW1sweQrIf1YKYSk1aNl",
+      "pdf_id": "1ebA2XBB9MInmnW1sweQrIf1YKYSk1aNl"
     },
     {
       "id": "cls6B_WB",
@@ -2530,8 +2558,8 @@
       "lessons": 10,
       "file": "index_cls6B_WB.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6B_WB/files/downloads/cls6B_WB.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1KVgLdc6wrtpXagQ8WBbhF1qv9j3iAY5v",
-      "pdf_drive_id": "1KVgLdc6wrtpXagQ8WBbhF1qv9j3iAY5v"
+      "pdf": "https://drive.google.com/uc?export=download&id=1KVgLdc6wrtpXagQ8WBbhF1qv9j3iAY5v",
+      "pdf_id": "1KVgLdc6wrtpXagQ8WBbhF1qv9j3iAY5v"
     },
     {
       "id": "cls6_MathStudent_P1",
@@ -2544,8 +2572,8 @@
       "lessons": 35,
       "file": "index_cls6_MathStudent_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_MathStudent_P1/files/downloads/cls6_MathStudent_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1J2MqSeOjNZ4NdcQjbtBD2mbN_yiYt0uh",
-      "pdf_drive_id": "1J2MqSeOjNZ4NdcQjbtBD2mbN_yiYt0uh"
+      "pdf": "https://drive.google.com/uc?export=download&id=1J2MqSeOjNZ4NdcQjbtBD2mbN_yiYt0uh",
+      "pdf_id": "1J2MqSeOjNZ4NdcQjbtBD2mbN_yiYt0uh"
     },
     {
       "id": "cls6_F2_Math_StudentBook",
@@ -2558,8 +2586,8 @@
       "lessons": 33,
       "file": "index_cls6_F2_Math_StudentBook.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_F2_Math_StudentBook/files/downloads/cls6_F2_Math_StudentBook.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Am3bqx6j47To0TlSTIWwKsJJeoC916N1",
-      "pdf_drive_id": "1Am3bqx6j47To0TlSTIWwKsJJeoC916N1"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Am3bqx6j47To0TlSTIWwKsJJeoC916N1",
+      "pdf_id": "1Am3bqx6j47To0TlSTIWwKsJJeoC916N1"
     },
     {
       "id": "Math_Nashat_cls6_p1",
@@ -2572,8 +2600,8 @@
       "lessons": 36,
       "file": "index_Math_Nashat_cls6_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/Math_Nashat_cls6_p1/files/downloads/Math_Nashat_cls6_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Kev5AaYHrR4cJKxmMPyDpOYCk30-jrFH",
-      "pdf_drive_id": "1Kev5AaYHrR4cJKxmMPyDpOYCk30-jrFH"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Kev5AaYHrR4cJKxmMPyDpOYCk30-jrFH",
+      "pdf_id": "1Kev5AaYHrR4cJKxmMPyDpOYCk30-jrFH"
     },
     {
       "id": "cls6_F2_Math_ExBook",
@@ -2586,8 +2614,8 @@
       "lessons": 35,
       "file": "index_cls6_F2_Math_ExBook.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_F2_Math_ExBook/files/downloads/cls6_F2_Math_ExBook.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1S54LaTD3WWMjVEtF6HaYfVmLx7YhP-__",
-      "pdf_drive_id": "1S54LaTD3WWMjVEtF6HaYfVmLx7YhP-__"
+      "pdf": "https://drive.google.com/uc?export=download&id=1S54LaTD3WWMjVEtF6HaYfVmLx7YhP-__",
+      "pdf_id": "1S54LaTD3WWMjVEtF6HaYfVmLx7YhP-__"
     },
     {
       "id": "cls6_Social_P1",
@@ -2600,8 +2628,8 @@
       "lessons": 12,
       "file": "index_cls6_Social_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_Social_P1/files/downloads/cls6_Social_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1jxmOUUBnl3W_QXSwFAG5F7seAqRyAPlr",
-      "pdf_drive_id": "1jxmOUUBnl3W_QXSwFAG5F7seAqRyAPlr"
+      "pdf": "https://drive.google.com/uc?export=download&id=1jxmOUUBnl3W_QXSwFAG5F7seAqRyAPlr",
+      "pdf_id": "1jxmOUUBnl3W_QXSwFAG5F7seAqRyAPlr"
     },
     {
       "id": "cls6_Social_P2",
@@ -2614,8 +2642,8 @@
       "lessons": 13,
       "file": "index_cls6_Social_P2.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_Social_P2/files/downloads/cls6_Social_P2.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1EbgRcEvKOjj0btwchdG7gVYVj4jc0Bov",
-      "pdf_drive_id": "1EbgRcEvKOjj0btwchdG7gVYVj4jc0Bov"
+      "pdf": "https://drive.google.com/uc?export=download&id=1EbgRcEvKOjj0btwchdG7gVYVj4jc0Bov",
+      "pdf_id": "1EbgRcEvKOjj0btwchdG7gVYVj4jc0Bov"
     },
     {
       "id": "maharat_g6_Classical",
@@ -2628,8 +2656,8 @@
       "lessons": 15,
       "file": "index_maharat_g6_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/maharat_g6_Classical/files/downloads/maharat_g6_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1HcRLxv32y1qsY71ctmLoHNwcTLc1gzcK",
-      "pdf_drive_id": "1HcRLxv32y1qsY71ctmLoHNwcTLc1gzcK"
+      "pdf": "https://drive.google.com/uc?export=download&id=1HcRLxv32y1qsY71ctmLoHNwcTLc1gzcK",
+      "pdf_id": "1HcRLxv32y1qsY71ctmLoHNwcTLc1gzcK"
     },
     {
       "id": "cls6_SciStudent_P1",
@@ -2642,8 +2670,8 @@
       "lessons": 29,
       "file": "index_cls6_SciStudent_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_SciStudent_P1/files/downloads/cls6_SciStudent_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1C6IkE6IrS2iAtrb0dji-pGw7_-o8XWLF",
-      "pdf_drive_id": "1C6IkE6IrS2iAtrb0dji-pGw7_-o8XWLF"
+      "pdf": "https://drive.google.com/uc?export=download&id=1C6IkE6IrS2iAtrb0dji-pGw7_-o8XWLF",
+      "pdf_id": "1C6IkE6IrS2iAtrb0dji-pGw7_-o8XWLF"
     },
     {
       "id": "Science_Nashat_cls6_p1",
@@ -2656,8 +2684,8 @@
       "lessons": 47,
       "file": "index_Science_Nashat_cls6_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/Science_Nashat_cls6_p1/files/downloads/Science_Nashat_cls6_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1QHoadnB5uoh86hHJzXtZfi3H4eKkVVuR",
-      "pdf_drive_id": "1QHoadnB5uoh86hHJzXtZfi3H4eKkVVuR"
+      "pdf": "https://drive.google.com/uc?export=download&id=1QHoadnB5uoh86hHJzXtZfi3H4eKkVVuR",
+      "pdf_id": "1QHoadnB5uoh86hHJzXtZfi3H4eKkVVuR"
     },
     {
       "id": "cls6_F2_Science_StudentBook",
@@ -2670,8 +2698,8 @@
       "lessons": 22,
       "file": "index_cls6_F2_Science_StudentBook.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_F2_Science_StudentBook/files/downloads/cls6_F2_Science_StudentBook.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1u65TE-xbyVIt49g1jquua7fn1dFE81Yu",
-      "pdf_drive_id": "1u65TE-xbyVIt49g1jquua7fn1dFE81Yu"
+      "pdf": "https://drive.google.com/uc?export=download&id=1u65TE-xbyVIt49g1jquua7fn1dFE81Yu",
+      "pdf_id": "1u65TE-xbyVIt49g1jquua7fn1dFE81Yu"
     },
     {
       "id": "cls6_F2_Science_ExBook",
@@ -2684,8 +2712,8 @@
       "lessons": 36,
       "file": "index_cls6_F2_Science_ExBook.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6_F2_Science_ExBook/files/downloads/cls6_F2_Science_ExBook.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1FQKf4cW53Yf7r8idWCyxpMH9QDIdRHlS",
-      "pdf_drive_id": "1FQKf4cW53Yf7r8idWCyxpMH9QDIdRHlS"
+      "pdf": "https://drive.google.com/uc?export=download&id=1FQKf4cW53Yf7r8idWCyxpMH9QDIdRHlS",
+      "pdf_id": "1FQKf4cW53Yf7r8idWCyxpMH9QDIdRHlS"
     },
     {
       "id": "cls7_Islamic_P1",
@@ -2697,7 +2725,9 @@
       "readable": true,
       "lessons": 28,
       "file": "index_cls7_Islamic_P1.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Islamic_P1/files/downloads/cls7_Islamic_P1.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Islamic_P1/files/downloads/cls7_Islamic_P1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1rp-MmcPYBty1hj3_bSbxrOOvhBGSyett",
+      "pdf_id": "1rp-MmcPYBty1hj3_bSbxrOOvhBGSyett"
     },
     {
       "id": "cls7_Islamic_P2",
@@ -2709,7 +2739,9 @@
       "readable": true,
       "lessons": 27,
       "file": "index_cls7_Islamic_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Islamic_P2/files/downloads/cls7_Islamic_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Islamic_P2/files/downloads/cls7_Islamic_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1rp-MmcPYBty1hj3_bSbxrOOvhBGSyett",
+      "pdf_id": "1rp-MmcPYBty1hj3_bSbxrOOvhBGSyett"
     },
     {
       "id": "lugati_jamila_g7p1_Classical",
@@ -2722,8 +2754,8 @@
       "lessons": 38,
       "file": "index_lugati_jamila_g7p1_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/lugati_jamila_g7p1_Classical/files/downloads/lugati_jamila_g7p1_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1j5aJXhitZWAq__Q89lJ-Mk7LVTs47upS",
-      "pdf_drive_id": "1j5aJXhitZWAq__Q89lJ-Mk7LVTs47upS"
+      "pdf": "https://drive.google.com/uc?export=download&id=1j5aJXhitZWAq__Q89lJ-Mk7LVTs47upS",
+      "pdf_id": "1j5aJXhitZWAq__Q89lJ-Mk7LVTs47upS"
     },
     {
       "id": "cls7_Arabic_P2",
@@ -2735,7 +2767,9 @@
       "readable": true,
       "lessons": 37,
       "file": "index_cls7_Arabic_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Arabic_P2/files/downloads/cls7_Arabic_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Arabic_P2/files/downloads/cls7_Arabic_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1sTQLU2Lhbh9Tq1T5PhycnCxL7qzFw8gY",
+      "pdf_id": "1sTQLU2Lhbh9Tq1T5PhycnCxL7qzFw8gY"
     },
     {
       "id": "cls7_cb_7A",
@@ -2748,8 +2782,8 @@
       "lessons": 16,
       "file": "index_cls7_cb_7A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_cb_7A/files/downloads/cls7_cb_7A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1i9Sx9p6uNUzD0pnzVAQ8G9EScP0NrJt3",
-      "pdf_drive_id": "1i9Sx9p6uNUzD0pnzVAQ8G9EScP0NrJt3"
+      "pdf": "https://drive.google.com/uc?export=download&id=1i9Sx9p6uNUzD0pnzVAQ8G9EScP0NrJt3",
+      "pdf_id": "1i9Sx9p6uNUzD0pnzVAQ8G9EScP0NrJt3"
     },
     {
       "id": "cls7_sb_7A",
@@ -2762,8 +2796,8 @@
       "lessons": 11,
       "file": "index_cls7_sb_7A.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_sb_7A/files/downloads/cls7_sb_7A.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1K24Zo5UPfZZuU1R3Hm_uK8FWz_4QxQqa",
-      "pdf_drive_id": "1K24Zo5UPfZZuU1R3Hm_uK8FWz_4QxQqa"
+      "pdf": "https://drive.google.com/uc?export=download&id=1K24Zo5UPfZZuU1R3Hm_uK8FWz_4QxQqa",
+      "pdf_id": "1K24Zo5UPfZZuU1R3Hm_uK8FWz_4QxQqa"
     },
     {
       "id": "cls7_Math_nashat_p1",
@@ -2776,8 +2810,8 @@
       "lessons": 46,
       "file": "index_cls7_Math_nashat_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Math_nashat_p1/files/downloads/cls7_Math_nashat_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1NfWgD0WzdL8sKSPnb_e6NUOwyxbFj4mk",
-      "pdf_drive_id": "1NfWgD0WzdL8sKSPnb_e6NUOwyxbFj4mk"
+      "pdf": "https://drive.google.com/uc?export=download&id=1NfWgD0WzdL8sKSPnb_e6NUOwyxbFj4mk",
+      "pdf_id": "1NfWgD0WzdL8sKSPnb_e6NUOwyxbFj4mk"
     },
     {
       "id": "cls7_Math_talib_p1",
@@ -2790,8 +2824,8 @@
       "lessons": 55,
       "file": "index_cls7_Math_talib_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Math_talib_p1/files/downloads/cls7_Math_talib_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1qQVUESDMHto5tkwOPW5u0_U-uh21W-s-",
-      "pdf_drive_id": "1qQVUESDMHto5tkwOPW5u0_U-uh21W-s-"
+      "pdf": "https://drive.google.com/uc?export=download&id=1qQVUESDMHto5tkwOPW5u0_U-uh21W-s-",
+      "pdf_id": "1qQVUESDMHto5tkwOPW5u0_U-uh21W-s-"
     },
     {
       "id": "cls7_MathSkills_P2",
@@ -2816,8 +2850,8 @@
       "lessons": 47,
       "file": "index_cls7_S2_mathStudent.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_S2_mathStudent/files/downloads/cls7_S2_mathStudent.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1P5sKJ1z7fn1kn27ngGdkdE_sCOGNlUdB",
-      "pdf_drive_id": "1P5sKJ1z7fn1kn27ngGdkdE_sCOGNlUdB"
+      "pdf": "https://drive.google.com/uc?export=download&id=1P5sKJ1z7fn1kn27ngGdkdE_sCOGNlUdB",
+      "pdf_id": "1P5sKJ1z7fn1kn27ngGdkdE_sCOGNlUdB"
     },
     {
       "id": "cls7_Social_Studies_P1",
@@ -2830,8 +2864,8 @@
       "lessons": 11,
       "file": "index_cls7_Social_Studies_P1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Social_Studies_P1/files/downloads/cls7_Social_Studies_P1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1qgnNOBVlJdjxFq51F2Qrbu3LXoAnXQQu",
-      "pdf_drive_id": "1qgnNOBVlJdjxFq51F2Qrbu3LXoAnXQQu"
+      "pdf": "https://drive.google.com/uc?export=download&id=1qgnNOBVlJdjxFq51F2Qrbu3LXoAnXQQu",
+      "pdf_id": "1qgnNOBVlJdjxFq51F2Qrbu3LXoAnXQQu"
     },
     {
       "id": "cls7_Social_Studies_P2",
@@ -2843,7 +2877,9 @@
       "readable": true,
       "lessons": 12,
       "file": "index_cls7_Social_Studies_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Social_Studies_P2/files/downloads/cls7_Social_Studies_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Social_Studies_P2/files/downloads/cls7_Social_Studies_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=19vqriI0DH8IvW7iGxpLFdrirB6--IYMY",
+      "pdf_id": "19vqriI0DH8IvW7iGxpLFdrirB6--IYMY"
     },
     {
       "id": "maharat_g7_Classical",
@@ -2856,8 +2892,8 @@
       "lessons": 9,
       "file": "index_maharat_g7_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/maharat_g7_Classical/files/downloads/maharat_g7_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1qVI9V0U9toX_BTPHSJ6zNF499d7wLJ9n",
-      "pdf_drive_id": "1qVI9V0U9toX_BTPHSJ6zNF499d7wLJ9n"
+      "pdf": "https://drive.google.com/uc?export=download&id=1qVI9V0U9toX_BTPHSJ6zNF499d7wLJ9n",
+      "pdf_id": "1qVI9V0U9toX_BTPHSJ6zNF499d7wLJ9n"
     },
     {
       "id": "cls7_Science_nashat_p1",
@@ -2870,8 +2906,8 @@
       "lessons": 34,
       "file": "index_cls7_Science_nashat_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Science_nashat_p1/files/downloads/cls7_Science_nashat_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1bh0wmpF7kAe1LC81V7u89dy4rc-heKOs",
-      "pdf_drive_id": "1bh0wmpF7kAe1LC81V7u89dy4rc-heKOs"
+      "pdf": "https://drive.google.com/uc?export=download&id=1bh0wmpF7kAe1LC81V7u89dy4rc-heKOs",
+      "pdf_id": "1bh0wmpF7kAe1LC81V7u89dy4rc-heKOs"
     },
     {
       "id": "cls7_Science_talib_p1",
@@ -2884,8 +2920,8 @@
       "lessons": 55,
       "file": "index_cls7_Science_talib_p1.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_Science_talib_p1/files/downloads/cls7_Science_talib_p1.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1Lnu5HUf53TLP4YsjFRrNv4TYKkBfZl4P",
-      "pdf_drive_id": "1Lnu5HUf53TLP4YsjFRrNv4TYKkBfZl4P"
+      "pdf": "https://drive.google.com/uc?export=download&id=1Lnu5HUf53TLP4YsjFRrNv4TYKkBfZl4P",
+      "pdf_id": "1Lnu5HUf53TLP4YsjFRrNv4TYKkBfZl4P"
     },
     {
       "id": "cls7_P2_ScienceSkills",
@@ -2898,8 +2934,8 @@
       "lessons": 25,
       "file": "index_cls7_P2_ScienceSkills.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_P2_ScienceSkills/files/downloads/cls7_P2_ScienceSkills.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=19n9yCe8hKTFmPiWy1BTTdkFga9_jDVQ_",
-      "pdf_drive_id": "19n9yCe8hKTFmPiWy1BTTdkFga9_jDVQ_"
+      "pdf": "https://drive.google.com/uc?export=download&id=19n9yCe8hKTFmPiWy1BTTdkFga9_jDVQ_",
+      "pdf_id": "19n9yCe8hKTFmPiWy1BTTdkFga9_jDVQ_"
     },
     {
       "id": "cls7_P2_ScienceStudent",
@@ -2912,8 +2948,8 @@
       "lessons": 34,
       "file": "index_cls7_P2_ScienceStudent.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/cls7_P2_ScienceStudent/files/downloads/cls7_P2_ScienceStudent.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1pyZ9DDMDQZkmXrpbWLUBuJeiHLGhomSS",
-      "pdf_drive_id": "1pyZ9DDMDQZkmXrpbWLUBuJeiHLGhomSS"
+      "pdf": "https://drive.google.com/uc?export=download&id=1pyZ9DDMDQZkmXrpbWLUBuJeiHLGhomSS",
+      "pdf_id": "1pyZ9DDMDQZkmXrpbWLUBuJeiHLGhomSS"
     },
     {
       "id": "it_g7p2_Classical",
@@ -2926,8 +2962,8 @@
       "lessons": 13,
       "file": "index_it_g7p2_Classical.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/7/it_g7p2_Classical/files/downloads/it_g7p2_Classical.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1O6ATo-VM4wNzUB4KFvzu-oLXSgam_Cwq",
-      "pdf_drive_id": "1O6ATo-VM4wNzUB4KFvzu-oLXSgam_Cwq"
+      "pdf": "https://drive.google.com/uc?export=download&id=1O6ATo-VM4wNzUB4KFvzu-oLXSgam_Cwq",
+      "pdf_id": "1O6ATo-VM4wNzUB4KFvzu-oLXSgam_Cwq"
     },
     {
       "id": "maharat_g8_Classical",
@@ -2939,7 +2975,9 @@
       "readable": true,
       "lessons": 11,
       "file": "index_maharat_g8_Classical.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/8/maharat_g8_Classical/files/downloads/maharat_g8_Classical.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/8/maharat_g8_Classical/files/downloads/maharat_g8_Classical.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1TXz_D2PX6WtmZixETSdrSU8X-6wfrTVz",
+      "pdf_id": "1TXz_D2PX6WtmZixETSdrSU8X-6wfrTVz"
     },
     {
       "id": "cls8_IT_P2",
@@ -2951,7 +2989,9 @@
       "readable": true,
       "lessons": 9,
       "file": "index_cls8_IT_P2.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_IT_P2/files/downloads/cls8_IT_P2.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/8/cls8_IT_P2/files/downloads/cls8_IT_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1osk_Ugx2kW6D0OibUOPbLbORXvNkM3wT",
+      "pdf_id": "1osk_Ugx2kW6D0OibUOPbLbORXvNkM3wT"
     },
     {
       "id": "Team_Together_Oman_8A_Activity_Book",
@@ -2964,8 +3004,8 @@
       "lessons": 42,
       "file": "index_Team_Together_Oman_8A_Activity_Book.json",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/8/Team_Together_Oman_8A_Activity_Book/files/downloads/Team_Together_Oman_8A_Activity_Book.pdf",
-      "pdf_drive": "https://drive.google.com/uc?export=download&id=1kYUMtUZ5k8W8jR8rqkEpz-IqvNLfGbFX",
-      "pdf_drive_id": "1kYUMtUZ5k8W8jR8rqkEpz-IqvNLfGbFX"
+      "pdf": "https://drive.google.com/uc?export=download&id=1kYUMtUZ5k8W8jR8rqkEpz-IqvNLfGbFX",
+      "pdf_id": "1kYUMtUZ5k8W8jR8rqkEpz-IqvNLfGbFX"
     },
     {
       "id": "cls8_Math_HearingP2",
@@ -2989,7 +3029,9 @@
       "readable": false,
       "lessons": 11,
       "file": "index_cls11_msarakAlmehani.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_msarakAlmehani/files/downloads/cls11_msarakAlmehani.pdf"
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_msarakAlmehani/files/downloads/cls11_msarakAlmehani.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1Peixn7whOAqfugb8_6yYzt2lVFJ90Zrm",
+      "pdf_id": "1Peixn7whOAqfugb8_6yYzt2lVFJ90Zrm"
     }
   ],
   "pdf_host": "drive.google.com (rouhous@gmail.com / noor-books)"
