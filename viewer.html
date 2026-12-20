@@ -70,7 +70,6 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   <button type="button" id="next" disabled>التالي ›</button>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
 <script>
 (function(){
   var q=new URLSearchParams(location.search);
@@ -86,122 +85,204 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   var pn=document.getElementById('pn'), plbl=document.getElementById('plbl');
   var prev=document.getElementById('prev'), next=document.getElementById('next');
   var ttl=document.getElementById('ttl'), dl=document.getElementById('dl');
-  var page=1, pdf=null, zoom=1, rendering=false, pending=null;
+  var page=1, zoom=1, rendering=false, pending=null, total=0, shown=false;
 
   if(title) document.title=title+' | جاهز للتعليم';
   if(title) ttl.textContent=title;
   dl.href=directUrl;
+
+  if(!id && !srcParam){ fail('الرابط ناقص: ما فيه معرّف للملف ولا رابط له.'); return; }
 
   function fail(text){
     ring.style.display='none'; prog.hidden=true;
     mtxt.className='err';
     mtxt.textContent=text;
   }
-
-  if(!id && !srcParam){ fail('الرابط ناقص: ما فيه معرّف للملف ولا رابط له.'); return; }
-  if(!window.pdfjsLib){ fail('ما قدرنا نحمّل عارض الملفات. تحقّق من الاتصال وعاود المحاولة.'); return; }
-
-  var PDFJS_BASE='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/';
-  pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_BASE+'build/pdf.worker.min.js';
-
+  function setProgress(p){
+    if(p==null||!isFinite(p)) return;
+    prog.hidden=false;
+    pbar.style.width=Math.round(p*100)+'%';
+    mtxt.textContent='جارٍ فتح الملف… '+Math.round(p*100)+'%';
+  }
   function fitWidth(){
     var pad=16;
     var w=Math.min(document.querySelector('main').clientWidth-pad,1000);
     return Math.max(240,w);
   }
-
-  function renderPage(n){
-    if(!pdf||rendering){ pending=n; return; }
-    rendering=true;
-    page=Math.max(1,Math.min(pdf.numPages,n));
-    pdf.getPage(page).then(function(p){
-      var base=p.getViewport({scale:1});
-      var cssW=fitWidth()*zoom;
-      var scale=cssW/base.width;
-      var vp=p.getViewport({scale:scale});
-      var baseDpr=Math.min(window.devicePixelRatio||1,3);
-      var dpr=baseDpr*1.5;
-      var maxW=4096;
-      if(vp.width*dpr>maxW) dpr=maxW/vp.width;
-      cv.width=Math.round(vp.width*dpr);
-      cv.height=Math.round(vp.height*dpr);
-      cv.style.width=Math.round(vp.width)+'px';
-      cv.style.height=Math.round(vp.height)+'px';
-      ctx.setTransform(dpr,0,0,dpr,0,0);
-      return p.render({canvasContext:ctx,viewport:vp}).promise;
-    }).then(function(){
-      cv.hidden=false; msg.style.display='none';
-      pn.textContent=page+' / '+pdf.numPages;
-      plbl.textContent='صفحة '+page+' من '+pdf.numPages;
-      prev.disabled=page<=1; next.disabled=page>=pdf.numPages;
+  function dprFor(cssW){
+    var d=Math.min(window.devicePixelRatio||1,3)*1.5;
+    if(cssW*d>4096) d=4096/cssW;
+    return d;
+  }
+  function painted(){
+    cv.hidden=false; msg.style.display='none';
+    pn.textContent=page+' / '+total;
+    plbl.textContent='صفحة '+page+' من '+total;
+    prev.disabled=page<=1; next.disabled=page>=total;
+    shown=true;
+  }
+  function go(n){
+    n=Math.max(1,Math.min(total,n));
+    if(rendering){ pending=n; return; }
+    rendering=true; page=n;
+    var run = engine==='pdfium' ? drawPdfium(n) : drawPdfjs(n);
+    run.then(function(){
+      painted();
       rendering=false;
-      if(pending&&pending!==page){var p2=pending;pending=null;renderPage(p2);}
+      if(pending&&pending!==page){var p2=pending;pending=null;go(p2);}
       else pending=null;
     }).catch(function(e){
       rendering=false;
+      if(!shown && engine==='pdfium'){ engine='pdfjs'; return initPdfjs().then(function(){ go(n); }); }
+      if(!shown){ showFallback(); return; }
       fail('ما قدرنا نعرض الصفحة. عاود المحاولة أو نزّل الملف.');
     });
   }
 
-  function setProgress(p){
-    if(p==null) return;
-    prog.hidden=false;
-    pbar.style.width=Math.round(p*100)+'%';
-    mtxt.textContent='جارٍ فتح الملف… '+Math.round(p*100)+'%';
+  /* ---------- PDFium (WebAssembly) ---------- */
+  var pdfium=null, pd=null;
+  var WASM_URL='/viewer-demo/vendor/pdfium/pdfium.wasm';
+  var PDFIUM_MOD='/viewer-demo/vendor/pdfium/index.browser.js';
+
+  function fetchBytes(url,withProgress){
+    return fetch(url).then(function(r){
+      if(!r.ok) throw new Error('http '+r.status);
+      var len=parseInt(r.headers.get('content-length')||'0',10);
+      if(!withProgress||!r.body||!len) return r.arrayBuffer().then(function(b){return new Uint8Array(b);});
+      var reader=r.body.getReader(), recv=0, chunks=[];
+      function step(){
+        return reader.read().then(function(res){
+          if(res.done){
+            var out=new Uint8Array(recv), o=0;
+            for(var i=0;i<chunks.length;i++){ out.set(chunks[i],o); o+=chunks[i].length; }
+            return out;
+          }
+          chunks.push(res.value); recv+=res.value.length;
+          setProgress(recv/len);
+          return step();
+        });
+      }
+      return step();
+    });
   }
 
-  var task=pdfjsLib.getDocument({
-    url:fileUrl,
-    rangeChunkSize:262144,
-    disableAutoFetch:true,
-    disableStream:false,
-    withCredentials:false,
-    cMapUrl:PDFJS_BASE+'cmaps/',
-    cMapPacked:true,
-    standardFontDataUrl:PDFJS_BASE+'standard_fonts/',
-    disableFontFace:false,
-    useSystemFonts:true
-  });
-  task.onProgress=function(d){
-    if(d&&d.total) setProgress(d.loaded/d.total);
-    else if(d&&d.loaded) setProgress(null);
-  };
-  task.promise.then(function(doc){
-    pdf=doc;
-    prog.hidden=true;
-    pn.textContent='1 / '+doc.numPages;
-    renderPage(Math.min(startPage,doc.numPages));
-  }).catch(function(e){
-    showFallback();
-  });
+  function bootPdfium(){
+    if(pdfium) return Promise.resolve(pdfium);
+    mtxt.textContent='جارٍ تحميل محرّك العرض…';
+    return import(PDFIUM_MOD).then(function(mod){
+      return fetchBytes(WASM_URL,false).then(function(wb){
+        return mod.init({wasmBinary:wb.buffer||wb});
+      });
+    }).then(function(p){
+      pdfium=p;
+      if(p.PDFiumExt_Init) p.PDFiumExt_Init();
+      return p;
+    });
+  }
+
+  function drawPdfium(n){
+    return bootPdfium().then(function(p){
+      if(pd) return p;
+      mtxt.textContent='جارٍ فتح الملف…';
+      return fetchBytes(fileUrl,true).then(function(bytes){
+        var raw=p.pdfium;
+        var ptr=raw.wasmExports.malloc(bytes.byteLength);
+        raw.HEAPU8.set(bytes,ptr);
+        var doc=p.FPDF_LoadMemDocument(ptr,bytes.byteLength,0);
+        if(!doc) throw new Error('PDFium could not open the file');
+        pd=doc; total=p.FPDF_GetPageCount(doc);
+        prog.hidden=true;
+        return p;
+      });
+    }).then(function(p){
+      var raw=p.pdfium;
+      var pg=p.FPDF_LoadPage(pd,n-1);
+      if(!pg) throw new Error('PDFium page');
+      var w=p.FPDF_GetPageWidthF(pg), h=p.FPDF_GetPageHeightF(pg);
+      var cssW=fitWidth()*zoom, d=dprFor(cssW);
+      var W=Math.round(w*(cssW*d)/w*1), H=Math.round(h*((cssW*d)/w));
+      var bmpPtr=raw.wasmExports.malloc(W*H*4);
+      var bmp=p.FPDFBitmap_CreateEx(W,H,4,bmpPtr,W*4);
+      p.FPDFBitmap_FillRect(bmp,0,0,W,H,0xffffffff);
+      p.FPDF_RenderPageBitmap(bmp,pg,0,0,W,H,0,0x01|0x10);
+      var px=new Uint8ClampedArray(raw.HEAPU8.buffer,bmpPtr,W*H*4).slice();
+      cv.width=W; cv.height=H;
+      cv.style.width=Math.round(cssW)+'px'; cv.style.height='auto';
+      ctx.putImageData(new ImageData(px,W,H),0,0);
+      p.FPDFBitmap_Destroy(bmp); p.FPDF_ClosePage(pg); raw.wasmExports.free(bmpPtr);
+    });
+  }
+
+  /* ---------- PDF.js 3.11 (fallback) ---------- */
+  var pdfjs=null, jsdoc=null, jsLoading=null;
+  var PDFJS_BASE='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/';
+
+  function loadPdfjs(){
+    if(pdfjs) return Promise.resolve(pdfjs);
+    if(jsLoading) return jsLoading;
+    jsLoading=new Promise(function(res,rej){
+      var s=document.createElement('script');
+      s.src=PDFJS_BASE+'build/pdf.min.js';
+      s.onload=function(){ pdfjs=window.pdfjsLib; pdfjs.GlobalWorkerOptions.workerSrc=PDFJS_BASE+'build/pdf.worker.min.js'; res(pdfjs); };
+      s.onerror=function(){ rej(new Error('pdfjs load')); };
+      document.head.appendChild(s);
+    });
+    return jsLoading;
+  }
+
+  function initPdfjs(){
+    return loadPdfjs().then(function(lib){
+      if(jsdoc) return jsdoc;
+      mtxt.className=''; mtxt.textContent='جارٍ فتح الملف…';
+      var task=lib.getDocument({
+        url:fileUrl, rangeChunkSize:262144, disableAutoFetch:true, disableStream:false,
+        cMapUrl:PDFJS_BASE+'cmaps/', cMapPacked:true, standardFontDataUrl:PDFJS_BASE+'standard_fonts/',
+        disableFontFace:false, useSystemFonts:true
+      });
+      task.onProgress=function(d){ if(d&&d.total) setProgress(d.loaded/d.total); };
+      return task.promise.then(function(doc){ jsdoc=doc; total=doc.numPages; prog.hidden=true; return doc; });
+    });
+  }
+
+  function drawPdfjs(n){
+    return initPdfjs().then(function(doc){
+      return doc.getPage(n).then(function(p){
+        var base=p.getViewport({scale:1});
+        var cssW=fitWidth()*zoom, d=dprFor(cssW);
+        var vp=p.getViewport({scale:cssW/base.width});
+        cv.width=Math.round(vp.width*d); cv.height=Math.round(vp.height*d);
+        cv.style.width=Math.round(vp.width)+'px'; cv.style.height=Math.round(vp.height)+'px';
+        ctx.setTransform(d,0,0,d,0,0);
+        return p.render({canvasContext:ctx,viewport:vp}).promise;
+      });
+    });
+  }
 
   function showFallback(){
-    ring.style.display='none';
-    prog.hidden=true;
-    cv.hidden=true;
+    ring.style.display='none'; prog.hidden=true; cv.hidden=true;
     document.getElementById('pager').style.display='none';
-    msg.style.display='flex';
-    msg.style.position='static';
-    msg.innerHTML='';
+    msg.style.display='flex'; msg.style.position='static'; msg.innerHTML='';
     var f=document.createElement('iframe');
-    f.src=id
-      ? 'https://docs.google.com/viewer?srcid='+encodeURIComponent(id)+'&embedded=true'
-      : 'https://docs.google.com/viewer?url='+encodeURIComponent(fileUrl)+'&embedded=true';
+    f.src=id?'https://docs.google.com/viewer?srcid='+encodeURIComponent(id)+'&embedded=true'
+            :'https://docs.google.com/viewer?url='+encodeURIComponent(fileUrl)+'&embedded=true';
     f.title=title||'عارض الملف';
     f.style.cssText='width:100%;height:calc(100vh - 120px);min-height:420px;border:0;background:#fff;border-radius:8px';
     f.setAttribute('allow','fullscreen');
     var note=document.createElement('div');
     note.style.cssText='font-size:.78rem;opacity:.85;padding:8px 4px 0';
     note.textContent='إذا ما ظهر الملف، اضغط تنزيل.';
-    msg.appendChild(f);
-    msg.appendChild(note);
+    msg.appendChild(f); msg.appendChild(note);
   }
 
-  prev.addEventListener('click',function(){ if(page>1) renderPage(page-1); });
-  next.addEventListener('click',function(){ if(pdf&&page<pdf.numPages) renderPage(page+1); });
-  document.getElementById('zi').addEventListener('click',function(){ zoom=Math.min(3,zoom+0.25); if(pdf) renderPage(page); });
-  document.getElementById('zo').addEventListener('click',function(){ zoom=Math.max(0.5,zoom-0.25); if(pdf) renderPage(page); });
-  window.addEventListener('resize',function(){ if(pdf) renderPage(page); });
+  var engine='pdfium';
+  var rtimer=null;
+  prev.addEventListener('click',function(){ if(page>1) go(page-1); });
+  next.addEventListener('click',function(){ if(total&&page<total) go(page+1); });
+  document.getElementById('zi').addEventListener('click',function(){ zoom=Math.min(3,zoom+0.25); if(total) go(page); });
+  document.getElementById('zo').addEventListener('click',function(){ zoom=Math.max(0.5,zoom-0.25); if(total) go(page); });
+  window.addEventListener('resize',function(){ if(!total) return; clearTimeout(rtimer); rtimer=setTimeout(function(){ go(page); },220); });
+
+  go(startPage);
 })();
 </script>
 <script src="/shared/visits.js" defer></script>
