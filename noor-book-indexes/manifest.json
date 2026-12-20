@@ -1,7 +1,7 @@
 {
-  "version": 201,
+  "version": 202,
   "updated": "2026-12-20",
-  "count": 247,
+  "count": 257,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -3398,6 +3398,126 @@
       "pdf_source": "https://ict.moe.gov.om/book/PDF/4/cls4_4A_AB/files/downloads/cls4_4A_AB.pdf",
       "pdf": "https://drive.google.com/uc?export=download&id=1ZEXuAffbKxxKGd9_iTY8WxGE5fwTPaLg",
       "pdf_id": "1ZEXuAffbKxxKGd9_iTY8WxGE5fwTPaLg",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "Science Talmith class2 p1",
+      "grade": 2,
+      "subject": "science",
+      "part": 2,
+      "kind": "student",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/2/Science Talmith class2 p1/files/downloads/Science Talmith class2 p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1fS83hSNdgAc8bfW8cAgxXuN5MDLCluIe",
+      "pdf_id": "1fS83hSNdgAc8bfW8cAgxXuN5MDLCluIe",
+      "source": "ict",
+      "semester": 2
+    },
+    {
+      "id": "Science Nashat class2 p1",
+      "grade": 2,
+      "subject": "science",
+      "part": 2,
+      "kind": "activity",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/2/Science Nashat class2 p1/files/downloads/Science Nashat class2 p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1Aj4cSYnLMjx0VVmXzDRBvijKrVq1Jlyb",
+      "pdf_id": "1Aj4cSYnLMjx0VVmXzDRBvijKrVq1Jlyb",
+      "source": "ict",
+      "semester": 2
+    },
+    {
+      "id": "cls4_Math_Talmith_P2",
+      "grade": 4,
+      "subject": "math",
+      "part": 1,
+      "kind": "student",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/4/cls4_Math_Talmith_P2/files/downloads/cls4_Math_Talmith_P2.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1hhic527md4vZhXpLcHOJaxvUA0gOiFt5",
+      "pdf_id": "1hhic527md4vZhXpLcHOJaxvUA0gOiFt5",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls4_Math_Talmith_P1",
+      "grade": 4,
+      "subject": "math",
+      "part": 1,
+      "kind": "student",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/4/cls4_Math_Talmith_P1/files/downloads/cls4_Math_Talmith_P1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1FB1ttDW7xrfm7E7R0sgrR5xXzYskVmVP",
+      "pdf_id": "1FB1ttDW7xrfm7E7R0sgrR5xXzYskVmVP",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "Science Talmith class 4 p1",
+      "grade": 4,
+      "subject": "science",
+      "part": 1,
+      "kind": "student",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/4/Science Talmith class 4 p1/files/downloads/Science Talmith class 4 p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1B7NypX_6lgN4SYjz60Nh6JRCE7WQXY7a",
+      "pdf_id": "1B7NypX_6lgN4SYjz60Nh6JRCE7WQXY7a",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "Science Nashat class 4 p1",
+      "grade": 4,
+      "subject": "science",
+      "part": 1,
+      "kind": "activity",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/4/Science Nashat class 4 p1/files/downloads/Science Nashat class 4 p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1cdhVGjk_oN_BKrTxYJ0G-s6lG9bA3za2",
+      "pdf_id": "1cdhVGjk_oN_BKrTxYJ0G-s6lG9bA3za2",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls2_Math_Nashat_p1",
+      "grade": 2,
+      "subject": "math",
+      "part": 1,
+      "kind": "activity",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/2/cls2_Math_Nashat_p1/files/downloads/cls2_Math_Nashat_p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1m5Z9iaozETUCeHUapc2tVQrQetFsRBB2",
+      "pdf_id": "1m5Z9iaozETUCeHUapc2tVQrQetFsRBB2",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "Science Nashat class1 p1",
+      "grade": 1,
+      "subject": "science",
+      "part": 1,
+      "kind": "activity",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/Science Nashat class1 p1/files/downloads/Science Nashat class1 p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1bznx0gdYITLZoRMYHxyYok6tfwOf76-0",
+      "pdf_id": "1bznx0gdYITLZoRMYHxyYok6tfwOf76-0",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "Science Nashat class3 p1",
+      "grade": 3,
+      "subject": "science",
+      "part": 1,
+      "kind": "activity",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/3/Science Nashat class3 p1/files/downloads/Science Nashat class3 p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1Zi6VLDjHBqL6wN7oXPgJg_nSRagXfIF_",
+      "pdf_id": "1Zi6VLDjHBqL6wN7oXPgJg_nSRagXfIF_",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "Math nashat class1 p1",
+      "grade": 1,
+      "subject": "math",
+      "part": 1,
+      "kind": "activity",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/Math nashat class1 p1/files/downloads/Math nashat class1 p1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1yuqwoQUZRvBrXqnKX4QwgTo2vuWuTg_1",
+      "pdf_id": "1yuqwoQUZRvBrXqnKX4QwgTo2vuWuTg_1",
       "source": "ict",
       "semester": 1
     }
