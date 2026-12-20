@@ -18,9 +18,9 @@ export async function renderPage({ version, url, pageIndex, cssWidth, dpr, nocma
   if (!doc) {
     const opts = {
       url,
-      cMapUrl: version === '3' ? '/viewer-demo/vendor/pdfjs3/cmaps/' : '/viewer-demo/vendor/pdfjs6/cmaps/',
+      cMapUrl: '/viewer-demo/vendor/pdfjs3/cmaps/',
       cMapPacked: true,
-      standardFontDataUrl: version === '3' ? '/viewer-demo/vendor/pdfjs3/standard_fonts/' : '/viewer-demo/vendor/pdfjs6/standard_fonts/',
+      standardFontDataUrl: '/viewer-demo/vendor/pdfjs3/standard_fonts/',
       disableAutoFetch: true,
       disableStream: false,
       rangeChunkSize: 262144
