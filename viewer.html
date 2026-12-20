@@ -326,7 +326,7 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   }
   function docShown(h){
     prog.hidden=true; ring.style.display='none'; msg.style.display='none';
-    h.style.display='block'; cv.hidden=true;
+    h.style.display='block'; cv.hidden=true; cv.style.display='none';
     pn.style.display='none'; plbl.textContent='';
     setTimeout(function(){ fitDoc(h); },120);
     setTimeout(function(){ fitDoc(h); },800);
