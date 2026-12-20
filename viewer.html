@@ -161,8 +161,27 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
     pn.textContent='1 / '+doc.numPages;
     renderPage(Math.min(startPage,doc.numPages));
   }).catch(function(e){
-    fail('ما قدرنا نفتح الملف. تحقّق من الاتصال، أو نزّله مباشرة.');
+    showFallback();
   });
+
+  function showFallback(){
+    ring.style.display='none';
+    prog.hidden=true;
+    cv.hidden=true;
+    document.getElementById('pager').style.display='none';
+    msg.style.display='flex';
+    msg.style.position='static';
+    msg.innerHTML='';
+    var f=document.createElement('iframe');
+    f.src='https://docs.google.com/viewer?srcid='+encodeURIComponent(id)+'&embedded=true';
+    f.title=title||'عارض الملف';
+    f.style.cssText='width:100%;height:calc(100vh - 130px);border:0;background:#fff;border-radius:8px';
+    var note=document.createElement('div');
+    note.style.cssText='font-size:.78rem;opacity:.85;padding:8px 4px 0';
+    note.textContent='إذا ما ظهر الملف، اضغط تنزيل.';
+    msg.appendChild(f);
+    msg.appendChild(note);
+  }
 
   prev.addEventListener('click',function(){ if(page>1) renderPage(page-1); });
   next.addEventListener('click',function(){ if(pdf&&page<pdf.numPages) renderPage(page+1); });
