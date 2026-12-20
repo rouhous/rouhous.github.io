@@ -119,7 +119,10 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
       var cssW=fitWidth()*zoom;
       var scale=cssW/base.width;
       var vp=p.getViewport({scale:scale});
-      var dpr=Math.min(window.devicePixelRatio||1,2);
+      var baseDpr=Math.min(window.devicePixelRatio||1,3);
+      var dpr=baseDpr*1.5;
+      var maxW=4096;
+      if(vp.width*dpr>maxW) dpr=maxW/vp.width;
       cv.width=Math.round(vp.width*dpr);
       cv.height=Math.round(vp.height*dpr);
       cv.style.width=Math.round(vp.width)+'px';
