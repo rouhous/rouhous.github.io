@@ -1,7 +1,7 @@
 {
-  "version": 199,
+  "version": 200,
   "updated": "2026-12-20",
-  "count": 258,
+  "count": 247,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -536,20 +536,6 @@
       "pdf_id": "1Rsd1kVBJ8KgpjKN1R85uHBhVsMl1BRn-"
     },
     {
-      "id": "cls9_cb_9B",
-      "grade": 9,
-      "subject": "english",
-      "part": 2,
-      "kind": "student",
-      "pages": 62,
-      "readable": true,
-      "lessons": 5,
-      "file": "index_cls9_cb_9B.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_cb_9B/files/downloads/cls9_cb_9B.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1f4kN4KGlzmFD3VDdoNfKWgdkRykw7V4L",
-      "pdf_id": "1f4kN4KGlzmFD3VDdoNfKWgdkRykw7V4L"
-    },
-    {
       "id": "cls9_it_p1",
       "grade": 9,
       "subject": "it",
@@ -576,20 +562,6 @@
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_math_ActivityBook_S1/files/downloads/cls9_math_ActivityBook_S1.pdf",
       "pdf": "https://drive.google.com/uc?export=download&id=1OvUqkL9ZZhnV-dYnwMSbbpFskhekxB85",
       "pdf_id": "1OvUqkL9ZZhnV-dYnwMSbbpFskhekxB85"
-    },
-    {
-      "id": "cls9_sb_9B",
-      "grade": 9,
-      "subject": "english",
-      "part": 2,
-      "kind": "skills",
-      "pages": 116,
-      "readable": false,
-      "lessons": 11,
-      "file": "index_cls9_sb_9B.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/9/cls9_sb_9B/files/downloads/cls9_sb_9B.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=11m-ZHKKCULQ4WWXvliS9uNPuXtNZjri-",
-      "pdf_id": "11m-ZHKKCULQ4WWXvliS9uNPuXtNZjri-"
     },
     {
       "id": "lugati_jamila_g10p1_Classical",
@@ -1474,20 +1446,6 @@
       "pdf_id": "1l3_Vt02VjLBXrVG24m4bAlZf0eW8n8PW"
     },
     {
-      "id": "english_courseb_g11p2_Classical",
-      "grade": 11,
-      "subject": "english",
-      "part": 2,
-      "kind": "student",
-      "pages": 83,
-      "readable": true,
-      "lessons": 38,
-      "file": "index_english_courseb_g11p2_Classical.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/english_courseb_g11p2_Classical/files/downloads/english_courseb_g11p2_Classical.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1SAdhxE_B_20j2mp9zGoqaiWtHI_nztfX",
-      "pdf_id": "1SAdhxE_B_20j2mp9zGoqaiWtHI_nztfX"
-    },
-    {
       "id": "english_workb_g11p1_Classical",
       "grade": 11,
       "subject": "english",
@@ -1500,20 +1458,6 @@
       "pdf_source": "https://ict.moe.gov.om/book/PDF/11/english_workb_g11p1_Classical/files/downloads/english_workb_g11p1_Classical.pdf",
       "pdf": "https://drive.google.com/uc?export=download&id=1xa26bV7vtE8ORHZvjoaiyhZyelm1IUxq",
       "pdf_id": "1xa26bV7vtE8ORHZvjoaiyhZyelm1IUxq"
-    },
-    {
-      "id": "cls11_wb_11B",
-      "grade": 11,
-      "subject": "english",
-      "part": 2,
-      "kind": "workbook",
-      "pages": 96,
-      "readable": false,
-      "lessons": 39,
-      "file": "index_cls11_wb_11B.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/11/cls11_wb_11B/files/downloads/cls11_wb_11B.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1YO3ydSDF_bH9jSzBIrPFmron0gMMLaOg",
-      "pdf_id": "1YO3ydSDF_bH9jSzBIrPFmron0gMMLaOg"
     },
     {
       "id": "cls11_Insights2_SB",
@@ -1698,20 +1642,6 @@
       "pdf_id": "1k_DFUFrXIiSfPaRBEOFuaaurdYf8T1Kd"
     },
     {
-      "id": "english_courseb_g12p2_Classical",
-      "grade": 12,
-      "subject": "english",
-      "part": 2,
-      "kind": "student",
-      "pages": 79,
-      "readable": true,
-      "lessons": 37,
-      "file": "index_english_courseb_g12p2_Classical.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/english_courseb_g12p2_Classical/files/downloads/english_courseb_g12p2_Classical.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=19hce4eOxIHAEKfYc7YriavFTfOU1Xuxj",
-      "pdf_id": "19hce4eOxIHAEKfYc7YriavFTfOU1Xuxj"
-    },
-    {
       "id": "cls12_wb_12A",
       "grade": 12,
       "subject": "english",
@@ -1724,20 +1654,6 @@
       "pdf_source": "https://ict.moe.gov.om/book/PDF/12/cls12_wb_12A/files/downloads/cls12_wb_12A.pdf",
       "pdf": "https://drive.google.com/uc?export=download&id=1X49RqL9cHmWWGk_-xWAYR1crTC1h0qTN",
       "pdf_id": "1X49RqL9cHmWWGk_-xWAYR1crTC1h0qTN"
-    },
-    {
-      "id": "english_workb_g12p2_Classical",
-      "grade": 12,
-      "subject": "english",
-      "part": 2,
-      "kind": "workbook",
-      "pages": 99,
-      "readable": true,
-      "lessons": 40,
-      "file": "index_english_workb_g12p2_Classical.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/12/english_workb_g12p2_Classical/files/downloads/english_workb_g12p2_Classical.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1LbmYuqaFnMBAxMDNFk96GZWKOvw9f5Ww",
-      "pdf_id": "1LbmYuqaFnMBAxMDNFk96GZWKOvw9f5Ww"
     },
     {
       "id": "cls12_Insights3_SB",
@@ -2272,34 +2188,6 @@
       "pdf_id": "1Of6Yf0QivZWCix_eiPxxYHxs63Y4ZaP6"
     },
     {
-      "id": "cls5_CB_5B",
-      "grade": 5,
-      "subject": "english",
-      "part": 2,
-      "kind": "student",
-      "pages": 122,
-      "readable": true,
-      "lessons": 13,
-      "file": "index_cls5_CB_5B.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5_CB_5B/files/downloads/cls5_CB_5B.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1-zdfZFzKoHRAlxXPMRpCNF2FZYfrwFyA",
-      "pdf_id": "1-zdfZFzKoHRAlxXPMRpCNF2FZYfrwFyA"
-    },
-    {
-      "id": "cls5B_AB",
-      "grade": 5,
-      "subject": "english",
-      "part": 2,
-      "kind": "activity",
-      "pages": 74,
-      "readable": true,
-      "lessons": 11,
-      "file": "index_cls5B_AB.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/5/cls5B_AB/files/downloads/cls5B_AB.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1UDskIFwfISM-7aWt0mx5KuANbZibP2gv",
-      "pdf_id": "1UDskIFwfISM-7aWt0mx5KuANbZibP2gv"
-    },
-    {
       "id": "Math Talib cls5 p1",
       "grade": 5,
       "subject": "math",
@@ -2483,7 +2371,7 @@
     },
     {
       "id": "cls6_Arabic_P1",
-      "grade": "6",
+      "grade": 6,
       "subject": "اللغة العربية",
       "part": "1",
       "kind": "student",
@@ -2497,7 +2385,7 @@
     },
     {
       "id": "cls6_Arabic_P2",
-      "grade": "6",
+      "grade": 6,
       "subject": "اللغة العربية",
       "part": "2",
       "kind": "student",
@@ -2511,9 +2399,9 @@
     },
     {
       "id": "cls6_cb_6A",
-      "grade": "6",
-      "subject": "English",
-      "part": "1",
+      "grade": 6,
+      "subject": "english",
+      "part": 1,
       "kind": "student",
       "pages": 112,
       "readable": true,
@@ -2525,9 +2413,9 @@
     },
     {
       "id": "cls6_Activity_Book_6A",
-      "grade": "6",
-      "subject": "English",
-      "part": "1",
+      "grade": 6,
+      "subject": "english",
+      "part": 1,
       "kind": "activity",
       "pages": 82,
       "readable": true,
@@ -2538,36 +2426,8 @@
       "pdf_id": "1t0XxWgosbivjRKfNVVNB8pz3Z2M8y-WB"
     },
     {
-      "id": "cls2B_CB",
-      "grade": "6",
-      "subject": "English",
-      "part": "2",
-      "kind": "student",
-      "pages": 111,
-      "readable": true,
-      "lessons": 15,
-      "file": "index_cls2B_CB.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls2B_CB/files/downloads/cls2B_CB.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1ebA2XBB9MInmnW1sweQrIf1YKYSk1aNl",
-      "pdf_id": "1ebA2XBB9MInmnW1sweQrIf1YKYSk1aNl"
-    },
-    {
-      "id": "cls6B_WB",
-      "grade": "6",
-      "subject": "English",
-      "part": "2",
-      "kind": "activity",
-      "pages": 74,
-      "readable": true,
-      "lessons": 10,
-      "file": "index_cls6B_WB.json",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls6B_WB/files/downloads/cls6B_WB.pdf",
-      "pdf": "https://drive.google.com/uc?export=download&id=1KVgLdc6wrtpXagQ8WBbhF1qv9j3iAY5v",
-      "pdf_id": "1KVgLdc6wrtpXagQ8WBbhF1qv9j3iAY5v"
-    },
-    {
       "id": "cls6_MathStudent_P1",
-      "grade": "6",
+      "grade": 6,
       "subject": "الرياضيات",
       "part": "1",
       "kind": "student",
@@ -2581,7 +2441,7 @@
     },
     {
       "id": "cls6_F2_Math_StudentBook",
-      "grade": "6",
+      "grade": 6,
       "subject": "الرياضيات",
       "part": "2",
       "kind": "student",
@@ -2595,7 +2455,7 @@
     },
     {
       "id": "Math_Nashat_cls6_p1",
-      "grade": "6",
+      "grade": 6,
       "subject": "الرياضيات",
       "part": "1",
       "kind": "activity",
@@ -2609,7 +2469,7 @@
     },
     {
       "id": "cls6_F2_Math_ExBook",
-      "grade": "6",
+      "grade": 6,
       "subject": "الرياضيات",
       "part": "2",
       "kind": "activity",
@@ -2623,7 +2483,7 @@
     },
     {
       "id": "cls6_Social_P1",
-      "grade": "6",
+      "grade": 6,
       "subject": "الدراسات الاجتماعية",
       "part": "1",
       "kind": "student",
@@ -2637,7 +2497,7 @@
     },
     {
       "id": "cls6_Social_P2",
-      "grade": "6",
+      "grade": 6,
       "subject": "الدراسات الاجتماعية",
       "part": "2",
       "kind": "student",
@@ -2651,7 +2511,7 @@
     },
     {
       "id": "maharat_g6_Classical",
-      "grade": "6",
+      "grade": 6,
       "subject": "المهارات الحياتية",
       "part": "1",
       "kind": "student",
@@ -2665,7 +2525,7 @@
     },
     {
       "id": "cls6_SciStudent_P1",
-      "grade": "6",
+      "grade": 6,
       "subject": "العلوم",
       "part": "1",
       "kind": "student",
@@ -2679,7 +2539,7 @@
     },
     {
       "id": "Science_Nashat_cls6_p1",
-      "grade": "6",
+      "grade": 6,
       "subject": "العلوم",
       "part": "1",
       "kind": "activity",
@@ -2693,7 +2553,7 @@
     },
     {
       "id": "cls6_F2_Science_StudentBook",
-      "grade": "6",
+      "grade": 6,
       "subject": "العلوم",
       "part": "2",
       "kind": "student",
@@ -2707,7 +2567,7 @@
     },
     {
       "id": "cls6_F2_Science_ExBook",
-      "grade": "6",
+      "grade": 6,
       "subject": "العلوم",
       "part": "2",
       "kind": "activity",
@@ -2721,7 +2581,7 @@
     },
     {
       "id": "cls7_Islamic_P1",
-      "grade": "7",
+      "grade": 7,
       "subject": "التربية الإسلامية",
       "part": "1",
       "kind": "student",
@@ -2735,7 +2595,7 @@
     },
     {
       "id": "cls7_Islamic_P2",
-      "grade": "7",
+      "grade": 7,
       "subject": "التربية الإسلامية",
       "part": "2",
       "kind": "student",
@@ -2749,7 +2609,7 @@
     },
     {
       "id": "lugati_jamila_g7p1_Classical",
-      "grade": "7",
+      "grade": 7,
       "subject": "اللغة العربية",
       "part": "1",
       "kind": "student",
@@ -2763,7 +2623,7 @@
     },
     {
       "id": "cls7_Arabic_P2",
-      "grade": "7",
+      "grade": 7,
       "subject": "اللغة العربية",
       "part": "2",
       "kind": "student",
@@ -2777,9 +2637,9 @@
     },
     {
       "id": "cls7_cb_7A",
-      "grade": "7",
-      "subject": "اللغة الإنجليزية",
-      "part": "1",
+      "grade": 7,
+      "subject": "english",
+      "part": 1,
       "kind": "student",
       "pages": 114,
       "readable": true,
@@ -2791,9 +2651,9 @@
     },
     {
       "id": "cls7_sb_7A",
-      "grade": "7",
-      "subject": "اللغة الإنجليزية",
-      "part": "1",
+      "grade": 7,
+      "subject": "english",
+      "part": 1,
       "kind": "activity",
       "pages": 80,
       "readable": true,
@@ -2805,7 +2665,7 @@
     },
     {
       "id": "cls7_Math_nashat_p1",
-      "grade": "7",
+      "grade": 7,
       "subject": "الرياضيات",
       "part": "1",
       "kind": "activity",
@@ -2819,7 +2679,7 @@
     },
     {
       "id": "cls7_Math_talib_p1",
-      "grade": "7",
+      "grade": 7,
       "subject": "الرياضيات",
       "part": "1",
       "kind": "student",
@@ -2833,7 +2693,7 @@
     },
     {
       "id": "cls7_MathSkills_P2",
-      "grade": "7",
+      "grade": 7,
       "subject": "الرياضيات",
       "part": "2",
       "kind": "activity",
@@ -3003,7 +2863,7 @@
       "id": "Team_Together_Oman_8A_Activity_Book",
       "grade": 8,
       "subject": "english",
-      "part": "1",
+      "part": 1,
       "kind": "activity",
       "pages": 76,
       "readable": true,
@@ -3054,30 +2914,6 @@
       "semester": 1
     },
     {
-      "id": "cls1_ActivityBook_1B",
-      "grade": 1,
-      "subject": "english",
-      "part": 1,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=16ks2YIm62MptMhjCa5Y7XO2qknzPhgnT",
-      "pdf_id": "16ks2YIm62MptMhjCa5Y7XO2qknzPhgnT",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_ActivityBook_1B/files/downloads/cls1_ActivityBook_1B.pdf",
-      "source": "ict",
-      "semester": 1
-    },
-    {
-      "id": "cls1_1B_SS",
-      "grade": 1,
-      "subject": "english",
-      "part": 1,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=17uVuc3_s-4cnKdXUUTrint_t2Yl5e6Y6",
-      "pdf_id": "17uVuc3_s-4cnKdXUUTrint_t2Yl5e6Y6",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_1B_SS/files/downloads/cls1_1B_SS.pdf",
-      "source": "ict",
-      "semester": 1
-    },
-    {
       "id": "cls1_4_guide_math_for_parent",
       "grade": 1,
       "subject": "math",
@@ -3114,18 +2950,6 @@
       "semester": 2
     },
     {
-      "id": "english_sb_g10p2_Classical",
-      "grade": 10,
-      "subject": "english",
-      "part": 2,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=1C8y7oCANndokc6gBW2GrOtLnvOhRfkFC",
-      "pdf_id": "1C8y7oCANndokc6gBW2GrOtLnvOhRfkFC",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/10/english_sb_g10p2_Classical/files/downloads/english_sb_g10p2_Classical.pdf",
-      "source": "ict",
-      "semester": 2
-    },
-    {
       "id": "cls7_11_Interactive_Whiteboard_Clever_Math",
       "grade": 11,
       "subject": "math",
@@ -3153,49 +2977,29 @@
       "id": "cls2_Class_book_2A",
       "grade": 2,
       "subject": "english",
-      "part": 2,
+      "part": 1,
       "kind": "student",
       "pdf": "https://drive.google.com/uc?export=download&id=12Gug3IsVtJA4Fw7BPghQhX6-V09uBVU6",
       "pdf_id": "12Gug3IsVtJA4Fw7BPghQhX6-V09uBVU6",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/2/cls2_Class_book_2A/files/downloads/cls2_Class_book_2A.pdf",
       "source": "ict",
-      "semester": 2
+      "semester": 1,
+      "pages": 80,
+      "readable": true
     },
     {
       "id": "cls2_Activity_Book_2A",
       "grade": 2,
       "subject": "english",
-      "part": 2,
-      "kind": "student",
+      "part": 1,
+      "kind": "activity",
       "pdf": "https://drive.google.com/uc?export=download&id=1E6j8S5taJa3M_nKmeUCgfMm5XlFQIzsZ",
       "pdf_id": "1E6j8S5taJa3M_nKmeUCgfMm5XlFQIzsZ",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/2/cls2_Activity_Book_2A/files/downloads/cls2_Activity_Book_2A.pdf",
       "source": "ict",
-      "semester": 2
-    },
-    {
-      "id": "cls2_ActivityBook_2B",
-      "grade": 2,
-      "subject": "english",
-      "part": 2,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=18oUY3k6jju8KMl6IBK4d2AIHAO9sc7DV",
-      "pdf_id": "18oUY3k6jju8KMl6IBK4d2AIHAO9sc7DV",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/2/cls2_ActivityBook_2B/files/downloads/cls2_ActivityBook_2B.pdf",
-      "source": "ict",
-      "semester": 2
-    },
-    {
-      "id": "cls2_Sounds_And_Spelling_book_2B",
-      "grade": 2,
-      "subject": "english",
-      "part": 2,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=1C067wI24RvQrRTHJQ60GEOQwq4_QCeDv",
-      "pdf_id": "1C067wI24RvQrRTHJQ60GEOQwq4_QCeDv",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/2/cls2_Sounds_And_Spelling_book_2B/files/downloads/cls2_Sounds_And_Spelling_book_2B.pdf",
-      "source": "ict",
-      "semester": 2
+      "semester": 1,
+      "pages": 67,
+      "readable": true
     },
     {
       "id": "cls2_MathActiv_P2",
@@ -3254,30 +3058,6 @@
       "pdf": "https://drive.google.com/uc?export=download&id=1ZosT2e4SU7hQHO5NoMJYxHAOnsZhvZ69",
       "pdf_id": "1ZosT2e4SU7hQHO5NoMJYxHAOnsZhvZ69",
       "pdf_source": "https://ict.moe.gov.om/book/PDF/3/cls3_3A_AB/files/downloads/cls3_3A_AB.pdf",
-      "source": "ict",
-      "semester": 1
-    },
-    {
-      "id": "cls3_3B_CB",
-      "grade": 3,
-      "subject": "english",
-      "part": 1,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=1m0q1A3kr1u-n8umZx0yCN0S7v9Ouo-mn",
-      "pdf_id": "1m0q1A3kr1u-n8umZx0yCN0S7v9Ouo-mn",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/3/cls3_3B_CB/files/downloads/cls3_3B_CB.pdf",
-      "source": "ict",
-      "semester": 1
-    },
-    {
-      "id": "cls3_3B_AB",
-      "grade": 3,
-      "subject": "english",
-      "part": 1,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=1DBVEXG3FB6bGRPQXuuJENtenL67y7ddQ",
-      "pdf_id": "1DBVEXG3FB6bGRPQXuuJENtenL67y7ddQ",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/3/cls3_3B_AB/files/downloads/cls3_3B_AB.pdf",
       "source": "ict",
       "semester": 1
     },
@@ -3388,18 +3168,6 @@
       "pdf_source": "https://ict.moe.gov.om/book/PDF/4/cls4_arabic_S2P2/files/downloads/cls4_arabic_S2P2.pdf",
       "source": "ict",
       "semester": 2
-    },
-    {
-      "id": "cls4_4B_AB",
-      "grade": 4,
-      "subject": "english",
-      "part": 1,
-      "kind": "student",
-      "pdf": "https://drive.google.com/uc?export=download&id=15GeDM22XYm6iKRKjsLiG-1g5Yai1EfiL",
-      "pdf_id": "15GeDM22XYm6iKRKjsLiG-1g5Yai1EfiL",
-      "pdf_source": "https://ict.moe.gov.om/book/PDF/4/cls4_4B_AB/files/downloads/cls4_4B_AB.pdf",
-      "source": "ict",
-      "semester": 1
     },
     {
       "id": "cls4_Math_Nashat_P2",
@@ -3534,6 +3302,104 @@
       "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_Arabic_F1P2/files/downloads/cls1_Arabic_F1P2.pdf",
       "pdf": "https://github.com/rouhous/rouhous.github.io/releases/download/book-cls1-Arabic-F1P2/cls1_Arabic_F1P2.pdf",
       "source": "ministry"
+    },
+    {
+      "id": "cls1_Class_book_1A",
+      "grade": 1,
+      "subject": "english",
+      "part": 1,
+      "kind": "student",
+      "pages": 78,
+      "readable": true,
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_Class_book_1A/files/downloads/cls1_Class_book_1A.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1L5isWy2CvjLT13b5vUT1uY4w0Dd8F88e",
+      "pdf_id": "1L5isWy2CvjLT13b5vUT1uY4w0Dd8F88e",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls1_Activity_Book_A1",
+      "grade": 1,
+      "subject": "english",
+      "part": 1,
+      "kind": "activity",
+      "pages": 46,
+      "readable": true,
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_Activity_Book_A1/files/downloads/cls1_Activity_Book_A1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1epb9UiksGvManZIG07LBnDRkyz2OlF3J",
+      "pdf_id": "1epb9UiksGvManZIG07LBnDRkyz2OlF3J",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls1_Sounds_And_Spelling_book_A1",
+      "grade": 1,
+      "subject": "english",
+      "part": 1,
+      "kind": "student",
+      "pages": 96,
+      "readable": true,
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_Sounds_And_Spelling_book_A1/files/downloads/cls1_Sounds_And_Spelling_book_A1.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1DPFa-6LF0-hizs-1iPUhdJ5bJZE4KDfl",
+      "pdf_id": "1DPFa-6LF0-hizs-1iPUhdJ5bJZE4KDfl",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls2_Sounds_And_Spelling_book_2A",
+      "grade": 2,
+      "subject": "english",
+      "part": 1,
+      "kind": "student",
+      "pages": 130,
+      "readable": false,
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/2/cls2_Sounds_And_Spelling_book_2A/files/downloads/cls2_Sounds_And_Spelling_book_2A.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1dVNwPTWBcSo8EybuHfFdsIFh4n0zgnP7",
+      "pdf_id": "1dVNwPTWBcSo8EybuHfFdsIFh4n0zgnP7",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls3_3A_CB",
+      "grade": 3,
+      "subject": "english",
+      "part": 1,
+      "kind": "student",
+      "pages": 127,
+      "readable": true,
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/3/cls3_3A_CB/files/downloads/cls3_3A_CB.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1Lehemu9crOaLQZg8JPgnNy3VEcSBfz2H",
+      "pdf_id": "1Lehemu9crOaLQZg8JPgnNy3VEcSBfz2H",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls4_4A_CB",
+      "grade": 4,
+      "subject": "english",
+      "part": 1,
+      "kind": "student",
+      "pages": 118,
+      "readable": true,
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/4/cls4_4A_CB/files/downloads/cls4_4A_CB.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=13v-K3bNqxM7o8JhsvnzDmWD_g17sQAgx",
+      "pdf_id": "13v-K3bNqxM7o8JhsvnzDmWD_g17sQAgx",
+      "source": "ict",
+      "semester": 1
+    },
+    {
+      "id": "cls4_4A_AB",
+      "grade": 4,
+      "subject": "english",
+      "part": 1,
+      "kind": "activity",
+      "pages": 82,
+      "readable": true,
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/4/cls4_4A_AB/files/downloads/cls4_4A_AB.pdf",
+      "pdf": "https://drive.google.com/uc?export=download&id=1ZEXuAffbKxxKGd9_iTY8WxGE5fwTPaLg",
+      "pdf_id": "1ZEXuAffbKxxKGd9_iTY8WxGE5fwTPaLg",
+      "source": "ict",
+      "semester": 1
     }
   ],
   "pdf_host": "drive.google.com (rouhous@gmail.com / noor-books)"
