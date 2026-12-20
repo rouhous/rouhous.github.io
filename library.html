@@ -635,7 +635,8 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     gridEl.innerHTML=""; stateEl.innerHTML="";
     gridEl.className="grid";
     var list=items.filter(match);
-    var grouped=(state.sec==="books" && state.grade!=null) || state.sec==="guides";
+    var wide=window.matchMedia("(min-width:600px)").matches;
+    var grouped=((state.sec==="books" && state.grade!=null) || state.sec==="guides") && wide;
     list.sort(function(a,b){
       if(state.sec==="assess"){
         if((a.p||0)!==(b.p||0)) return (a.p||0)-(b.p||0);
@@ -644,6 +645,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
         return (a.t||"")<(b.t||"")?-1:1;
       }
       if((a.g||0)!==(b.g||0)) return (a.g||0)-(b.g||0);
+      if(!grouped && a.subj!==b.subj) return subjLabel(a.subj)<subjLabel(b.subj)?-1:1;
       return (a.t||"")<(b.t||"")?-1:1;
     });
     if(!list.length){
