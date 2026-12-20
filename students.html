@@ -13,181 +13,46 @@
 <meta property="og:title" content="للطلاب | جاهز للتعليم">
 <meta property="og:description" content="أدوات الطالب في جاهز للتعليم: جاهز للاختبارات و رحلتي مع الإنجليزية.">
 <meta property="og:url" content="https://rouhous.com/students.html">
-<style>
-:root{--navy:#102b46;--navy2:#1a4467;--gold:#d3a343;--ink:#172b3d;--muted:#5d6f81;--paper:#f4f7fa;--line:#e2e8ef}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 14px}
-html[data-lang="ar"] .en{display:none!important}
-html[data-lang="en"] .ar{display:none!important}
-html[data-lang="en"] .card h3,html[data-lang="en"] .idmini b{text-align:left}
-
-/* top bar */
-.topbar{background:var(--navy);color:#fff}
-.topbar .row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px}
-.brand{font-weight:800;font-size:.95rem;letter-spacing:.2px;display:inline-flex;align-items:center;gap:8px}
-.brandmark{width:36px;height:36px;border-radius:50%;flex:none;display:block;background:#102b46}
-.lang{border:1px solid #ffffff59;background:transparent;color:#fff;font:inherit;font-size:.78rem;font-weight:700;border-radius:20px;padding:5px 13px;cursor:pointer}
-
-/* intro card: never more than half a phone screen */
-.intro{margin:12px 0 0;border-radius:16px;padding:15px 16px 14px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:grid;gap:9px;overflow:hidden}
-.intro .eyebrow{margin:0;font-size:.62rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#f0cc80}
-.intro h1{margin:0;font-size:1.3rem;line-height:1.25;letter-spacing:-.2px}
-.intro .lead{margin:0;font-size:.82rem;line-height:1.5;color:#dbe7f0}
-.idmini{display:flex;align-items:center;gap:8px;margin:1px 0 0;padding-top:9px;border-top:1px solid #ffffff26}
-.idmini img{width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);flex:none}
-.idmini b{display:block;font-size:.75rem;line-height:1.3;font-weight:700}
-.idmini small{display:block;font-size:.66rem;line-height:1.35;color:#bfd3e3}
-.intro-art{display:none}
-
-/* quick links */
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:11px 0 1px}
-.chips::-webkit-scrollbar{display:none}
-.chips a{flex:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 10px;font-size:.72rem;font-weight:700;color:#245476}
-
-/* sections and the two-up card grid */
-.section{margin-top:18px}
-.section-head{margin:0 0 9px}
-.section-head h2{margin:0;font-size:.98rem;color:var(--navy)}
-.section-head p{margin:2px 0 0;font-size:.72rem;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:7px;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
-.card:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
-.card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:#eef3f7}
-.card .body{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
-.card h3{margin:0;font-size:.85rem;line-height:1.3;color:var(--navy)}
-.card p{margin:0;font-size:.69rem;line-height:1.45;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.more{margin-top:auto;display:block;text-align:center;border-radius:9px;background:#eef3f7;color:#1c5279;font-size:.74rem;font-weight:800;padding:7px 8px}
-.more::after{content:"";position:absolute;inset:0;border-radius:14px}
-.card:hover .more,.card:focus-within .more{background:var(--navy);color:#fff}
-
-/* two small side cards */
-.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:9px}
-.mini a{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px}
-.mini b{display:block;font-size:.79rem;line-height:1.35;color:var(--navy);margin-bottom:2px}
-.mini span{font-size:.67rem;line-height:1.4;color:var(--muted)}
-
-/* footer */
-.footer{margin-top:22px;background:var(--navy);color:#dce7f0;padding:16px 0 18px}
-.footer .row{display:flex;flex-direction:column;gap:7px}
-.footer b{font-size:.85rem}
-.footer .small{font-size:.67rem;color:#b9c9d7}
-.footer nav{display:flex;flex-wrap:wrap;gap:12px;font-size:.75rem}
-.footer nav a{color:#fff}
-
-@media(min-width:760px){
-  body{font-size:16px}
-  .wrap{padding:0 24px}
-  .topbar .row{min-height:62px}
-  .brand{font-size:1.1rem}
-  .lang{font-size:.85rem;padding:7px 16px}
-  .intro{grid-template-columns:minmax(0,1fr) 280px;align-items:center;gap:28px;padding:26px 28px;margin-top:18px;border-radius:20px}
-  .intro-art{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 12px 28px #061b2e55}
-  .intro .eyebrow{font-size:.72rem}
-  .intro h1{font-size:2rem;letter-spacing:-.6px}
-  .intro .lead{font-size:.95rem;max-width:58ch}
-  .idmini{margin-top:6px;padding-top:12px}
-  .idmini img{width:42px;height:42px}
-  .idmini b{font-size:.86rem}
-  .idmini small{font-size:.76rem}
-  .chips{margin:0;padding:16px 0 0;flex-wrap:wrap;gap:8px}
-  .chips a{font-size:.82rem;padding:7px 14px}
-  .sections{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
-  .section{margin-top:0}
-  .section-head{margin-bottom:12px}
-  .section-head h2{font-size:1.1rem}
-  .section-head p{font-size:.82rem}
-  .cards{gap:14px}
-  .card{padding:10px;border-radius:16px}
-  .card h3{font-size:.95rem}
-  .card p{font-size:.78rem}
-  .more{padding:8px 12px;font-size:.78rem}
-  .mini{margin-top:16px;gap:16px}
-  .mini a{padding:16px 18px;border-radius:16px}
-  .mini b{font-size:.95rem}
-  .mini span{font-size:.82rem}
-  .footer{margin-top:32px;padding:22px 0}
-  .footer .row{flex-direction:row;align-items:center;justify-content:space-between}
-  .footer b{font-size:.95rem}
-  .footer .small{font-size:.78rem}
-  .footer nav{font-size:.82rem}
-}
-
-/* home intro text block */
-.introtext{margin-top:2px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 2px 8px #102b4609}
-.introtext p{margin:0 0 10px;font-size:.85rem;line-height:1.85;color:var(--ink)}
-.introtext p:last-child{margin-bottom:0}
-.artlink{display:block;margin-top:12px;text-align:center;border-radius:9px;background:#eef3f7;color:#1c5279;font-size:.78rem;font-weight:800;padding:9px 10px;line-height:1.5}
-/* article page */
-.post{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 6px;box-shadow:0 2px 8px #102b4609}
-.post .byline{margin:0 0 6px;font-size:.72rem;line-height:1.7;color:var(--muted)}
-.post h2{margin:18px 0 8px;font-size:1rem;line-height:1.4;color:var(--navy)}
-.post p{margin:0 0 12px;font-size:.88rem;line-height:1.95;color:var(--ink)}
-@media(min-width:600px){
-  .introtext{padding:18px 20px}
-  .introtext p{font-size:.95rem;line-height:1.9}
-  .artlink{font-size:.88rem}
-  .post{padding:26px 30px 12px}
-  .post .byline{font-size:.8rem}
-  .post h2{font-size:1.12rem;margin-top:24px}
-  .post p{font-size:.98rem;line-height:2}
-}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shared/figma-layout.css">
 </head>
 <body>
 
-<div class="topbar"><div class="wrap row">
-  <a class="brand" href="https://rouhous.com/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="36" height="36">جاهز للتعليم</a>
-  <button class="lang" id="language" type="button" aria-label="Switch language">العربية</button>
-</div></div>
+<div class="top"><div class="wrap nav"><a class="brand" href="/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="40" height="40"><span><span class="ar">جاهز للتعليم</span><span class="en">Jahez for Education</span></span></a><nav class="navlinks"><a href="/"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/students.html" aria-current="page"><span class="ar">الطلاب</span><span class="en">Students</span></a><a href="/teachers.html"><span class="ar">المعلمون</span><span class="en">Teachers</span></a><a href="/downloads.html"><span class="ar">التحميل</span><span class="en">Downloads</span></a><a href="/library.html"><span class="ar">المكتبة</span><span class="en">Library</span></a><a href="/about.html"><span class="ar">من نحن</span><span class="en">About</span></a></nav><div class="navright"><button class="lang" id="language" type="button" aria-label="Switch language">العربية</button></div></div></div>
 
 <main class="wrap">
-
-  <section class="intro">
-    <div class="intro-copy">
-      <p class="eyebrow"><span class="en">جاهز للتعليم · Students</span><span class="ar">جاهز للتعليم · الطلاب</span></p>
-      <h1><span class="en">For students.</span><span class="ar">للطلاب.</span></h1>
-      <p class="lead"><span class="en">Practice, revision and English learning, free to start.</span><span class="ar">تدريب و مراجعة و تعلّم الإنجليزية، مجانًا للبداية.</span></p>
-    </div>
-    <img class="intro-art" src="assets/oman-classroom.svg" alt="طلاب في صف دراسي" width="320" height="213">
-  </section>
-
-  <nav class="chips" aria-label="روابط سريعة">
-    <a href="/"><span class="en">Home</span><span class="ar">الرئيسية</span></a>
-    <a href="/downloads.html"><span class="en">Downloads</span><span class="ar">تحميل التطبيقات</span></a>
-    <a href="/about.html"><span class="en">About</span><span class="ar">من نحن</span></a>
-  </nav>
-
-  <section class="section" id="tools">
-    <div class="section-head">
-      <h2><span class="en">Student tools</span><span class="ar">أدوات الطالب</span></h2>
-      <p><span class="en">Two apps, both free to start.</span><span class="ar">تطبيقان، مجانيان للبداية.</span></p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <img src="assets/app-jahez-exams.svg" alt="" loading="lazy" width="640" height="360">
-        <div class="body">
-          <h3>جاهز للاختبارات</h3>
-          <p><span class="en">Interactive English exam practice with instant feedback.</span><span class="ar">تدريب تفاعلي على اختبارات الإنجليزية، مع تغذية راجعة فورية.</span></p>
-          <a class="more" href="/apps/jahez-exams.html" aria-label="جاهز للاختبارات: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/app-my-english-journey.svg" alt="" loading="lazy" width="640" height="360">
-        <div class="body">
-          <h3>رحلتي مع الإنجليزية</h3>
-          <p><span class="en">A structured course with vocabulary, practice, games and progress rewards.</span><span class="ar">دورة منظمة: مفردات وتدريب وألعاب ومكافآت تقدّم.</span></p>
-          <a class="more" href="/apps/my-english-journey.html" aria-label="رحلتي مع الإنجليزية: المزيد"><span class="en">More →</span><span class="ar">المزيد ←</span></a>
-        </div>
-      </article>
-    
-    </div>
-  </section>
-
+<section class="pagehead">
+  <p class="crumb"><span class="ar">الرئيسية / الطلاب</span><span class="en">Home / Students</span></p>
+  <h1><span class="ar">للطلاب</span><span class="en">For students</span></h1>
+  <p><span class="ar">تدريب و مراجعة في كل المواد، و تعلّم الإنجليزية — تطبيقان مجانيان يبدآن من هاتفك.</span><span class="en">Practice and revision in every subject, and English learning — two apps, both free to start, both from your phone.</span></p>
+</section>
+<section class="section"><div class="cards g2"><article class="card">
+  <img src="/assets/app-jahez-exams.svg" alt="" loading="lazy" width="640" height="360">
+  <div class="body">
+    <span class="badge"><span class="ar">الصفوف ٥–١٢</span><span class="en">Grades 5–12</span></span>
+    <h3><span class="ar">جاهز للاختبارات</span><span class="en">Jahez Exams</span></h3>
+    <p><span class="ar">مساحة تدريب لطلاب الصفوف ٥ إلى ١٢ في كل المواد: تدريب على الدروس والوحدات، واختبارات شاملة، ومراجعة، مع تصحيح فوري.</span><span class="en">A practice space for students in grades 5 to 12, in every subject: lesson and unit practice, comprehensive tests and revision, with instant feedback.</span></p>
+    <div class="actions"><a class="btn primary" href="/apps/jahez-exams.html"><span class="ar">التفاصيل ←</span><span class="en">Details →</span></a></div>
+  </div>
+</article><article class="card">
+  <img src="/assets/app-my-english-journey.svg" alt="" loading="lazy" width="640" height="360">
+  <div class="body">
+    <span class="badge"><span class="ar">الصفوف ١–١٢</span><span class="en">Grades 1–12</span></span>
+    <h3><span class="ar">رحلتي مع الإنجليزية</span><span class="en">My English Journey</span></h3>
+    <p><span class="ar">دورة متدرجة لتعلّم الإنجليزية للطالب: مفردات وتدريب وألعاب ومكافآت للتقدم، مع بوابة للمعلم.</span><span class="en">A staged English course for the student: vocabulary, practice, games and rewards for progress, with a teacher portal.</span></p>
+    <div class="actions"><a class="btn primary" href="/apps/my-english-journey.html"><span class="ar">التفاصيل ←</span><span class="en">Details →</span></a></div>
+  </div>
+</article></div></section>
+<section class="section">
+  <div class="about">
+    <img class="ph" src="/assets/houssem-rouatbi.jpg" alt="" width="66" height="66">
+    <div><h4><span class="ar">جاهز للاختبارات في كل المواد</span><span class="en">Jahez Exams covers every subject</span></h4>
+    <p><span class="ar">مراجعة، تدريب، و اختبارات بالشكل الوزاري للصفوف ٥–١٢ — و ليست خاصة بالإنجليزية.</span><span class="en">Revision, practice and ministry-style exams for grades 5–12 — not only English.</span></p></div>
+    <a class="btn secondary" href="/apps/jahez-exams.html"><span class="ar">افتح الصفحة ←</span><span class="en">Open the page →</span></a>
+  </div>
+</section>
 </main>
 
 <footer class="footer"><div class="wrap row">
@@ -251,4 +116,5 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
 <script>window.MX_VISITS={url:'https://xboracsbzikojobumcke.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhib3JhY3Niemlrb2pvYnVtY2tlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM5NDA3MjAsImV4cCI6MjEwOTUxNjcyMH0.75KssvQblAX-1eOjmlSjkRM42Gn7oysGccLfUp8-qik',enabled:true,table:'visits'};</script>
 <script src="/shared/visits.js" defer></script>
 <script src="shared/site-identity.js" defer></script>
+<nav class="tabbar" aria-label="التنقل"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/students.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 9.5V15c0 1.7 2.2 3 5 3s5-1.3 5-3V9.5"/></svg><span class="ar">الطلاب</span><span class="en">Students</span></a><a href="/teachers.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M8 20h8M12 16v4"/></svg><span class="ar">المعلمون</span><span class="en">Teachers</span></a><a href="/library.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v15H4zM14 5h6v15h-6z"/></svg><span class="ar">المكتبة</span><span class="en">Library</span></a><a href="/downloads.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5"/><path d="M4 20h16"/></svg><span class="ar">التحميل</span><span class="en">Downloads</span></a></nav>
 </body></html>
