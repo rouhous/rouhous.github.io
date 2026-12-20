@@ -1,0 +1,81 @@
+# Hosts one ministry book as a GitHub release asset when it is too big for the Drive library,
+# then points the book index at that download link.
+# Idempotent: re-running reuses an asset that already has the right size and rewrites the same entry.
+name: big-book-release
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/big-book-release.yml'
+permissions:
+  contents: write
+concurrency:
+  group: big-book-release
+  cancel-in-progress: false
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      BOOK_ID: cls1_Arabic_F1P2
+      BOOK_URL: https://ict.moe.gov.om/book/PDF/1/cls1_Arabic_F1P2/files/downloads/cls1_Arabic_F1P2.pdf
+      BOOK_NAME: اللغة العربية — الصف 1 — الفصل الأول — الجزء 2
+      BOOK_GRADE: '1'
+      BOOK_SUBJECT: arabic
+      BOOK_PART: '1'
+      BOOK_KIND: student
+      TAG: book-cls1-Arabic-F1P2
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the book from the ministry site
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/book
+          curl -fL --retry 6 --retry-delay 5 --retry-all-errors --connect-timeout 30 \
+            -o "/tmp/book/${BOOK_ID}.pdf" "$BOOK_URL"
+          ls -l "/tmp/book/${BOOK_ID}.pdf"
+          head -c 5 "/tmp/book/${BOOK_ID}.pdf"; echo
+          SIZE=$(stat -c%s "/tmp/book/${BOOK_ID}.pdf")
+          echo "SIZE=$SIZE" >> "$GITHUB_ENV"
+          test "$SIZE" -gt 400000000
+
+      - name: Count the pages
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          pdfinfo "/tmp/book/${BOOK_ID}.pdf" | tee /tmp/book/pdfinfo.txt
+
+      - name: Create the release and upload the asset
+        run: |
+          set -euo pipefail
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "$BOOK_ID" \
+              --notes "Ministry PDF hosted here because the Drive upload failed. Source: $BOOK_URL"
+          HAVE=$(gh release view "$TAG" --json assets -q ".assets[] | select(.name==\"${BOOK_ID}.pdf\") | .size" 2>/dev/null || true)
+          if [ "${HAVE:-0}" = "$SIZE" ]; then
+            echo "asset already uploaded with the right size"
+          else
+            gh release upload "$TAG" "/tmp/book/${BOOK_ID}.pdf" --clobber
+          fi
+          gh release view "$TAG" --json assets -q '.assets[] | "\(.name) \(.size) bytes"'
+
+      - name: Point the book index at the release asset
+        run: |
+          set -euo pipefail
+          python3 scripts/add-big-book-index.py
+
+      - name: Commit the index update
+        run: |
+          set -euo pipefail
+          git config user.name "book-index-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add noor-book-indexes
+          if git diff --quiet --cached; then
+            echo "index already points at the release asset"
+            exit 0
+          fi
+          git commit -m "Index ${BOOK_ID}: point at the GitHub release asset"
+          git push
