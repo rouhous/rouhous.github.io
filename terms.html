@@ -100,4 +100,56 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
 <script>(function(){var h=document.documentElement,k="site-lang";function set(l){h.setAttribute("data-l",l);h.lang=l;h.dir=l==="ar"?"rtl":"ltr";try{localStorage.setItem(k,l)}catch(e){}}var s=null;try{s=localStorage.getItem(k)}catch(e){}if(!s)s=/^ar/i.test(navigator.language||"")?"ar":"en";set(s);document.getElementById("lang").onclick=function(){set(h.getAttribute("data-l")==="ar"?"en":"ar")};})();</script>
 <script>window.MX_VISITS={url:'https://xboracsbzikojobumcke.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhib3JhY3Niemlrb2pvYnVtY2tlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM5NDA3MjAsImV4cCI6MjEwOTUxNjcyMH0.75KssvQblAX-1eOjmlSjkRM42Gn7oysGccLfUp8-qik',enabled:true,table:'visits'};</script>
 <script src="/shared/visits.js" defer></script>
+<style id="adb-css">
+#adb{position:fixed;left:0;right:0;bottom:var(--adb-off,0px);z-index:35;display:flex;justify-content:center;align-items:center;background:transparent;border-top:1px solid transparent;box-shadow:none;min-height:50px;pointer-events:none;transition:background .2s ease}
+#adb.adb-live{pointer-events:auto;background:#fff;border-top-color:rgba(0,0,0,.08);box-shadow:0 -2px 10px rgba(0,0,0,.10)}
+#adb .adb-slot{width:320px;max-width:100%;height:50px;overflow:hidden}
+#adb ins.adsbygoogle{display:block;width:320px;height:50px}
+@media (min-width:900px){
+  #adb{min-height:90px}
+  #adb .adb-slot,#adb ins.adsbygoogle{width:728px;height:90px}
+}
+</style>
+<div id="adb" aria-label="إعلان">
+  <div class="adb-slot">
+    <!-- AdSense: put the ad unit id in data-ad-slot (Ads > By ad unit > Display) to start serving this banner. -->
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4398872382599598" data-ad-format="auto" data-full-width-responsive="false"></ins>
+  </div>
+</div>
+<div id="adb-spacer" aria-hidden="true" style="height:0"></div>
+<script>
+(function(){
+  var bar=document.getElementById('adb'), spacer=document.getElementById('adb-spacer');
+  if(!bar||!spacer) return;
+  var ins=bar.querySelector('ins.adsbygoogle');
+  function barOffset(){
+    var t=document.querySelector('.tabbar'), h=0;
+    if(t){var cs=window.getComputedStyle(t); if(cs.display!=='none'&&(cs.position==='fixed'||cs.position==='sticky')) h=t.getBoundingClientRect().height;}
+    return Math.max(0,Math.round(h));
+  }
+  function place(){
+    var off=barOffset();
+    document.documentElement.style.setProperty('--adb-off', off+'px');
+    var h=Math.round(bar.getBoundingClientRect().height)||50;
+    spacer.style.height=(h+off)+'px';
+  }
+  try{ (window.adsbygoogle=window.adsbygoogle||[]).push({}); }catch(e){}
+  var tries=0;
+  var timer=setInterval(function(){
+    tries++;
+    if(ins.getAttribute('data-ad-status')==='filled'){
+      clearInterval(timer);
+      bar.classList.add('adb-live');
+      place();
+      window.addEventListener('resize',place);
+      window.addEventListener('orientationchange',place);
+    } else if(tries>=8){
+      clearInterval(timer);
+      bar.style.display='none';
+      spacer.style.height='0';
+      document.documentElement.style.setProperty('--adb-off','0px');
+    }
+  },500);
+})();
+</script>
 </body></html>
