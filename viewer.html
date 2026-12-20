@@ -159,7 +159,8 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
     cMapUrl:PDFJS_BASE+'cmaps/',
     cMapPacked:true,
     standardFontDataUrl:PDFJS_BASE+'standard_fonts/',
-    useSystemFonts:false
+    disableFontFace:false,
+    useSystemFonts:true
   });
   task.onProgress=function(d){
     if(d&&d.total) setProgress(d.loaded/d.total);
