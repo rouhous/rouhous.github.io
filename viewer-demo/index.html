@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عارض المكتبة — عرض تجريبي | جاهز للتعليم</title>
+<style>
+  :root{--navy:#102b46;--navy2:#1a4467;--gold:#d3a343;--paper:#f4f7fa;--line:#dce4ec;--ink:#172b3d;--muted:#5d6f81}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+  header{background:var(--navy);color:#fff;padding:10px 12px;position:sticky;top:0;z-index:9}
+  header h1{margin:0;font-size:.95rem;font-weight:800}
+  header p{margin:2px 0 0;font-size:.72rem;opacity:.85}
+  .tabs{display:flex;gap:6px;padding:8px 10px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:52px;z-index:8}
+  .tabs button{flex:1 1 0;font-size:.78rem;font-weight:800;padding:8px 6px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);cursor:pointer}
+  .tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .bar{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:#fff;border-bottom:1px solid var(--line)}
+  select,input,button{font:inherit;font-size:.8rem;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+  button{cursor:pointer}
+  .engines{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:#eef3f8;border-bottom:1px solid var(--line)}
+  .engines button{font-size:.72rem;font-weight:700}
+  .engines button.on{background:var(--gold);border-color:var(--gold);color:#231a06}
+  main{padding:10px 8px 40px;display:flex;flex-direction:column;align-items:center;gap:10px}
+  canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6px;box-shadow:0 6px 24px #0003}
+  .meta{font-size:.72rem;color:var(--muted);text-align:center;line-height:1.7;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;max-width:640px}
+  .meta b{color:var(--ink)}
+  .doc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;width:100%;max-width:390px;overflow:auto}
+  .doc .docx-wrapper{background:#fff !important;padding:0 !important}
+  .doc .docx{padding:12px !important;box-shadow:none !important;margin:0 !important;min-height:0 !important;background:#fff !important}
+  .doc section.docx{box-shadow:none !important}
+  #err{color:#a11;font-size:.8rem;text-align:center}
+  .hidden{display:none !important}
+</style>
+</head>
+<body>
+<header>
+  <h1>عارض المكتبة — عرض تجريبي</h1>
+  <p>صفحة تجربة للمقارنة بين محرّكات العرض على كتب المكتبة الحقيقية. ليست جزءاً من المكتبة.</p>
+</header>
+
+<div class="tabs">
+  <button data-tab="pdf" class="on">PDF</button>
+  <button data-tab="word">Word</button>
+  <button data-tab="ppt">PowerPoint</button>
+  <button data-tab="flip">تقليب الصفحات</button>
+</div>
+
+<div id="panel-pdf">
+  <div class="bar">
+    <select id="book">
+      <option value="ar-math">رياضيات (68.5 MB، ٢٧٠ صفحة) — صفحة ١٣</option>
+      <option value="ar-g5">عربي صف ٥ (84 MB)</option>
+      <option value="ar-g6">عربي صف ٦ (29 MB)</option>
+      <option value="en-g1">إنجليزي صف ١ (30 MB)</option>
+    </select>
+    <input id="page" type="number" min="1" value="13" style="width:70px">
+    <button id="go">اعرض</button>
+  </div>
+  <div class="engines" id="engines">
+    <button data-e="pdfium" class="on">PDFium (Chrome)</button>
+    <button data-e="pdfjs6">PDF.js 6.5</button>
+    <button data-e="pdfjs3">PDF.js 3.11 (الحالي)</button>
+  </div>
+</div>
+
+<div id="panel-word" class="hidden">
+  <div class="bar"><span style="font-size:.76rem;color:var(--muted)">ملف Word تجريبي — docx-preview (Apache-2.0)</span></div>
+</div>
+
+<div id="panel-flip" class="hidden">
+  <div class="bar"><span style="font-size:.76rem;color:var(--muted)">تقليب الصفحات — StPageFlip (MIT) فوق صفحات PDFium</span></div>
+</div>
+
+<div id="panel-ppt" class="hidden">
+  <div class="bar"><span style="font-size:.76rem;color:var(--muted)">عرض PowerPoint تجريبي — pptx-renderer (Apache-2.0)</span></div>
+</div>
+
+<main id="main">
+  <div id="err"></div>
+</main>
+
+<script src="/viewer-demo/vendor/pdfjs3/build/pdf.min.js"></script>
+<script src="/viewer-demo/vendor/jszip.min.js"></script>
+<script src="/viewer-demo/vendor/docx-preview.min.js"></script>
+<script>window.pdfjsLib3 = window.pdfjsLib;</script>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const BOOKS = {
+  'ar-math': { file: '/api/pdf?id=15CJBwM3ujtqG1AthkhNx1-Sw3APq9WJJ', label: 'رياضيات عربي 68.5MB' },
+  'ar-g5': { file: '/api/pdf?id=1LTUOpeUUPEWePGEyxHpWx4i_VZW69hEN', label: 'عربي صف ٥ 84MB' },
+  'ar-g6': { file: '/api/pdf?id=1_yNfD90j8C0a1hL9qqd9tfyA2kJvf7cU', label: 'عربي صف ٦ 29MB' },
+  'en-g1': { file: '/api/pdf?id=1L5isWy2CvjLT13b5vUT1uY4w0Dd8F88e', label: 'إنجليزي صف ١ 30MB' }
+};
+const ENGINES = {
+  pdfium: { mod: '/viewer-demo/engines/pdfium.mjs', extra: {}, name: 'PDFium (EmbedPDF) 2.15.1' },
+  pdfjs6: { mod: '/viewer-demo/engines/pdfjs.mjs', extra: { version: '6' }, name: 'PDF.js 6.5.438' },
+  pdfjs3: { mod: '/viewer-demo/engines/pdfjs.mjs', extra: { version: '3' }, name: 'PDF.js 3.11.174' }
+};
+const DPR = Math.min(window.devicePixelRatio || 1, 3) * 1.5;
+const main = document.getElementById('main'), errEl = document.getElementById('err');
+
+function cssWidth(){ return Math.min(main.clientWidth - 16, 390); }
+
+async function renderPdf(engineKey, bookKey, pageIndex) {
+  const E = ENGINES[engineKey], B = BOOKS[bookKey];
+  const mod = await import(E.mod);
+  const t0 = performance.now();
+  const liveUrl = q.get('live') === '1' ? ('https://rouhous.com/api/pdf?id=' + (q.get('liveid') || '15CJBwM3ujtqG1AthkhNx1-Sw3APq9WJJ')) : (B.file.charAt(0) === '/' ? B.file : '/' + B.file);
+  const res = await mod.renderPage({ url: liveUrl, pageIndex, cssWidth: cssWidth(), dpr: q.get('appmode') === '1' ? 1 : DPR, ...E.extra });
+  const total = Math.round(performance.now() - t0);
+  const c = res.canvas;
+  c.style.width = Math.round(cssWidth()) + 'px';
+  c.style.height = 'auto';
+  main.appendChild(c);
+  return { total, meta: res.meta, canvas: c };
+}
+
+async function showPdf() {
+  const engineKey = q.get('engine') || 'pdfium';
+  const bookKey = q.get('book') || 'ar-math';
+  const pageIndex = Math.max(0, (parseInt(q.get('page') || '13', 10) || 13) - 1);
+  document.getElementById('book').value = bookKey;
+  document.getElementById('page').value = pageIndex + 1;
+  document.querySelectorAll('#engines button').forEach(b => b.classList.toggle('on', b.dataset.e === engineKey));
+  errEl.textContent = '';
+  main.querySelectorAll('canvas').forEach(c => c.remove());
+  try {
+    const r = await renderPdf(engineKey, bookKey, pageIndex);
+    const m = r.meta;
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.innerHTML = `<b>${m.engine}</b> — ${BOOKS[bookKey].label} — صفحة ${pageIndex + 1} من ${m.pages}<br>
+      فتح الملف: <b>${m.openMs} ms</b> · رسم الصفحة: <b>${m.renderMs} ms</b> · المجموع: <b>${r.total} ms</b><br>
+      عرض الرسم: ${r.canvas.width}×${r.canvas.height} بكسل (كثافة ${DPR.toFixed(2)}×)`;
+    main.appendChild(meta);
+    document.title = 'READY pdf ' + m.engine + ' ' + r.total + 'ms';
+  } catch (e) {
+    errEl.textContent = 'خطأ: ' + e.message;
+    document.title = 'ERROR ' + e.message;
+  }
+}
+
+async function showWord() {
+  try {
+    const buf = await (await fetch('/viewer-demo/files/sample.docx')).arrayBuffer();
+    const holder = document.createElement('div');
+    holder.className = 'doc';
+    main.appendChild(holder);
+    const t0 = performance.now();
+    await docx.renderAsync(buf, holder, null, { inWrapper: true, ignoreWidth: true, ignoreHeight: true, breakPages: false });
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.innerHTML = `<b>docx-preview 0.4.1 (Apache-2.0)</b> — ملف Word — ${Math.round(performance.now() - t0)} ms`;
+    main.appendChild(meta);
+    document.title = 'READY word';
+  } catch (e) { errEl.textContent = 'خطأ: ' + e.message; document.title = 'ERROR ' + e.message; }
+}
+
+async function showPpt() {
+  try {
+    const mod = await import('/viewer-demo/vendor/pptx-renderer.browser.es.js');
+    const holder = document.createElement('div');
+    holder.className = 'doc';
+    holder.setAttribute('dir', 'ltr');
+    main.appendChild(holder);
+    const t0 = performance.now();
+    const buf = await (await fetch('/viewer-demo/files/sample.pptx')).arrayBuffer();
+    await mod.PptxViewer.open(buf, holder, { zipLimits: mod.RECOMMENDED_ZIP_LIMITS, lazySlides: false, lazyMedia: false });
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.innerHTML = `<b>@aiden0z/pptx-renderer (Apache-2.0)</b> — عرض PowerPoint — ${Math.round(performance.now() - t0)} ms`;
+    main.appendChild(meta);
+    document.title = 'READY ppt';
+  } catch (e) { errEl.textContent = 'خطأ: ' + e.message; document.title = 'ERROR ' + e.message; }
+}
+
+async function showFlip() {
+  try {
+    const mod = await import('/viewer-demo/engines/pdfium.mjs');
+    const { PageFlip } = await import('/viewer-demo/vendor/page-flip.module.js');
+    const bookKey = q.get('book') || 'ar-math';
+    const urls = [];
+    const t0 = performance.now();
+    for (let i = 0; i < 6; i++) {
+      const bf = BOOKS[bookKey].file; const r = await mod.renderPage({ url: bf.charAt(0) === '/' ? bf : '/' + bf, pageIndex: i, cssWidth: 320, dpr: 2 });
+      urls.push(r.canvas.toDataURL('image/jpeg', 0.86));
+    }
+    const holder = document.createElement('div');
+    holder.style.cssText = 'width:100%;max-width:390px;margin:0 auto';
+    main.appendChild(holder);
+    const pf = new PageFlip(holder, { width: 340, height: 470, size: 'stretch', showCover: true, usePortrait: true, maxShadowOpacity: 0.4, drawShadow: true });
+    pf.loadFromImages(urls);
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.innerHTML = `<b>StPageFlip 2.0.7 (MIT)</b> + صفحات مرسومة بـ PDFium — ${BOOKS[bookKey].label} — ٦ صفحات — ${Math.round(performance.now() - t0)} ms`;
+    main.appendChild(meta);
+    document.title = 'READY flip';
+  } catch (e) { errEl.textContent = 'خطأ: ' + e.message; document.title = 'ERROR ' + e.message; }
+}
+
+function setTab(tab) {
+  document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+  document.getElementById('panel-pdf').classList.toggle('hidden', tab !== 'pdf');
+  document.getElementById('panel-word').classList.toggle('hidden', tab !== 'word');
+  document.getElementById('panel-ppt').classList.toggle('hidden', tab !== 'ppt');
+  document.getElementById('panel-flip').classList.toggle('hidden', tab !== 'flip');
+  main.querySelectorAll('canvas,.meta,.doc').forEach(el => el.remove());
+  errEl.textContent = '';
+  if (tab === 'pdf') showPdf(); else if (tab === 'word') showWord(); else if (tab === 'ppt') showPpt(); else showFlip();
+}
+
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  const p = new URLSearchParams(location.search); p.set('tab', b.dataset.tab); location.search = '?' + p;
+});
+document.querySelectorAll('#engines button').forEach(b => b.onclick = () => {
+  const p = new URLSearchParams(location.search);
+  p.set('tab', 'pdf'); p.set('engine', b.dataset.e);
+  p.set('book', document.getElementById('book').value); p.set('page', document.getElementById('page').value);
+  location.search = '?' + p;
+});
+document.getElementById('go').onclick = () => {
+  const p = new URLSearchParams(location.search);
+  p.set('tab', 'pdf');
+  p.set('engine', document.querySelector('#engines .on').dataset.e);
+  p.set('book', document.getElementById('book').value); p.set('page', document.getElementById('page').value);
+  location.search = '?' + p;
+};
+
+if (q.get('noffapi') === '1') { try { delete window.FontFace; window.FontFace = undefined; } catch(e) {} }
+setTab(q.get('tab') || 'pdf');
+</script>
+</body>
+</html>
