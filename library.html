@@ -190,6 +190,35 @@ html[data-lang="en"] .ar{display:none!important}
 }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
+<style>
+.gradebar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:2px 0 14px}
+.gback{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:.9rem;cursor:pointer;color:inherit;transition:border-color .18s,box-shadow .18s}
+.gback:hover{border-color:var(--gold);box-shadow:0 2px 8px #102b460f}
+.gtitle{font-size:1.15rem}
+.gcount{opacity:.7;font-size:.88rem;margin-inline-start:auto}
+.land-h{font-size:1rem;margin:2px 0 14px;opacity:.85;font-weight:700}
+/* Phone: three book cards per row, shrunk to fit 390px without clipping */
+@media (max-width:599px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .srow{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}
+  .sgroup{margin:0 0 14px}
+  .shead{gap:6px;margin:0 0 7px}
+  .shead b{font-size:.82rem}
+  .shead small{font-size:.66rem}
+  .sicon{width:26px;height:26px;border-radius:8px}
+  .lcard{border-radius:10px}
+  .lbody{padding:6px;gap:4px}
+  .lbody h3{font-size:.72rem;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+  .lmeta{font-size:.6rem;line-height:1.3}
+  .ltag{font-size:.5rem;padding:1px 5px;top:4px;inset-inline-start:4px}
+  .lopen{display:none}
+  .lsub{font-size:.55rem;line-height:1.2;padding:10px 4px 4px}
+  .ldl{border-radius:8px;padding:5px 4px;font-size:.6rem;gap:3px;box-shadow:0 2px 0 #0d2438}
+  .ldl svg{width:12px;height:12px}
+  .ldl small{display:none}
+  .lbadge{font-size:.5rem;padding:1px 4px}
+}
+</style>
 </head>
 <body>
 
@@ -367,6 +396,24 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
   function viewUrl(id){return "https://drive.google.com/file/d/"+id+"/view";}
   function dlUrl(id){return "https://drive.usercontent.google.com/download?id="+id+"&export=download&confirm=t";}
 
+  function rngHas(rng,g){
+    if(!rng) return true;
+    var m=String(rng).match(/^(\d+)\s*-\s*(\d+)$/);
+    if(!m) return true;
+    var a=+m[1], b=+m[2];
+    if(a>12||b>12) return true;
+    return g>=a && g<=b;
+  }
+  function inGrade(it,g){
+    if(g==null) return true;
+    if(it.s==="assess") return rngHas(it.rng,g);
+    return it.g===g;
+  }
+  function gradeCountFor(sec,g){
+    return itemsOf(sec).filter(function(it){return inGrade(it,g);}).length;
+  }
+  function gradeCount(sec){return gradeCountFor(sec,state.grade);}
+
   function art(item){
     var s=SUBJ[item.subj]||SUBJ.general;
     var gid="g"+item.f.slice(-8);
@@ -438,7 +485,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
   function match(it){
     if(it.s!==state.sec) return false;
     if(it.s!=="assess" && it.p!==state.part) return false;
-    if(state.sec==="books" && state.grade!=null && it.g!==state.grade) return false;
+    if(!inGrade(it,state.grade)) return false;
     return true;
   }
   function countWhere(fn){return itemsOf(state.sec).filter(fn).length;}
@@ -451,13 +498,13 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       b.setAttribute("role","tab");
       b.setAttribute("aria-selected",String(state.sec===k));
       b.appendChild(document.createTextNode(t(AR[k],EN[k])));
-      var c=itemsOf(k).length;
+      var c=gradeCount(k);
       var sm=el("small",null,c+" "+t("ملف","files"));
       b.appendChild(sm);
       b.addEventListener("click",function(){
         if(state.sec===k) return;
         state.sec=k; state.part=1; state.grade=null; state.subj=null;
-        try{history.replaceState(null,"","#"+k);}catch(e){}
+        try{history.replaceState(null,"",location.pathname+location.search+"#"+k);}catch(e){}
         render();
       });
       tabsEl.appendChild(b);
@@ -542,22 +589,19 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
   }
   function renderBrowse(){
     filtersEl.innerHTML="";
+    if(state.grade==null) return;
     var sec=state.sec;
+    var bar=el("div","gradebar");
+    var back=el("button","gback");
+    back.type="button";
+    back.textContent="\u2039 "+t("كل الصفوف","All grades");
+    back.addEventListener("click",function(){ closeGrade(); });
+    bar.appendChild(back);
+    bar.appendChild(el("b","gtitle",gradeLabel(state.grade)));
+    var tot=gradeCount(sec);
+    bar.appendChild(el("span","gcount",tot+" "+navUnit(sec,tot)));
+    filtersEl.appendChild(bar);
     if(sec!=="assess") filtersEl.appendChild(termChips());
-    var pool=poolOf(sec,state.part);
-    if(sec==="books" && state.grade==null){
-      var grades=[];
-      pool.forEach(function(it){ if(grades.indexOf(it.g)<0) grades.push(it.g); });
-      grades.sort(function(a,b){return a-b;});
-      filtersEl.appendChild(navGrid(grades.map(function(g){
-        var list=pool.filter(function(it){return it.g===g;});
-        var subs={}; list.forEach(function(it){subs[it.subj]=1;});
-        return navCard(gradeLabel(g), list.length+" "+t("كتاب","books")+" · "+Object.keys(subs).length+" "+t("مادة","subjects"), null, "book", function(){
-          state.grade=g; state.subj=null; render();
-        });
-      })));
-      return;
-    }
   }
 
   function groupBy(list){
@@ -633,10 +677,8 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       sep();
       crumb(partLabel(state.part),null,true);
     } else {
-      crumb(t(AR.books,EN.books),function(){ state.grade=null; render(); },state.grade==null);
+      crumb(t(AR.books,EN.books),function(){ closeGrade(); },state.grade==null);
       if(state.grade!=null){
-        sep();
-        crumb(partLabel(state.part),function(){ state.grade=null; render(); },false);
         sep();
         crumb(gradeLabel(state.grade),null,true);
       }
@@ -655,10 +697,54 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     });
   }
 
+  function renderLanding(){
+    tabsEl.innerHTML=""; tabsEl.style.display="none";
+    filtersEl.innerHTML=""; gridEl.innerHTML=""; stateEl.innerHTML="";
+    rheadEl.innerHTML=""; rcountEl.style.display="none"; rcountEl.textContent="";
+    filtersEl.appendChild(el("h2","land-h",t("اختر الصف لعرض كتبه","Choose a grade to see its books")));
+    var grades=[];
+    itemsOf("books").forEach(function(it){ if(grades.indexOf(it.g)<0) grades.push(it.g); });
+    grades.sort(function(a,b){return a-b;});
+    filtersEl.appendChild(navGrid(grades.map(function(g){
+      var list=itemsOf("books").filter(function(it){return it.g===g;});
+      var subs={}; list.forEach(function(it){subs[it.subj]=1;});
+      var sub=list.length+" "+t("كتاب","books")+" · "+Object.keys(subs).length+" "+t("مادة","subjects");
+      return navCard(gradeLabel(g), sub, null, "book", function(){ openGrade(g); });
+    })));
+  }
+
+  function syncUrl(push){
+    var u=new URL(location.href);
+    if(state.grade==null) u.searchParams.delete("grade"); else u.searchParams.set("grade",String(state.grade));
+    var url=u.pathname+u.search;
+    try{ (push?history.pushState:history.replaceState).call(history,null,"",url); }catch(e){}
+  }
+  function openGrade(g){
+    state.grade=g; state.sec="books"; state.part=1; state.subj=null;
+    syncUrl(true); render();
+    try{ window.scrollTo(0,0); }catch(e){}
+  }
+  function closeGrade(){
+    state.grade=null; state.subj=null;
+    syncUrl(true); render();
+    try{ window.scrollTo(0,0); }catch(e){}
+  }
+
   function render(){
-    renderTabs(); renderBrowse(); renderGrid();
+    if(state.grade==null){
+      renderLanding();
+    } else {
+      tabsEl.style.display="";
+      renderTabs(); renderBrowse(); renderGrid();
+    }
     window.__render=render;
   }
+  window.addEventListener("popstate",function(){
+    var gp=new URLSearchParams(location.search).get("grade");
+    state.grade=(gp&&/^\d+$/.test(gp))?+gp:null;
+    if(state.grade!=null) state.sec="books";
+    render();
+  });
 
   fetch(DATA,{cache:"no-store"})
     .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
@@ -667,6 +753,8 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       items.forEach(function(it){ (bySection[it.s]=bySection[it.s]||[]).push(it); });
       var h=(location.hash||"").replace("#","");
       if(SEC_ORDER.indexOf(h)>=0) state.sec=h;
+      var gp=new URLSearchParams(location.search).get("grade");
+      if(gp && /^\d+$/.test(gp)){ state.grade=+gp; state.sec="books"; }
       renderStats(); render();
     })
     .catch(function(){
@@ -683,56 +771,5 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
 <script src="/shared/visits.js" defer></script>
 <script src="shared/site-identity.js" defer></script>
 <nav class="tabbar" aria-label="التنقل"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/students.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 9.5V15c0 1.7 2.2 3 5 3s5-1.3 5-3V9.5"/></svg><span class="ar">الطلاب</span><span class="en">Students</span></a><a href="/teachers.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M8 20h8M12 16v4"/></svg><span class="ar">المعلمون</span><span class="en">Teachers</span></a><a href="/library.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v15H4zM14 5h6v15h-6z"/></svg><span class="ar">المكتبة</span><span class="en">Library</span></a><a href="/downloads.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5"/><path d="M4 20h16"/></svg><span class="ar">التحميل</span><span class="en">Downloads</span></a></nav>
-<style id="adb-css">
-#adb{position:fixed;left:0;right:0;bottom:var(--adb-off,0px);z-index:35;display:flex;justify-content:center;align-items:center;background:transparent;border-top:1px solid transparent;box-shadow:none;min-height:50px;pointer-events:none;transition:background .2s ease}
-#adb.adb-live{pointer-events:auto;background:#fff;border-top-color:rgba(0,0,0,.08);box-shadow:0 -2px 10px rgba(0,0,0,.10)}
-#adb .adb-slot{width:320px;max-width:100%;height:50px;overflow:hidden}
-#adb ins.adsbygoogle{display:block;width:320px;height:50px}
-@media (min-width:900px){
-  #adb{min-height:90px}
-  #adb .adb-slot,#adb ins.adsbygoogle{width:728px;height:90px}
-}
-</style>
-<div id="adb" aria-label="إعلان">
-  <div class="adb-slot">
-    <!-- AdSense: put the ad unit id in data-ad-slot (Ads > By ad unit > Display) to start serving this banner. -->
-    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4398872382599598" data-ad-format="auto" data-full-width-responsive="false"></ins>
-  </div>
-</div>
-<div id="adb-spacer" aria-hidden="true" style="height:0"></div>
-<script>
-(function(){
-  var bar=document.getElementById('adb'), spacer=document.getElementById('adb-spacer');
-  if(!bar||!spacer) return;
-  var ins=bar.querySelector('ins.adsbygoogle');
-  function barOffset(){
-    var t=document.querySelector('.tabbar'), h=0;
-    if(t){var cs=window.getComputedStyle(t); if(cs.display!=='none'&&(cs.position==='fixed'||cs.position==='sticky')) h=t.getBoundingClientRect().height;}
-    return Math.max(0,Math.round(h));
-  }
-  function place(){
-    var off=barOffset();
-    document.documentElement.style.setProperty('--adb-off', off+'px');
-    var h=Math.round(bar.getBoundingClientRect().height)||50;
-    spacer.style.height=(h+off)+'px';
-  }
-  try{ (window.adsbygoogle=window.adsbygoogle||[]).push({}); }catch(e){}
-  var tries=0;
-  var timer=setInterval(function(){
-    tries++;
-    if(ins.getAttribute('data-ad-status')==='filled'){
-      clearInterval(timer);
-      bar.classList.add('adb-live');
-      place();
-      window.addEventListener('resize',place);
-      window.addEventListener('orientationchange',place);
-    } else if(tries>=8){
-      clearInterval(timer);
-      bar.style.display='none';
-      spacer.style.height='0';
-      document.documentElement.style.setProperty('--adb-off','0px');
-    }
-  },500);
-})();
-</script>
+<script src="/assets/ads-banner.js" defer></script>
 </body></html>
