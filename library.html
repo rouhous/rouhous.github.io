@@ -178,6 +178,7 @@ html[data-lang="en"] .ar{display:none!important}
   .ltag{font-size:.68rem;padding:3px 9px;top:8px;inset-inline-start:8px}
   .lopen{opacity:1;font-size:.64rem;padding:3px 9px}
   .ldl{font-size:.85rem;padding:9px 10px}
+.lix{margin-top:6px;display:block;text-align:center;border-radius:10px;padding:8px 8px;font-size:.78rem;font-weight:800;background:#fff;color:#1a4467;border:1.5px solid var(--gold)}
   .ldl svg{width:16px;height:16px}
   .footer{margin-top:32px;padding:22px 0}
   .footer .row{flex-direction:row;align-items:center;justify-content:space-between}
@@ -217,6 +218,7 @@ html[data-lang="en"] .ar{display:none!important}
   .ldl svg{width:12px;height:12px}
   .ldl small{display:none}
   .lbadge{font-size:.5rem;padding:1px 4px}
+  .lix{border-radius:8px;padding:5px 4px;font-size:.6rem;gap:3px;text-align:center;background:#fff;color:#1a4467;border:1.5px solid var(--gold);font-weight:800}
 }
 </style>
 </head>
@@ -474,6 +476,13 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     var sz=sizeLabel(item.mb);
     if(sz){var sm=el("small",null,"PDF · "+sz); dl.appendChild(sm);}
     body.appendChild(dl);
+    if(item.ix){
+      var ix=el("a","lix");
+      ix.href=item.ix; ix.target="_blank"; ix.rel="noopener noreferrer";
+      ix.setAttribute("aria-label",t("النسخة التفاعلية: "+(item.t||subjLabel(item.subj)),"Interactive version: "+(item.t||subjLabel(item.subj))));
+      ix.appendChild(el("span",null,t("النسخة التفاعلية","Interactive")));
+      body.appendChild(ix);
+    }
     a.appendChild(body);
     return a;
   }
