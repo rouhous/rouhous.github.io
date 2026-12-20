@@ -1,7 +1,7 @@
 {
   "version": 199,
-  "updated": "2026-12-19",
-  "count": 257,
+  "updated": "2026-12-20",
+  "count": 258,
   "books": [
     {
       "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -3520,6 +3520,20 @@
       "pdf_source": "https://ict.moe.gov.om/book/PDF/9/Sports%20Class%209_Classical/files/downloads/Sports%20Class%209_Classical.pdf",
       "source": "ict",
       "semester": 1
+    },
+    {
+      "id": "cls1_Arabic_F1P2",
+      "grade": 1,
+      "subject": "arabic",
+      "part": 1,
+      "kind": "student",
+      "pages": 176,
+      "readable": false,
+      "lessons": 0,
+      "file": "index_cls1_Arabic_F1P2.json",
+      "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_Arabic_F1P2/files/downloads/cls1_Arabic_F1P2.pdf",
+      "pdf": "https://github.com/rouhous/rouhous.github.io/releases/download/book-cls1-Arabic-F1P2/cls1_Arabic_F1P2.pdf",
+      "source": "ministry"
     }
   ],
   "pdf_host": "drive.google.com (rouhous@gmail.com / noor-books)"

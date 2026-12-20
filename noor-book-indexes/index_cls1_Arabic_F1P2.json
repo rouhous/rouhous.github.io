@@ -1,0 +1,14 @@
+{
+  "book": "cls1_Arabic_F1P2",
+  "name": "اللغة العربية — الصف 1 — الفصل الأول — الجزء 2",
+  "grade": 1,
+  "subject": "arabic",
+  "part": 1,
+  "kind": "student",
+  "pages": 176,
+  "readable": false,
+  "source": "ministry",
+  "note": "Hosted as a GitHub release asset: this PDF is too big for the Drive library, so the ministry file is mirrored in the release \"book-cls1-Arabic-F1P2\". Source: https://ict.moe.gov.om/book/PDF/1/cls1_Arabic_F1P2/files/downloads/cls1_Arabic_F1P2.pdf",
+  "units": [],
+  "lessons": []
+}
