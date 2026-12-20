@@ -396,8 +396,8 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     if(mb<1) return Math.round(mb*1024)+" KB";
     return (mb>=100?Math.round(mb):Math.round(mb*10)/10)+" MB";
   }
-  function viewUrl(id){return "/viewer?id="+encodeURIComponent(id);}
-  function dlUrl(id){return "https://drive.usercontent.google.com/download?id="+id+"&export=download";}
+  function viewUrl(it){return it.mi?("/viewer?src="+encodeURIComponent(it.mi)):("/viewer?id="+encodeURIComponent(it.f));}
+  function dlUrl(it){return it.mi?it.mi:("https://drive.usercontent.google.com/download?id="+it.f+"&export=download");}
 
   function rngHas(rng,g){
     if(!rng) return true;
@@ -435,7 +435,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     var s=SUBJ[item.subj]||SUBJ.general;
     var a=el("article","lcard");
     var cover=el("a","lcover");
-    cover.href=viewUrl(item.f); cover.target="_blank"; cover.rel="noopener noreferrer";
+    cover.href=viewUrl(item); cover.target="_blank"; cover.rel="noopener noreferrer";
     cover.setAttribute("aria-label",(item.t||subjLabel(item.subj))+" — "+t("افتح في المتصفح","Open in the browser"));
     cover.appendChild(art(item));
     if(item.img){
@@ -468,7 +468,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     if(item.s==="assess"&&item.note) body.appendChild(el("p","lmeta lnote",item.note));
 
     var dl=el("a","ldl");
-    dl.href=dlUrl(item.f); dl.rel="noopener";
+    dl.href=dlUrl(item); dl.rel="noopener";
     dl.setAttribute("aria-label",t("تنزيل "+(item.t||subjLabel(item.subj)),"Download "+(item.t||subjLabel(item.subj))));
     var lab=el("span",null,t("تنزيل","Download"));
     dl.appendChild(lab);
