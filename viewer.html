@@ -122,7 +122,7 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
     shown=true;
   }
   function go(n){
-    n=Math.max(1,Math.min(total,n));
+    n=Math.max(1,total?Math.min(total,n):n);
     if(rendering){ pending=n; return; }
     rendering=true; page=n;
     var run = engine==='pdfium' ? drawPdfium(n) : drawPdfjs(n);
