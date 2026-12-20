@@ -3,207 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="معلمون مبدعون: بطاقات لمعلمين لهم أعمال و صفحات و مواقع، في مكان واحد. لكل بطاقة اسم المعلم و مادته و مدرسته و روابط أعماله و وسيلة تواصل.">
+<meta content="معلمون مبدعون: بطاقات لمعلمين لهم أعمال و صفحات و مواقع، في مكان واحد. لكل بطاقة اسم المعلم و مادته و مدرسته و روابط أعماله و وسيلة تواصل." name="description"/>
 <meta name="theme-color" content="#102b46">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/jahez-lilta3leem-logo-180.png">
 <title>معلمون مبدعون | جاهز للتعليم</title>
-<link rel="canonical" href="https://rouhous.com/creative-teachers.html">
-<meta property="og:type" content="website">
-<meta property="og:title" content="معلمون مبدعون | جاهز للتعليم">
-<meta property="og:description" content="بطاقات لمعلمين لهم أعمال تستحق أن تُعرف: صفحة، قناة، ملف، أو فكرة طبّقوها في صفّهم.">
-<meta property="og:url" content="https://rouhous.com/creative-teachers.html">
-<style>
-:root{--navy:#102b46;--navy2:#1a4467;--gold:#d3a343;--ink:#172b3d;--muted:#5d6f81;--paper:#f4f7fa;--line:#e2e8ef}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 14px}
-html[data-lang="ar"] .en{display:none!important}
-html[data-lang="en"] .ar{display:none!important}
-html[data-lang="en"] .tcard h3{text-align:left}
-
-/* top bar */
-.topbar{background:var(--navy);color:#fff}
-.topbar .row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px}
-.brand{font-weight:800;font-size:.95rem;letter-spacing:.2px;display:inline-flex;align-items:center;gap:8px}
-.brandmark{width:36px;height:36px;border-radius:50%;flex:none;display:block;background:#102b46}
-.lang{border:1px solid #ffffff59;background:transparent;color:#fff;font:inherit;font-size:.78rem;font-weight:700;border-radius:20px;padding:5px 13px;cursor:pointer}
-
-/* intro card: never more than half a phone screen */
-.intro{margin:12px 0 0;border-radius:16px;padding:15px 16px 14px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:grid;gap:9px;overflow:hidden}
-.intro .eyebrow{margin:0;font-size:.62rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#f0cc80}
-.intro h1{margin:0;font-size:1.3rem;line-height:1.25;letter-spacing:-.2px}
-.intro .lead{margin:0;font-size:.82rem;line-height:1.55;color:#dbe7f0}
-.intro-art{display:none}
-
-/* quick links */
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:11px 0 1px}
-.chips a{flex:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 10px;font-size:.72rem;font-weight:700;color:#245476}
-
-/* section head */
-.section{margin-top:18px}
-.section-head{margin:0 0 9px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
-.section-head h2{margin:0;font-size:.98rem;color:var(--navy)}
-.section-head p{margin:2px 0 0;font-size:.72rem;color:var(--muted)}
-.count{white-space:nowrap;font-size:.7rem;font-weight:800;color:#245476;background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 10px;flex:none}
-
-/* teacher cards */
-.tgrid{display:grid;grid-template-columns:1fr;gap:10px}
-.tcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:9px;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
-.tcard:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
-.thead{display:flex;align-items:center;gap:10px;min-width:0}
-.tavatar{width:48px;height:48px;border-radius:50%;flex:none;border:2px solid var(--gold);background:#eef3f7;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:var(--navy);overflow:hidden}
-.tavatar img{width:100%;height:100%;object-fit:cover}
-.tcard h3{margin:0;font-size:.9rem;line-height:1.35;color:var(--navy)}
-.tmeta{margin:2px 0 0;font-size:.7rem;line-height:1.4;color:var(--muted)}
-.tbio{margin:0;font-size:.8rem;line-height:1.65;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tlinks{display:flex;flex-wrap:wrap;gap:6px}
-.tlinks a{display:inline-flex;align-items:center;gap:4px;background:#eef3f7;color:#1c5279;border-radius:20px;padding:4px 10px;font-size:.7rem;font-weight:700;max-width:100%}
-.tlinks a:hover{background:#e2ebf3}
-.tlinks svg{width:11px;height:11px;flex:none}
-.tfoot{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding-top:2px}
-.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:1 1 auto;background:var(--navy);color:#fff;border-radius:9px;font-size:.75rem;font-weight:800;padding:8px 12px;text-align:center}
-.tbtn:hover{background:var(--navy2)}
-.tbtn.ghost{background:#eef3f7;color:#1c5279}
-.tbtn svg{width:13px;height:13px;flex:none}
-
-/* states: loading, empty, error */
-.state{margin-top:10px}
-.state .panel{background:#fff;border:1px dashed #cdd9e4;border-radius:14px;padding:18px 16px;text-align:center;display:grid;gap:8px;justify-items:center;max-width:720px;margin-inline:auto}
-.state .panel .eicon{width:46px;height:46px;border-radius:50%;background:#eef3f7;color:#245476;display:grid;place-items:center}
-.state .panel .eicon svg{width:22px;height:22px}
-.state .panel b{font-size:.92rem;color:var(--navy)}
-.state .panel p{margin:0;font-size:.78rem;line-height:1.7;color:var(--muted);max-width:52ch}
-.state .panel .btn{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;border-radius:9px;font-size:.78rem;font-weight:800;padding:8px 14px;margin-top:2px}
-.state .panel .btn:hover{background:var(--navy2)}
-.state .panel .btn svg{width:13px;height:13px}
-.state .note{margin:8px 0 0;font-size:.72rem;color:var(--muted);text-align:center}
-.loading{font-size:.75rem;color:var(--muted);padding:4px 2px}
-
-/* join section */
-.join{margin-top:18px}
-.join .panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 16px;box-shadow:0 2px 8px #102b4609;display:grid;gap:8px}
-.join h2{margin:0;font-size:.95rem;color:var(--navy)}
-.join p{margin:0;font-size:.8rem;line-height:1.75;color:var(--ink);max-width:82ch}
-.join .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--gold);color:#3a2a06;border-radius:9px;font-size:.8rem;font-weight:800;padding:9px 14px;justify-self:start}
-.join .btn:hover{background:#c99a39}
-html[dir="rtl"] .join .btn svg{transform:scaleX(-1)}
-.join .btn svg{width:14px;height:14px}
-.join .small{font-size:.72rem;color:var(--muted)}
-.join .small a{font-weight:800;color:#245476;text-decoration:underline}
-
-/* footer */
-.footer{margin-top:22px;background:var(--navy);color:#dce7f0;padding:16px 0 18px}
-.footer .row{display:flex;flex-direction:column;gap:7px}
-.footer b{font-size:.85rem}
-.footer .small{font-size:.67rem;color:#b9c9d7}
-.footer nav{display:flex;flex-wrap:wrap;gap:12px;font-size:.75rem}
-.footer nav a{color:#fff}
-
-@media(min-width:600px){
-  body{font-size:16px}
-  .wrap{padding:0 24px}
-  .topbar .row{min-height:62px}
-  .brand{font-size:1.1rem}
-  .lang{font-size:.85rem;padding:7px 16px}
-  .intro{grid-template-columns:minmax(0,1fr) 240px;align-items:center;gap:24px;padding:22px 26px;margin-top:18px;border-radius:20px}
-  .intro-art{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 12px 28px #061b2e55}
-  .intro .eyebrow{font-size:.72rem}
-  .intro h1{font-size:1.9rem;letter-spacing:-.6px}
-  .intro .lead{font-size:.95rem;max-width:58ch}
-  .chips{padding:16px 0 0;gap:8px}
-  .chips a{font-size:.82rem;padding:7px 14px}
-  .section{margin-top:26px}
-  .section-head h2{font-size:1.1rem}
-  .section-head p{font-size:.82rem}
-  .tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-  .tcard{padding:14px;border-radius:16px;gap:10px}
-  .tavatar{width:56px;height:56px;font-size:1.05rem}
-  .tcard h3{font-size:1rem}
-  .tmeta{font-size:.78rem}
-  .tbio{font-size:.85rem}
-  .tlinks a{font-size:.76rem;padding:5px 12px}
-  .tbtn{font-size:.8rem;padding:9px 14px}
-  .join .panel{padding:22px 24px;gap:10px}
-  .join h2{font-size:1.1rem}
-  .join p{font-size:.9rem}
-  .join .btn{font-size:.85rem;padding:10px 18px}
-  .join .small{font-size:.78rem}
-  .state .panel{padding:26px 22px}
-  .state .panel b{font-size:1rem}
-  .state .panel p{font-size:.85rem}
-  .footer{margin-top:32px;padding:22px 0}
-  .footer .row{flex-direction:row;align-items:center;justify-content:space-between}
-  .footer b{font-size:.95rem}
-  .footer .small{font-size:.78rem}
-  .footer nav{font-size:.82rem}
-}
-@media(min-width:960px){
-  .tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
-}
-</style>
+<link href="https://rouhous.com/creative-teachers.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="معلمون مبدعون | جاهز للتعليم" property="og:title"/>
+<meta content="بطاقات لمعلمين لهم أعمال تستحق أن تُعرف: صفحة، قناة، ملف، أو فكرة طبّقوها في صفّهم." property="og:description"/>
+<meta content="https://rouhous.com/creative-teachers.html" property="og:url"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shared/figma-layout.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
 </head>
 <body>
 
-<div class="topbar"><div class="wrap row">
-  <a class="brand" href="https://rouhous.com/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="36" height="36">جاهز للتعليم</a>
-  <button class="lang" id="language" type="button" aria-label="Switch language">العربية</button>
-</div></div>
+<div class="top"><div class="wrap nav"><a class="brand" href="/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="40" height="40"><span><span class="ar">جاهز للتعليم</span><span class="en">Jahez for Education</span></span></a><nav class="navlinks"><a href="/"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/students.html"><span class="ar">الطلاب</span><span class="en">Students</span></a><a href="/teachers.html"><span class="ar">المعلمون</span><span class="en">Teachers</span></a><a href="/downloads.html"><span class="ar">التحميل</span><span class="en">Downloads</span></a><a href="/library.html"><span class="ar">المكتبة</span><span class="en">Library</span></a><a href="/about.html"><span class="ar">من نحن</span><span class="en">About</span></a></nav><div class="navright"><button class="lang" id="language" type="button" aria-label="Switch language">العربية</button></div></div></div>
 
 <main class="wrap">
-
-  <section class="intro">
-    <div class="intro-copy">
-      <p class="eyebrow"><span class="en">جاهز للتعليم · Creative teachers</span><span class="ar">جاهز للتعليم · معلمون مبدعون</span></p>
-      <h1><span class="en">Creative teachers.</span><span class="ar">معلمون مبدعون.</span></h1>
-      <p class="lead"><span class="en">Teachers whose work deserves to be seen: a page, a channel, a file, or an idea they put to work in their classroom.</span><span class="ar">معلمون لهم أعمال تستحق أن تُعرف: صفحة، قناة، ملف، أو فكرة طبّقوها في صفّهم.</span></p>
-    </div>
-    <img class="intro-art" src="assets/oman-classroom.svg" alt="صف دراسي" width="320" height="213">
-  </section>
-
-  <nav class="chips" aria-label="روابط سريعة">
-    <a href="/"><span class="en">Home</span><span class="ar">الرئيسية</span></a>
-    <a href="/teachers.html"><span class="en">Teachers</span><span class="ar">للمعلمين</span></a>
-    <a href="/downloads.html"><span class="en">Downloads</span><span class="ar">تحميل التطبيقات</span></a>
-    <a href="/about.html"><span class="en">About</span><span class="ar">من نحن</span></a>
-  </nav>
-
-  <section class="section" id="cards">
-    <div class="section-head">
-      <div>
-        <h2><span class="en">Teacher cards</span><span class="ar">بطاقات المعلمين</span></h2>
-        <p><span class="en">Each card: the name, the subject and school, one line about the teacher, and links to their work.</span><span class="ar">كل بطاقة: الاسم، المادة و المدرسة، سطر عن صاحبها، و روابط لأعماله.</span></p>
-      </div>
-      <span class="count" id="tcount" hidden></span>
-    </div>
-
-    <div class="loading" id="tloading"><span class="en">Loading the cards…</span><span class="ar">نجيب البطاقات…</span></div>
-
-    <div class="tgrid" id="tgrid"></div>
-
-    <div class="state" id="tstate" hidden>
-      <div class="panel" id="tstate-panel"></div>
-      <p class="note" id="tstate-note" hidden></p>
-    </div>
-  </section>
-
-  <section class="section join" id="join">
-    <div class="panel">
-      <h2><span class="en">Are you a creative teacher?</span><span class="ar">هل أنت معلم مبدع؟</span></h2>
-      <p><span class="en">Send the name, the subject, the school, two lines about the work, and the links (a site, a page, a channel, or a file). We read it, then publish the card. Adding a card is free.</span><span class="ar">أرسل الاسم، المادة، المدرسة، سطرين عن العمل، و الروابط (موقع، صفحة، قناة، أو ملف). نقرأها و من بعد ننشر البطاقة. الإضافة مجانية.</span></p>
-      <a class="btn" id="join-btn" href="mailto:rouhous@gmail.com">
-        <span class="en">Send your details</span><span class="ar">أرسل بياناتك</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
-      </a>
-      <p class="small"><span class="en">Or write to </span><span class="ar">أو راسلنا على </span><a href="mailto:rouhous@gmail.com">rouhous@gmail.com</a></p>
-    </div>
-  </section>
-
+<section class="intro">
+<div class="intro-copy">
+<p class="eyebrow"><span class="en">جاهز للتعليم · Creative teachers</span><span class="ar">جاهز للتعليم · معلمون مبدعون</span></p>
+<h1><span class="en">Creative teachers.</span><span class="ar">معلمون مبدعون.</span></h1>
+<p class="lead"><span class="en">Teachers whose work deserves to be seen: a page, a channel, a file, or an idea they put to work in their classroom.</span><span class="ar">معلمون لهم أعمال تستحق أن تُعرف: صفحة، قناة، ملف، أو فكرة طبّقوها في صفّهم.</span></p>
+</div>
+<img alt="صف دراسي" class="intro-art" height="213" src="/assets/oman-classroom.svg" width="320"/>
+</section>
+<section class="section" id="cards">
+<div class="section-head">
+<div>
+<h2><span class="en">Teacher cards</span><span class="ar">بطاقات المعلمين</span></h2>
+<p><span class="en">Each card: the name, the subject and school, one line about the teacher, and links to their work.</span><span class="ar">كل بطاقة: الاسم، المادة و المدرسة، سطر عن صاحبها، و روابط لأعماله.</span></p>
+</div>
+<span class="count" hidden="" id="tcount"></span>
+</div>
+<div class="loading" id="tloading"><span class="en">Loading the cards…</span><span class="ar">نجيب البطاقات…</span></div>
+<div class="tgrid" id="tgrid"></div>
+<div class="state" hidden="" id="tstate">
+<div class="panel" id="tstate-panel"></div>
+<p class="note" hidden="" id="tstate-note"></p>
+</div>
+</section>
+<section class="section join" id="join">
+<div class="panel">
+<h2><span class="en">Are you a creative teacher?</span><span class="ar">هل أنت معلم مبدع؟</span></h2>
+<p><span class="en">Send the name, the subject, the school, two lines about the work, and the links (a site, a page, a channel, or a file). We read it, then publish the card. Adding a card is free.</span><span class="ar">أرسل الاسم، المادة، المدرسة، سطرين عن العمل، و الروابط (موقع، صفحة، قناة، أو ملف). نقرأها و من بعد ننشر البطاقة. الإضافة مجانية.</span></p>
+<a class="btn primary" href="mailto:rouhous@gmail.com" id="join-btn">
+<span class="en">Send your details</span><span class="ar">أرسل بياناتك</span>
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="18" height="18"><path d="M5 12h13M12 5l7 7-7 7"></path></svg>
+</a>
+<p class="small"><span class="en">Or write to </span><span class="ar">أو راسلنا على </span><a href="mailto:rouhous@gmail.com">rouhous@gmail.com</a></p>
+</div>
+</section>
 </main>
 
 <footer class="footer"><div class="wrap row">
@@ -215,6 +69,7 @@ html[dir="rtl"] .join .btn svg{transform:scaleX(-1)}
     <a href="/about.html">About / من نحن</a>
     <a href="/contact.html">Contact / تواصل</a>
     <a href="/privacy.html">Privacy / الخصوصية</a>
+    <a href="/terms.html">Terms / الشروط</a>
   </nav>
 </div><style>
 .social-follow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:16px 0 0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
@@ -238,13 +93,16 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
 <script>
 (function(){
   var root=document.documentElement, btn=document.getElementById("language");
-  var key="rouhous-sample-language";
+  var keys=["rouhous-sample-language","site-lang"];
   function valid(l){return l==="ar"||l==="en";}
-  function read(){try{return localStorage.getItem(key);}catch(e){return null;}}
-  function write(l){try{localStorage.setItem(key,l);}catch(e){}}
+  function read(){
+    for(var i=0;i<keys.length;i++){try{var v=localStorage.getItem(keys[i]);if(valid(v))return v;}catch(e){}}
+    return null;
+  }
+  function write(l){for(var i=0;i<keys.length;i++){try{localStorage.setItem(keys[i],l);}catch(e){}}}
   function setLang(l,updateUrl){
     if(!valid(l)) l="en";
-    root.dataset.lang=l; root.lang=l; root.dir=(l==="ar")?"rtl":"ltr";
+    root.dataset.lang=l; root.setAttribute("data-l",l); root.lang=l; root.dir=(l==="ar")?"rtl":"ltr";
     if(btn) btn.textContent=(l==="ar")?"English":"العربية";
     write(l);
     if(updateUrl){
@@ -254,7 +112,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     }
   }
   var params=new URLSearchParams(location.search), fromUrl=params.get("lang");
-  var initial=valid(fromUrl)?fromUrl:(valid(read())?read():(valid(root.dataset.lang)?root.dataset.lang:"en"));
+  var initial=valid(fromUrl)?fromUrl:(read()||(valid(root.dataset.lang)?root.dataset.lang:"en"));
   setLang(initial,false);
   if(!valid(fromUrl)){
     var u2=new URL(location.href);
@@ -460,5 +318,6 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
 <script>window.MX_VISITS={url:'https://xboracsbzikojobumcke.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhib3JhY3Niemlrb2pvYnVtY2tlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM5NDA3MjAsImV4cCI6MjEwOTUxNjcyMH0.75KssvQblAX-1eOjmlSjkRM42Gn7oysGccLfUp8-qik',enabled:true,table:'visits'};</script>
 <script src="/shared/visits.js" defer></script>
 <script src="shared/site-identity.js" defer></script>
+<nav class="tabbar" aria-label="التنقل"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="/students.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 9.5V15c0 1.7 2.2 3 5 3s5-1.3 5-3V9.5"/></svg><span class="ar">الطلاب</span><span class="en">Students</span></a><a href="/teachers.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M8 20h8M12 16v4"/></svg><span class="ar">المعلمون</span><span class="en">Teachers</span></a><a href="/library.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v15H4zM14 5h6v15h-6z"/></svg><span class="ar">المكتبة</span><span class="en">Library</span></a><a href="/downloads.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5"/><path d="M4 20h16"/></svg><span class="ar">التحميل</span><span class="en">Downloads</span></a></nav>
 <script src="/assets/ads-banner.js" defer></script>
 </body></html>

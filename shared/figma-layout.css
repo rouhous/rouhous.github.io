@@ -215,3 +215,52 @@ body{padding-bottom:66px}
   body #grid{grid-template-columns:1fr}
   .rline h2{font-size:.95rem}
 }
+
+/* ---------- creative teachers cards (page: creative-teachers.html) ---------- */
+.count{white-space:nowrap;font-size:.7rem;font-weight:800;color:#245476;background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 10px;flex:none}
+.loading{font-size:.75rem;color:var(--muted);padding:4px 2px}
+.tgrid{display:grid;grid-template-columns:1fr;gap:10px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:9px;box-shadow:0 2px 8px #102b4609;transition:border-color .18s,box-shadow .18s}
+.tcard:hover{border-color:var(--gold);box-shadow:0 8px 20px #102b4614}
+.thead{display:flex;align-items:center;gap:10px;min-width:0}
+.tavatar{width:48px;height:48px;border-radius:50%;flex:none;border:2px solid var(--gold);background:#eef3f7;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:var(--navy);overflow:hidden}
+.tavatar img{width:100%;height:100%;object-fit:cover}
+.tcard h3{margin:0;font-size:.9rem;line-height:1.35;color:var(--navy)}
+html[data-lang="en"] .tcard h3{text-align:left}
+.tmeta{margin:2px 0 0;font-size:.7rem;line-height:1.4;color:var(--muted)}
+.tbio{margin:0;font-size:.8rem;line-height:1.65;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tlinks{display:flex;flex-wrap:wrap;gap:6px}
+.tlinks a{display:inline-flex;align-items:center;gap:4px;background:#eef3f7;color:#1c5279;border-radius:20px;padding:4px 10px;font-size:.7rem;font-weight:700;max-width:100%}
+.tlinks a:hover{background:#e2ebf3}
+.tlinks svg{width:11px;height:11px;flex:none}
+.tfoot{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding-top:2px}
+.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:1 1 auto;background:var(--navy);color:#fff;border-radius:9px;font-size:.75rem;font-weight:800;padding:8px 12px;text-align:center}
+.tbtn:hover{background:var(--navy2)}
+.tbtn.ghost{background:#eef3f7;color:#1c5279}
+.tbtn svg{width:13px;height:13px;flex:none}
+.state{margin-top:10px}
+.state .panel{background:#fff;border:1px dashed #cdd9e4;border-radius:14px;padding:18px 16px;text-align:center;display:grid;gap:8px;justify-items:center;max-width:720px;margin-inline:auto}
+.state .panel .eicon{width:46px;height:46px;border-radius:50%;background:#eef3f7;color:#245476;display:grid;place-items:center}
+.state .panel .eicon svg{width:22px;height:22px}
+.state .panel b{font-size:.92rem;color:var(--navy)}
+.state .panel p{margin:0;font-size:.78rem;line-height:1.7;color:var(--muted);max-width:52ch}
+.state .panel .btn{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;border-radius:9px;font-size:.78rem;font-weight:800;padding:8px 14px;margin-top:2px}
+.state .panel .btn:hover{background:var(--navy2)}
+.state .panel .btn svg{width:13px;height:13px}
+.state .note{margin:8px 0 0;font-size:.72rem;color:var(--muted);text-align:center}
+@media(min-width:600px){
+  .tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .tcard{padding:14px;border-radius:16px;gap:10px}
+  .tavatar{width:56px;height:56px;font-size:1.05rem}
+  .tcard h3{font-size:1rem}
+  .tmeta{font-size:.78rem}
+  .tbio{font-size:.85rem}
+  .tlinks a{font-size:.76rem;padding:5px 12px}
+  .tbtn{font-size:.8rem;padding:9px 14px}
+  .state .panel{padding:26px 22px}
+  .state .panel b{font-size:1rem}
+  .state .panel p{font-size:.85rem}
+}
+@media(min-width:960px){
+  .tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
