@@ -70,7 +70,7 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   <button type="button" id="next" disabled>التالي ›</button>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
 <script>
 (function(){
   var q=new URLSearchParams(location.search);
@@ -101,7 +101,8 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   if(!id && !srcParam){ fail('الرابط ناقص: ما فيه معرّف للملف ولا رابط له.'); return; }
   if(!window.pdfjsLib){ fail('ما قدرنا نحمّل عارض الملفات. تحقّق من الاتصال وعاود المحاولة.'); return; }
 
-  pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  var PDFJS_BASE='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/';
+  pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_BASE+'build/pdf.worker.min.js';
 
   function fitWidth(){
     var pad=16;
@@ -151,7 +152,11 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
     rangeChunkSize:262144,
     disableAutoFetch:true,
     disableStream:false,
-    withCredentials:false
+    withCredentials:false,
+    cMapUrl:PDFJS_BASE+'cmaps/',
+    cMapPacked:true,
+    standardFontDataUrl:PDFJS_BASE+'standard_fonts/',
+    useSystemFonts:false
   });
   task.onProgress=function(d){
     if(d&&d.total) setProgress(d.loaded/d.total);
