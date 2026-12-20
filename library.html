@@ -513,7 +513,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       b.appendChild(sm);
       b.addEventListener("click",function(){
         if(state.sec===k) return;
-        state.sec=k; state.part=1; state.grade=null; state.subj=null;
+        state.sec=k; state.part=1; state.subj=null;
         try{history.replaceState(null,"",location.pathname+location.search+"#"+k);}catch(e){}
         render();
       });
