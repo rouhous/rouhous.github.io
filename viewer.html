@@ -78,7 +78,8 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   var title=q.get('t')||'';
   var startPage=parseInt(q.get('page')||'1',10)||1;
   var srcParam=q.get('src');
-  var fileUrl=srcParam?decodeURIComponent(srcParam):'https://drive.usercontent.google.com/download?id='+encodeURIComponent(id)+'&export=download';
+  var fileUrl=srcParam?('/api/pdf?src='+encodeURIComponent(srcParam)):('/api/pdf?id='+encodeURIComponent(id));
+  var directUrl=srcParam?decodeURIComponent(srcParam):('https://drive.usercontent.google.com/download?id='+encodeURIComponent(id)+'&export=download');
   var cv=document.getElementById('cv'), ctx=cv.getContext('2d');
   var msg=document.getElementById('msg'), mtxt=document.getElementById('mtxt'), ring=document.getElementById('ring');
   var prog=document.getElementById('prog'), pbar=document.getElementById('pbar');
@@ -89,7 +90,7 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
 
   if(title) document.title=title+' | جاهز للتعليم';
   if(title) ttl.textContent=title;
-  dl.href=fileUrl;
+  dl.href=directUrl;
 
   function fail(text){
     ring.style.display='none'; prog.hidden=true;
