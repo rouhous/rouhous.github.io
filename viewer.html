@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="عارض ملفات مكتبة الموارد في جاهز للتعليم.">
+<meta name="theme-color" content="#102b46">
+<title>عارض الملف | جاهز للتعليم</title>
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<style>
+:root{--navy:#102b46;--navy2:#1a4467;--gold:#d3a343;--ink:#172b3d;--muted:#5d6f81;--paper:#f4f7fa;--line:#e2e8ef}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#0d1c2b;color:#fff;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(16,43,70,.97);border-bottom:1px solid #ffffff1f;backdrop-filter:blur(8px)}
+.bar .back{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:#ffffff14;border:1px solid #ffffff26}
+.bar .ttl{flex:1 1 auto;min-width:0;font-size:.82rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .pn{flex:none;font-size:.74rem;font-weight:800;background:#ffffff14;border:1px solid #ffffff26;border-radius:20px;padding:4px 10px}
+.bar button{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:#ffffff14;border:1px solid #ffffff26;color:#fff;cursor:pointer}
+.bar button:disabled{opacity:.35;cursor:default}
+.bar .dl{width:auto;padding:0 12px;gap:6px;background:linear-gradient(180deg,#2a6ea8,#1a4467);border-color:#ffffff33;font-size:.76rem;font-weight:800}
+.bar svg{width:17px;height:17px;display:block}
+main{flex:1 1 auto;display:flex;align-items:flex-start;justify-content:center;padding:10px 8px 24px;overflow:auto}
+#stage{position:relative;width:100%;max-width:1000px;display:flex;justify-content:center}
+canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6px;box-shadow:0 8px 30px #0006}
+#msg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;color:#dbe7f0;font-size:.86rem}
+#msg .ring{width:34px;height:34px;border-radius:50%;border:3px solid #ffffff33;border-top-color:var(--gold);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#prog{width:min(320px,80%);height:6px;border-radius:6px;background:#ffffff26;overflow:hidden}
+#prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .25s ease}
+#pager{position:sticky;bottom:0;z-index:5;display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(16,43,70,.97);border-top:1px solid #ffffff1f}
+#pager button{display:inline-flex;align-items:center;gap:6px;background:#ffffff14;border:1px solid #ffffff26;color:#fff;border-radius:10px;padding:7px 14px;font-size:.78rem;font-weight:800;cursor:pointer}
+#pager button:disabled{opacity:.35;cursor:default}
+#pager .lbl{font-size:.74rem;opacity:.8}
+.err{color:#ffd7d7}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="back" href="/library" aria-label="رجوع إلى المكتبة">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </a>
+  <span class="ttl" id="ttl">جارٍ التحميل…</span>
+  <span class="pn" id="pn">—</span>
+  <button type="button" id="zo" aria-label="تصغير"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  <button type="button" id="zi" aria-label="تكبير"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+  <a class="dl" id="dl" href="#" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
+    تنزيل
+  </a>
+</div>
+
+<main>
+  <div id="stage">
+    <canvas id="cv" width="600" height="800" hidden></canvas>
+    <div id="msg">
+      <div class="ring" id="ring"></div>
+      <div id="mtxt">جارٍ فتح الملف…</div>
+      <div id="prog" hidden><i id="pbar"></i></div>
+    </div>
+  </div>
+</main>
+
+<div id="pager">
+  <button type="button" id="prev" disabled>‹ السابق</button>
+  <span class="lbl" id="plbl">—</span>
+  <button type="button" id="next" disabled>التالي ›</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var id=q.get('id')||'';
+  var title=q.get('t')||'';
+  var startPage=parseInt(q.get('page')||'1',10)||1;
+  var fileUrl='https://drive.usercontent.google.com/download?id='+encodeURIComponent(id)+'&export=download';
+  var cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+  var msg=document.getElementById('msg'), mtxt=document.getElementById('mtxt'), ring=document.getElementById('ring');
+  var prog=document.getElementById('prog'), pbar=document.getElementById('pbar');
+  var pn=document.getElementById('pn'), plbl=document.getElementById('plbl');
+  var prev=document.getElementById('prev'), next=document.getElementById('next');
+  var ttl=document.getElementById('ttl'), dl=document.getElementById('dl');
+  var page=1, pdf=null, zoom=1, rendering=false, pending=null;
+
+  if(title) document.title=title+' | جاهز للتعليم';
+  if(title) ttl.textContent=title;
+  dl.href=fileUrl;
+
+  function fail(text){
+    ring.style.display='none'; prog.hidden=true;
+    mtxt.className='err';
+    mtxt.textContent=text;
+  }
+
+  if(!id){ fail('الرابط ناقص: ما فيه معرّف للملف.'); return; }
+  if(!window.pdfjsLib){ fail('ما قدرنا نحمّل عارض الملفات. تحقّق من الاتصال وعاود المحاولة.'); return; }
+
+  pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+  function fitWidth(){
+    var pad=16;
+    var w=Math.min(document.querySelector('main').clientWidth-pad,1000);
+    return Math.max(240,w);
+  }
+
+  function renderPage(n){
+    if(!pdf||rendering){ pending=n; return; }
+    rendering=true;
+    page=Math.max(1,Math.min(pdf.numPages,n));
+    pdf.getPage(page).then(function(p){
+      var base=p.getViewport({scale:1});
+      var cssW=fitWidth()*zoom;
+      var scale=cssW/base.width;
+      var vp=p.getViewport({scale:scale});
+      var dpr=Math.min(window.devicePixelRatio||1,2);
+      cv.width=Math.round(vp.width*dpr);
+      cv.height=Math.round(vp.height*dpr);
+      cv.style.width=Math.round(vp.width)+'px';
+      cv.style.height=Math.round(vp.height)+'px';
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      return p.render({canvasContext:ctx,viewport:vp}).promise;
+    }).then(function(){
+      cv.hidden=false; msg.style.display='none';
+      pn.textContent=page+' / '+pdf.numPages;
+      plbl.textContent='صفحة '+page+' من '+pdf.numPages;
+      prev.disabled=page<=1; next.disabled=page>=pdf.numPages;
+      rendering=false;
+      if(pending&&pending!==page){var p2=pending;pending=null;renderPage(p2);}
+      else pending=null;
+    }).catch(function(e){
+      rendering=false;
+      fail('ما قدرنا نعرض الصفحة. عاود المحاولة أو نزّل الملف.');
+    });
+  }
+
+  function setProgress(p){
+    if(p==null) return;
+    prog.hidden=false;
+    pbar.style.width=Math.round(p*100)+'%';
+    mtxt.textContent='جارٍ فتح الملف… '+Math.round(p*100)+'%';
+  }
+
+  var task=pdfjsLib.getDocument({
+    url:fileUrl,
+    rangeChunkSize:262144,
+    disableAutoFetch:true,
+    disableStream:false,
+    withCredentials:false
+  });
+  task.onProgress=function(d){
+    if(d&&d.total) setProgress(d.loaded/d.total);
+    else if(d&&d.loaded) setProgress(null);
+  };
+  task.promise.then(function(doc){
+    pdf=doc;
+    prog.hidden=true;
+    pn.textContent='1 / '+doc.numPages;
+    renderPage(Math.min(startPage,doc.numPages));
+  }).catch(function(e){
+    fail('ما قدرنا نفتح الملف. تحقّق من الاتصال، أو نزّله مباشرة.');
+  });
+
+  prev.addEventListener('click',function(){ if(page>1) renderPage(page-1); });
+  next.addEventListener('click',function(){ if(pdf&&page<pdf.numPages) renderPage(page+1); });
+  document.getElementById('zi').addEventListener('click',function(){ zoom=Math.min(3,zoom+0.25); if(pdf) renderPage(page); });
+  document.getElementById('zo').addEventListener('click',function(){ zoom=Math.max(0.5,zoom-0.25); if(pdf) renderPage(page); });
+  window.addEventListener('resize',function(){ if(pdf) renderPage(page); });
+})();
+</script>
+<script src="/shared/visits.js" defer></script>
+<script src="/shared/site-identity.js" defer></script>
+</body>
+</html>
