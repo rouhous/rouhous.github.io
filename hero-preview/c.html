@@ -18,6 +18,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
+<style id="hero-scrim-tuned">
+/* tuned scrim for the drone-view school backgrounds */
+.hero-veil{
+  background:
+    radial-gradient(48% 46% at 50% 44%, rgba(5,18,30,.48), transparent 100%),
+    linear-gradient(90deg, rgba(5,18,30,.20) 0%, rgba(5,18,30,.40) 18%, rgba(5,18,30,.50) 50%, rgba(5,18,30,.40) 82%, rgba(5,18,30,.20) 100%),
+    linear-gradient(180deg, rgba(5,18,30,.40) 0%, rgba(5,18,30,.10) 30%, rgba(5,18,30,.44) 100%);
+}
+.hero h1,.hero .hero-lede{text-shadow:0 2px 20px rgba(3,12,22,.55)}
+.hero .hero-lede{color:rgba(255,255,255,.9)}
+@media (max-width:980px){
+  .hero-veil{background:linear-gradient(180deg,rgba(5,18,30,.68) 0%,rgba(5,18,30,.42) 38%,rgba(5,18,30,.92) 76%,var(--navy-900) 100%)}
+}
+@media (max-width:760px){
+  .hero-media::after{height:44%;background:linear-gradient(180deg,rgba(5,18,30,0),rgba(5,18,30,.30) 60%,var(--navy-900) 100%)}
+  .hero-media img{object-position:50% 62%}
+}
+</style>
 </head>
 <body>
 
