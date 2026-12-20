@@ -150,10 +150,11 @@ ul{margin:0;padding:0;list-style:none}
 .hero-veil{
   position:absolute;inset:0;z-index:-1;
   background:
-    radial-gradient(58% 52% at 50% 30%, rgba(217,181,113,.12), transparent 72%),
-    linear-gradient(90deg, rgba(5,18,30,.34) 0%, rgba(5,18,30,.84) 18%, rgba(5,18,30,.92) 50%, rgba(5,18,30,.84) 82%, rgba(5,18,30,.34) 100%),
-    linear-gradient(180deg, rgba(5,18,30,.72) 0%, rgba(5,18,30,0) 34%, rgba(5,18,30,.55) 100%);
+    radial-gradient(62% 60% at 50% 42%, rgba(5,18,30,.66), rgba(5,18,30,.32) 64%, transparent 100%),
+    linear-gradient(90deg, rgba(5,18,30,.36) 0%, rgba(5,18,30,.56) 20%, rgba(5,18,30,.68) 50%, rgba(5,18,30,.56) 80%, rgba(5,18,30,.36) 100%),
+    linear-gradient(180deg, rgba(5,18,30,.60) 0%, rgba(5,18,30,.22) 34%, rgba(5,18,30,.64) 100%);
 }
+.hero h1,.hero .hero-lede{text-shadow:0 2px 20px rgba(3,12,22,.55)}
 .hero-veil::after{
   content:"";position:absolute;inset:0;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23D9B571' stroke-opacity='.30' stroke-width='1'><path d='M60 6 74 46 114 60 74 74 60 114 46 74 6 60 46 46Z'/><rect x='32' y='32' width='56' height='56' transform='rotate(45 60 60)'/></g></svg>");
@@ -504,7 +505,7 @@ h1 .gold{color:var(--gold-2)}
   .hero-phone{display:none}
   .hero-veil{
     background:
-      linear-gradient(180deg,rgba(5,18,30,.72) 0%,rgba(5,18,30,.55) 38%,rgba(5,18,30,.94) 76%,var(--navy-900) 100%);
+      linear-gradient(180deg,rgba(5,18,30,.68) 0%,rgba(5,18,30,.42) 38%,rgba(5,18,30,.92) 76%,var(--navy-900) 100%);
   }
   .doors{grid-template-columns:1fr;margin-top:-44px}
   .app-row{grid-template-columns:repeat(2,1fr)}
