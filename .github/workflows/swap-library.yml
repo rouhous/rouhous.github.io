@@ -1,0 +1,31 @@
+# One-off: swap the prepared library list in and remove itself.
+name: swap-library
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/swap-library.yml'
+permissions:
+  contents: write
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swap the prepared list in
+        run: |
+          set -euo pipefail
+          test -f data/library-new.json
+          mv data/library-new.json data/library.json
+          git rm -q .github/workflows/swap-library.yml
+          git config user.name "library-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data .github
+          if git diff --quiet --cached; then echo "nothing to change"; exit 0; fi
+          git commit -m "library.json: Arabic titles for the last filename-like cards"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then echo pushed; exit 0; fi
+            sleep 5
+          done
+          exit 1
