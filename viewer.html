@@ -35,12 +35,13 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
 #pager button{display:inline-flex;align-items:center;gap:6px;background:#ffffff14;border:1px solid #ffffff26;color:#fff;border-radius:10px;padding:7px 14px;font-size:.78rem;font-weight:800;cursor:pointer}
 #pager button:disabled{opacity:.35;cursor:default}
 #pager .lbl{font-size:.74rem;opacity:.8}
-#doc{width:100%;max-width:900px;background:#fff;color:#172b3d;border-radius:8px;box-shadow:0 8px 30px #0006;padding:16px 14px;overflow:hidden}
-#doc .docx-wrapper{background:transparent!important;padding:0!important}
-#doc .docx{background:#fff!important;box-shadow:none!important;padding:0!important;margin:0 auto!important}
-#doc img{max-width:100%;height:auto}
-#doc table{max-width:100%}
-#doc .pptx-viewer,.pptx-viewer{max-width:100%}
+#doc{width:100%;max-width:900px;background:#fff;color:#172b3d;border-radius:8px;box-shadow:0 8px 30px #0006;padding:14px 12px;overflow:hidden;position:relative}
+#doc .docx-wrapper{background:transparent!important;padding:0!important;display:block!important;width:100%!important;max-width:100%!important;transform-origin:top right}
+#doc .docx{background:#fff!important;box-shadow:none!important;padding:0!important;margin:0!important;width:100%!important;min-width:0!important;max-width:100%!important}
+#doc img{max-width:100%!important;height:auto!important}
+#doc table{max-width:100%!important}
+#doc svg{max-width:100%!important}
+#doc .pptx-viewer,.pptx-viewer{max-width:100%!important}
 .err{color:#ffd7d7}
 </style>
 </head>
@@ -308,10 +309,24 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
     document.getElementById('stage').appendChild(h);
     return h;
   }
+  function fitDoc(h){
+    var inner=h.querySelector('.docx-wrapper')||h.firstElementChild;
+    if(!inner) return;
+    inner.style.transform=''; inner.style.width=''; h.style.height='';
+    var avail=h.clientWidth, w=inner.scrollWidth, hh=inner.scrollHeight;
+    if(w>avail+2){
+      var sc=avail/w;
+      inner.style.transform='scale('+sc+')';
+      inner.style.transformOrigin='top right';
+      h.style.height=Math.round(hh*sc)+'px';
+    }
+  }
   function docShown(h){
     prog.hidden=true; ring.style.display='none'; msg.style.display='none';
     h.style.display='block'; cv.hidden=true;
-    pn.textContent=''; plbl.textContent='';
+    pn.style.display='none'; plbl.textContent='';
+    setTimeout(function(){ fitDoc(h); },120);
+    setTimeout(function(){ fitDoc(h); },800);
   }
   function startWord(){
     var h=docHolder('rtl');
