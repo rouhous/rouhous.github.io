@@ -48,6 +48,13 @@
       var(--navy-900) 470px);
   }
   .hero h1,.hero .hero-lede{text-shadow:0 2px 12px rgba(3,12,22,.8),0 1px 3px rgba(3,12,22,.65)}
+  /* D: paragraph-only lift — a soft local gradient behind the text, the photo's own dimming is untouched */
+  .hero .hero-lede{position:relative;z-index:0;isolation:isolate;font-size:16px;line-height:1.8}
+  .hero .hero-lede::before{
+    content:"";position:absolute;inset:-20px -16px;z-index:-1;border-radius:28px;
+    background:radial-gradient(100% 120% at 50% 50%,rgba(5,18,30,.56) 0%,rgba(5,18,30,.40) 46%,rgba(5,18,30,.18) 72%,rgba(5,18,30,.05) 88%,transparent 100%);
+    filter:blur(15px);
+  }
   .hero-copy{margin-top:0;background:none;padding-top:104px}
   .hero-inner{padding-block:0 26px}
 }
