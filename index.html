@@ -18,6 +18,47 @@
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
+<style id="hero-scrim-tuned">
+/* tuned scrim for the drone-view school backgrounds */
+.hero-veil{
+  background:
+    radial-gradient(48% 46% at 50% 44%, rgba(5,18,30,.48), transparent 100%),
+    linear-gradient(90deg, rgba(5,18,30,.20) 0%, rgba(5,18,30,.40) 18%, rgba(5,18,30,.50) 50%, rgba(5,18,30,.40) 82%, rgba(5,18,30,.20) 100%),
+    linear-gradient(180deg, rgba(5,18,30,.40) 0%, rgba(5,18,30,.10) 30%, rgba(5,18,30,.44) 100%);
+}
+.hero h1,.hero .hero-lede{text-shadow:0 2px 20px rgba(3,12,22,.55)}
+.hero .hero-lede{color:rgba(255,255,255,.9)}
+@media (max-width:980px){
+  .hero-veil{background:linear-gradient(180deg,rgba(5,18,30,.68) 0%,rgba(5,18,30,.42) 38%,rgba(5,18,30,.92) 76%,var(--navy-900) 100%)}
+}
+@media (max-width:760px){
+  /* D: the photo runs behind the headline and the sub-line, then fades to navy */
+  .hero-media{position:absolute;inset:0 0 auto 0;height:520px}
+  .hero-media img{object-position:8% 50%}
+  .hero-media::after{
+    height:100%;
+    background:linear-gradient(180deg,
+      rgba(5,18,30,.62) 0px,
+      rgba(5,18,30,.58) 90px,
+      rgba(5,18,30,.74) 150px,
+      rgba(5,18,30,.82) 220px,
+      rgba(5,18,30,.86) 290px,
+      rgba(5,18,30,.90) 350px,
+      rgba(5,18,30,.97) 420px,
+      var(--navy-900) 470px);
+  }
+  .hero h1,.hero .hero-lede{text-shadow:0 2px 12px rgba(3,12,22,.8),0 1px 3px rgba(3,12,22,.65)}
+  /* D: paragraph-only lift — a soft local gradient behind the text, the photo's own dimming is untouched */
+  .hero .hero-lede{position:relative;z-index:0;isolation:isolate;font-size:16px;line-height:1.8}
+  .hero .hero-lede::before{
+    content:"";position:absolute;inset:-20px -16px;z-index:-1;border-radius:28px;
+    background:radial-gradient(100% 120% at 50% 50%,rgba(5,18,30,.56) 0%,rgba(5,18,30,.40) 46%,rgba(5,18,30,.18) 72%,rgba(5,18,30,.05) 88%,transparent 100%);
+    filter:blur(15px);
+  }
+  .hero-copy{margin-top:0;background:none;padding-top:104px}
+  .hero-inner{padding-block:0 26px}
+}
+</style>
 </head>
 <body>
 
@@ -50,7 +91,7 @@
   <!-- ═══ الهيرو ═══ -->
   <section class="hero">
     <div class="hero-media">
-      <img src="/assets/photo-nizwa-fort.jpg" alt="قلعة نزوى ومنارة جامع الجمعة وجبال الحجر في الخلف" fetchpriority="high">
+      <img src="/assets/hero-school-c.jpg" alt="مدرسة وادي الحواسنة من الجو: بوابة الوزارة والعلم العُماني" fetchpriority="high">
     </div>
     <div class="hero-veil"></div>
 
