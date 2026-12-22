@@ -83,9 +83,9 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   var id=q.get('id')||'';
   var title=q.get('t')||'';
   var startPage=parseInt(q.get('page')||'1',10)||1;
-  var srcParam=q.get('src');
-  var fileUrl=srcParam?('/api/pdf?v=2&src='+encodeURIComponent(srcParam)):('/api/pdf?v=2&id='+encodeURIComponent(id));
-  var directUrl=srcParam?decodeURIComponent(srcParam):('/api/pdf?v=2&dl=1&id='+encodeURIComponent(id));
+  /* المعرّف وحده: البروكسي ما بقاش يقبل روابط حرّة (?src) — الكتالوج هو القائمة المسموحة. */
+  var fileUrl='/api/pdf?v=2&id='+encodeURIComponent(id);
+  var directUrl='/api/pdf?v=2&dl=1&id='+encodeURIComponent(id);
   var cv=document.getElementById('cv'), ctx=cv.getContext('2d');
   var msg=document.getElementById('msg'), mtxt=document.getElementById('mtxt'), ring=document.getElementById('ring');
   var prog=document.getElementById('prog'), pbar=document.getElementById('pbar');
@@ -97,7 +97,7 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   function extOf(u){ if(!u) return ''; var m=/\.([a-z0-9]{2,5})(?:[?#]|$)/i.exec(u); return m?m[1].toLowerCase():''; }
   var typeParam=(q.get('type')||'').toLowerCase();
   var kind='pdf';
-  var pick=typeParam||extOf(srcParam?decodeURIComponent(srcParam):'')||extOf(title);
+  var pick=typeParam||extOf(title);
   if(/^(docx?|doc)$/.test(pick)) kind='word';
   else if(/^(pptx?|ppt)$/.test(pick)) kind='ppt';
 
@@ -105,7 +105,7 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   if(title) ttl.textContent=title;
   dl.href=directUrl;
 
-  if(!id && !srcParam){ fail('الرابط ناقص: ما فيه معرّف للملف ولا رابط له.'); return; }
+  if(!id){ fail('الرابط ناقص: ما فيه معرّف للملف.'); return; }
 
   function fail(text){
     ring.style.display='none'; prog.hidden=true;
