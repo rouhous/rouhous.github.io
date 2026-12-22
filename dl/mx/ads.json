@@ -1,0 +1,7 @@
+{
+  "interstitial": {
+    "enabled": true,
+    "unit": "ca-app-pub-4398872382599598/8379807910",
+    "minGapSeconds": 300
+  }
+}
