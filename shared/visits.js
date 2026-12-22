@@ -1,3 +1,51 @@
+/* Visitor counter for the main site (rouhous.com).
+   Counts each device once ever and once per day on the free anonymous counter the
+   family already uses (abacus.jasoncameron.dev); no cookies, no identifier, no
+   personal data — a bare increment only, and nothing is sent if storage is blocked.
+   The owner's device is excluded: open any page once with ?owner=1 on that device
+   (e.g. https://rouhous.com/?owner=1) and it is never counted again.
+   The numbers are shown on /counter. */
+(function () {
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get('owner') === '1') {
+      try { localStorage.setItem('rh-owner', '1'); } catch (e) {}
+      q.delete('owner');
+      try {
+        history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash);
+      } catch (e) {}
+    }
+    var store = window.localStorage;
+    store.getItem('rh-probe');           /* throws when storage is blocked */
+    if (store.getItem('rh-owner')) return;
+    if (navigator.webdriver) return;
+    var UA = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|headless|lighthouse|pagespeed|pingdom|uptime|curl|wget|python-|go-http|java\/|okhttp|axios/i.test(UA)) return;
+    var pp = location.pathname;
+    if (/^\/(counter|analytics)(\.html)?$/.test(pp)) return;
+    function dayKey(d) {
+      var m = String(d.getMonth() + 1).padStart(2, '0');
+      var day = String(d.getDate()).padStart(2, '0');
+      return '' + d.getFullYear() + m + day;
+    }
+    var today = dayKey(new Date());
+    var base = 'https://abacus.jasoncameron.dev/hit/rouhous2026/';
+    function hit(key) {
+      try {
+        return fetch(base + key, { cache: 'no-store' }).then(function (r) { return r.ok; }).catch(function () { return false; });
+      } catch (e) { return Promise.resolve(false); }
+    }
+    if (!store.getItem('rh-dev-ever')) {
+      hit('devices').then(function (ok) { if (ok) { try { store.setItem('rh-dev-ever', today); } catch (e) {} } });
+    }
+    if (store.getItem('rh-counted') !== today) {
+      Promise.all([hit('entries'), hit('day-' + today)]).then(function (rs) {
+        if (rs[0] && rs[1]) { try { store.setItem('rh-counted', today); } catch (e) {} }
+      });
+    }
+  } catch (e) {}
+})();
+
 /* Internal visit counter: one row per page view, sent after the page is idle.
    No cookies, no third-party request, and it never blocks or slows the page:
    every failure is swallowed, and the request is fire-and-forget.
