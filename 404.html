@@ -6,10 +6,23 @@
 (() => {
   if (location.hostname !== 'rouhous.github.io') return;
   const path = location.pathname;
-  if (!/^\/My-Exams(?:\/|$)/i.test(path)) return;
-  const destination = 'https://myexams.rouhous.com' + path.replace(/^\/My-Exams/i, '') + location.search + location.hash;
-  document.getElementById('destination').href = destination;
-  location.replace(destination);
+  const routes = [
+    ['/My-Exams', 'https://myexams.rouhous.com'],
+    ['/English-Foundation', 'https://english.rouhous.com'],
+    ['/Easy-English', 'https://english.rouhous.com'],
+    ['/Teacher-notebook', 'https://notebook.rouhous.com']
+  ];
+  for (const route of routes) {
+    const prefix = route[0];
+    const base = route[1];
+    const head = new RegExp('^' + prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+    const full = new RegExp('^' + prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:/|$)', 'i');
+    if (!full.test(path)) continue;
+    const destination = base + path.replace(head, '') + location.search + location.hash;
+    document.getElementById('destination').href = destination;
+    location.replace(destination);
+    return;
+  }
 })();
 </script><script src="/assets/ads-banner.js" defer></script>
 </body></html>
