@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://notebook.rouhous.com/">
+<title>دفتر المعلم</title>
+<script>
+(function(){
+  var path=location.pathname.replace(/^\/Teacher-notebook(?=\/|$)/i,'');
+  var destination='https://notebook.rouhous.com/'+path+location.search+location.hash;
+  var meta=document.querySelector('meta[http-equiv="refresh"]');
+  if(meta) meta.setAttribute('content','0; url='+destination);
+  var link=document.getElementById('destination');
+  if(link) link.href=destination;
+  location.replace(destination);
+})();
+</script>
+</head>
+<body>
+<main style="max-width:420px;margin:15vh auto;padding:24px;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;text-align:center;line-height:1.7">
+<p>جارٍ تحويلك إلى <a id="destination" href="https://notebook.rouhous.com/">https://notebook.rouhous.com/</a>…</p>
+</main>
+</body>
+</html>
