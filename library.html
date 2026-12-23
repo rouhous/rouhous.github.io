@@ -752,7 +752,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     try{ (push?history.pushState:history.replaceState).call(history,null,"",url); }catch(e){}
   }
   function openGrade(g){
-    state.grade=g; state.sec="books"; state.part=1; state.subj=null;
+    state.grade=g; state.sec="books"; state.subj=null;
     syncUrl(true); render();
     try{ window.scrollTo(0,0); }catch(e){}
   }
