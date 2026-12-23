@@ -156,8 +156,9 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
   }
   var nodes=document.querySelectorAll('.appdate[data-verjson]');
   Array.prototype.forEach.call(nodes,function(dd){
-    var rel=dd.getAttribute('data-verjson');
-    grab(rel).then(function(j){ return (j&&j.date) ? j : grab('https://rouhous.github.io'+rel); })
+    var rel=dd.getAttribute('data-verjson'), bust='?v='+Date.now();
+    grab('https://rouhous.github.io'+rel+bust)
+      .then(function(j){ return (j&&j.date) ? j : grab(rel+bust); })
       .then(function(j){ if(j&&j.date) paint(dd,j.date); });
   });
 })();
