@@ -442,7 +442,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     var s=SUBJ[item.subj]||SUBJ.general;
     var a=el("article","lcard");
     var cover=el("a","lcover");
-    cover.href=viewUrl(item.f,item.t||subjLabel(item.subj)); cover.target="_blank"; cover.rel="noopener noreferrer";
+    cover.href=item.u||viewUrl(item.f,item.t||subjLabel(item.subj)); cover.target="_blank"; cover.rel="noopener noreferrer";
     cover.setAttribute("aria-label",(item.t||subjLabel(item.subj))+" — "+t("افتح في المتصفح","Open in the browser"));
     cover.appendChild(art(item));
     if(item.img){
@@ -475,7 +475,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     if(item.s==="assess"&&item.note) body.appendChild(el("p","lmeta lnote",item.note));
 
     var dl=el("a","ldl");
-    dl.href=dlUrl(item.f); dl.rel="noopener";
+    dl.href=item.u||dlUrl(item.f); dl.rel="noopener";
     dl.setAttribute("aria-label",t("تنزيل "+(item.t||subjLabel(item.subj)),"Download "+(item.t||subjLabel(item.subj))));
     var lab=el("span",null,t("تنزيل","Download"));
     dl.appendChild(lab);
