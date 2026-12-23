@@ -607,7 +607,7 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
       b.textContent=partLabel(p);
       b.addEventListener("click",function(){
         if(state.part===p) return;
-        state.part=p; state.grade=null; state.subj=null; render();
+        state.part=p; if(state.sec!=="guides") state.grade=null; state.subj=null; render();
       });
       row.appendChild(b);
     });
