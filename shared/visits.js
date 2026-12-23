@@ -175,3 +175,131 @@
     else setTimeout(send, 1200);
   } catch (e) {}
 })();
+
+/* Download counters for the app cards (rouhous.com).
+   One number per app, increased when a visitor presses a download button — not
+   when the page is opened. It uses the same free anonymous counter the site
+   already uses for visits (abacus.jasoncameron.dev), the same namespace, with
+   one key per app: dl-<app>. Nothing personal is sent; a bare increment only.
+   The owner's device is excluded with the same flag visits.js uses: open any
+   page once with ?owner=1 (e.g. https://rouhous.com/downloads?owner=1) and that
+   device is never counted again.
+   The number is written on each download card in the page's language. */
+(function () {
+  try {
+    var NS = 'rouhous2026';
+    var BASE = 'https://abacus.jasoncameron.dev/';
+    var APPS = [
+      { key: 'exams', re: /jahez[-_ ]?exams|myexams/i },
+      { key: 'rihlati', re: /rihlati/i },
+      { key: 'daftar', re: /jahez[-_ ]?lildaftar|addons\/daftar\//i },
+      { key: 'school', re: /school[-_ ]?notebook/i }
+    ];
+    var ICON = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>';
+    var counts = {};
+    var owner = false;
+    var canCount = true;
+
+    try {
+      var q = new URLSearchParams(location.search);
+      if (q.get('owner') === '1') { try { localStorage.setItem('rh-owner', '1'); } catch (e) {} }
+      owner = !!localStorage.getItem('rh-owner');
+    } catch (e) {}
+    if (owner) canCount = false;
+    if (navigator.webdriver) canCount = false;
+    var UA = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|headless|lighthouse|pagespeed|pingdom|uptime|curl|wget|python-|go-http|java\/|okhttp|axios/i.test(UA)) canCount = false;
+
+    function appOf(href) {
+      if (!/\.apk(\?|#|$)/i.test(href)) return null;
+      for (var i = 0; i < APPS.length; i++) { if (APPS[i].re.test(href)) return APPS[i].key; }
+      return null;
+    }
+    function num(n, loc) {
+      try { return n.toLocaleString(loc); } catch (e) { return String(n); }
+    }
+    function en(n) { return n === 1 ? '1 download' : num(n, 'en-US') + ' downloads'; }
+    function ar(n) {
+      if (n === 1) return 'تنزيل واحد';
+      if (n === 2) return 'تنزيلان';
+      var d = num(n, 'ar-OM');
+      if (n >= 3 && n <= 10) return d + ' تنزيلات';
+      if (n >= 11 && n <= 99) return d + ' تنزيلًا';
+      return d + ' تنزيل';
+    }
+    function get(key) {
+      try {
+        return fetch(BASE + 'get/' + NS + '/' + key, { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (j) { return (j && typeof j.value === 'number') ? j.value : null; })
+          .catch(function () { return null; });
+      } catch (e) { return Promise.resolve(null); }
+    }
+    function hit(key) {
+      try {
+        fetch(BASE + 'hit/' + NS + '/' + key, { cache: 'no-store', keepalive: true }).catch(function () {});
+      } catch (e) {}
+    }
+    function paint(app, n) {
+      var nodes = document.querySelectorAll('.dl-count[data-dl-app="' + app + '"]');
+      for (var i = 0; i < nodes.length; i++) {
+        var e = nodes[i];
+        var a = e.querySelector('.ar'), b = e.querySelector('.en');
+        if (a) a.textContent = ar(n);
+        if (b) b.textContent = en(n);
+        e.removeAttribute('hidden');
+      }
+    }
+    function style() {
+      var s = document.createElement('style');
+      s.textContent = '.dl-count{display:inline-flex;align-items:center;gap:5px;flex-basis:100%;font-size:.8rem;font-weight:600;line-height:1.6;opacity:.75;color:inherit}.dl-count svg{flex:none;opacity:.9}';
+      document.head.appendChild(s);
+    }
+    function mount() {
+      var links = document.querySelectorAll('a[href]');
+      var found = {};
+      for (var i = 0; i < links.length; i++) {
+        var a = links[i];
+        var app = appOf(a.getAttribute('href') || '');
+        if (!app) continue;
+        var box = a.parentNode;
+        if (!box || box.querySelector('.dl-count[data-dl-app="' + app + '"]')) continue;
+        var span = document.createElement('span');
+        span.className = 'dl-count';
+        span.setAttribute('data-dl-app', app);
+        span.setAttribute('hidden', '');
+        span.innerHTML = ICON + '<span class="en"></span><span class="ar"></span>';
+        box.appendChild(span);
+        found[app] = 1;
+      }
+      return found;
+    }
+    var last = {};
+    document.addEventListener('click', function (ev) {
+      if (!canCount) return;
+      var t = ev.target;
+      var a = t && t.closest ? t.closest('a[href]') : null;
+      if (!a) return;
+      var app = appOf(a.getAttribute('href') || '');
+      if (!app) return;
+      var now = Date.now();
+      if (last[app] && now - last[app] < 3000) return;
+      last[app] = now;
+      hit('dl-' + app);
+      if (typeof counts[app] === 'number') { counts[app] = counts[app] + 1; paint(app, counts[app]); }
+      setTimeout(function () {
+        get('dl-' + app).then(function (n) { if (typeof n === 'number') { counts[app] = n; paint(app, n); } });
+      }, 1500);
+    }, true);
+
+    function init() {
+      style();
+      var found = mount();
+      Object.keys(found).forEach(function (app) {
+        get('dl-' + app).then(function (n) { if (typeof n === 'number') { counts[app] = n; paint(app, n); } });
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+  } catch (e) {}
+})();
