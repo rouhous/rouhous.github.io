@@ -256,7 +256,7 @@
     }
     function style() {
       var s = document.createElement('style');
-      s.textContent = '.dl-count{display:inline-flex;align-items:center;gap:5px;flex-basis:100%;font-size:.8rem;font-weight:600;line-height:1.6;opacity:.75;color:inherit}.dl-count svg{flex:none;opacity:.9}';
+      s.textContent = '.dl-count{display:inline-flex;align-items:center;gap:5px;flex-basis:100%;font-size:.8rem;font-weight:600;line-height:1.6;opacity:.75;color:inherit}.dl-count[hidden]{display:none}.dl-count svg{flex:none;opacity:.9}';
       document.head.appendChild(s);
     }
     function mount() {
