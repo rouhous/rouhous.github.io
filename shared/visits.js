@@ -230,8 +230,12 @@
     function get(key) {
       try {
         return fetch(BASE + 'get/' + NS + '/' + key, { cache: 'no-store' })
-          .then(function (r) { return r.ok ? r.json() : null; })
-          .then(function (j) { return (j && typeof j.value === 'number') ? j.value : null; })
+          .then(function (r) {
+            /* A counter that nobody has used yet does not exist on the service
+               and answers 404; that is zero downloads, not a failure. */
+            if (r.status === 404) return 0;
+            return r.ok ? r.json().then(function (j) { return (j && typeof j.value === 'number') ? j.value : null; }) : null;
+          })
           .catch(function () { return null; });
       } catch (e) { return Promise.resolve(null); }
     }
