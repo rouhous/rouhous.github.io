@@ -151,10 +151,14 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     if(e) e.textContent=d+' '+EN[mo-1]+' '+y;
     if(a) a.textContent=ar(d)+' '+AR[mo-1]+' '+ar(y);
   }
+  function grab(url){
+    return fetch(url,{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+  }
   var nodes=document.querySelectorAll('.appdate[data-verjson]');
   Array.prototype.forEach.call(nodes,function(dd){
-    var url=dd.getAttribute('data-verjson');
-    fetch(url,{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){ if(j&&j.date) paint(dd,j.date); }).catch(function(){});
+    var rel=dd.getAttribute('data-verjson');
+    grab(rel).then(function(j){ return (j&&j.date) ? j : grab('https://rouhous.github.io'+rel); })
+      .then(function(j){ if(j&&j.date) paint(dd,j.date); });
   });
 })();
 </script>
