@@ -663,6 +663,11 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     var list=items.filter(match);
     var wide=window.matchMedia("(min-width:600px)").matches;
     var grouped=((state.sec==="books" && state.grade!=null) || state.sec==="guides") && wide;
+    if(grouped){                       /* a subject with a single guide reads better as a plain card in the grid */
+      var cnt={};
+      list.forEach(function(it){var k=it.subj||"general"; cnt[k]=(cnt[k]||0)+1;});
+      grouped=Object.keys(cnt).some(function(k){return cnt[k]>1;});
+    }
     list.sort(function(a,b){
       if(state.sec==="assess"){
         if((a.p||0)!==(b.p||0)) return (a.p||0)-(b.p||0);
