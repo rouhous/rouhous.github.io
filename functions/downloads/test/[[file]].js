@@ -10,7 +10,8 @@ export async function onRequest(context) {
   const url = new URL(context.request.url);
   const name = decodeURIComponent(url.pathname.split('/').pop() || '');
   const target = ALLOWED[name];
-  if (!target) return new Response('not found', { status: 404 });
+  // anything else under this folder is a normal static file (the two notebook APKs)
+  if (!target) return context.next();
 
   const upstream = await fetch(target, { cf: { cacheTtl: 300, cacheEverything: true } });
   if (!upstream.ok) return new Response('upstream ' + upstream.status, { status: 502 });
