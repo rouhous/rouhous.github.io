@@ -442,7 +442,8 @@ html[data-lang="en"] .social-follow .ar,html[data-l="en"] .social-follow .ar{dis
     var s=SUBJ[item.subj]||SUBJ.general;
     var a=el("article","lcard");
     var cover=el("a","lcover");
-    cover.href=item.u||viewUrl(item.f,item.t||subjLabel(item.subj)); cover.target="_blank"; cover.rel="noopener noreferrer";
+    /* الغلاف يفتح العارض دايما. الرابط الخارجي (item.u) يبقى لزر التنزيل وحده. */
+    cover.href=viewUrl(item.f,item.t||subjLabel(item.subj)); cover.target="_blank"; cover.rel="noopener noreferrer";
     cover.setAttribute("aria-label",(item.t||subjLabel(item.subj))+" — "+t("افتح في المتصفح","Open in the browser"));
     cover.appendChild(art(item));
     if(item.img){
