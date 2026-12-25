@@ -4,7 +4,6 @@
 const MIRROR = {
   'JahezLildaftar-1.1.62-vc169-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.62-vc169-test.apk',
   'SchoolNotebook-0.10.81-vc185-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.81-vc185-test.apk',
-  'Jahez-Exams-1.5.10-vc34-test.apk': 'https://rouhous.github.io/dl/test/Jahez-Exams-1.5.10-vc34-test.apk',
   'JahezLildaftar-1.1.63-vc170-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc170-test.apk',
   'SchoolNotebook-0.10.84-vc188-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.84-vc188-test.apk',
   'JahezLildaftar-1.1.64-vc171-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.64-vc171-test.apk',
