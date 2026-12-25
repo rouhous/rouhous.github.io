@@ -10,7 +10,9 @@ const MIRROR = {
   'JahezLildaftar-1.1.64-vc171-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.64-vc171-test.apk',
   'SchoolNotebook-0.10.85-vc189-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.85-vc189-test.apk',
   'JahezLildaftar-1.1.65-vc172-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.65-vc172-test.apk',
-  'SchoolNotebook-0.10.86-vc190-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.86-vc190-test.apk'
+  'SchoolNotebook-0.10.86-vc190-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.86-vc190-test.apk',
+  'JahezLildaftar-1.1.65-vc172-wa-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.65-vc172-wa-test.apk',
+  'SchoolNotebook-0.10.86-vc190-wa-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.86-vc190-wa-test.apk'
 };
 
 export async function onRequest(context) {
