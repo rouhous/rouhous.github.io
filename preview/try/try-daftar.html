@@ -43,92 +43,95 @@
   font-family:"Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--tx)
 }
 .daftar *{box-sizing:border-box}
-.d-head{background:linear-gradient(135deg,#0ea5e9 0%,var(--p) 45%,var(--pd) 100%);color:#fff;padding:16px 16px 12px;position:relative}
-.d-head:after{content:"";position:absolute;inset-inline-start:-60px;top:-90px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.10)}
-.d-head h2{margin:0;font-size:1.12rem;font-weight:800;letter-spacing:-.2px}
-.d-head .sub{font-size:.76rem;opacity:.92;margin-top:3px}
-.d-head .fake{position:absolute;inset-inline-end:14px;top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px;font-size:.66rem;font-weight:800}
-.d-tabs{display:flex;gap:4px;background:#fff;border-bottom:1px solid var(--bd);padding:6px 6px 0;overflow-x:auto;scrollbar-width:none}
-.d-tabs button{flex:1 0 auto;border:0;background:transparent;font-family:inherit;font-size:.82rem;font-weight:800;color:var(--mu);
+.daftar .d-head{background:linear-gradient(135deg,#0ea5e9 0%,var(--p) 45%,var(--pd) 100%);color:#fff;padding:16px 16px 12px;position:relative}
+.daftar .d-head:after{content:"";position:absolute;inset-inline-start:-60px;top:-90px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.10)}
+.daftar .d-head h2{margin:0;font-size:1.12rem;font-weight:800;letter-spacing:-.2px}
+.daftar .d-head .sub{font-size:.76rem;opacity:.92;margin-top:3px}
+.daftar .d-head .fake{position:absolute;inset-inline-end:14px;top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px;font-size:.66rem;font-weight:800}
+.daftar .d-tabs{display:flex;gap:4px;background:#fff;border-bottom:1px solid var(--bd);padding:6px 6px 0;overflow-x:auto;scrollbar-width:none}
+.daftar .d-tabs button{flex:1 0 auto;border:0;background:transparent;font-family:inherit;font-size:.82rem;font-weight:800;color:var(--mu);
   padding:9px 10px 11px;border-radius:10px 10px 0 0;cursor:pointer;position:relative;white-space:nowrap}
-.d-tabs button[aria-selected="true"]{color:var(--pd);background:linear-gradient(180deg,#eaf6ff,#fff)}
-.d-tabs button[aria-selected="true"]:after{content:"";position:absolute;inset-inline:8px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--p)}
-.d-body{padding:12px}
-.panel-tab{display:none}
-.panel-tab.on{display:block}
+.daftar .d-tabs button[aria-selected="true"]{color:var(--pd);background:linear-gradient(180deg,#eaf6ff,#fff)}
+.daftar .d-tabs button[aria-selected="true"]:after{content:"";position:absolute;inset-inline:8px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--p)}
+.daftar .d-body{padding:12px}
+.daftar .panel-tab{display:none}
+.daftar .panel-tab.on{display:block}
 
-.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:12px;margin-bottom:10px}
-.card h3{margin:0 0 8px;font-size:.9rem;font-weight:800;color:var(--pd);display:flex;align-items:center;justify-content:space-between;gap:8px}
-.card h3 .mini{font-size:.7rem;font-weight:700;color:var(--mu)}
-.muted{color:var(--mu);font-size:.76rem}
+.daftar .card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:12px;margin-bottom:10px}
+.daftar .card h3{margin:0 0 8px;font-size:.9rem;font-weight:800;color:var(--pd);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.daftar .card h3 .mini{font-size:.7rem;font-weight:700;color:var(--mu)}
+.daftar .muted{color:var(--mu);font-size:.76rem}
 
-.chip-row{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
-.chip{border:1.5px solid #bfe0f6;background:#fff;color:var(--pd);border-radius:999px;padding:7px 14px;font-family:inherit;font-size:.8rem;font-weight:800;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--p);border-color:var(--p);color:#fff}
+.daftar .chip-row{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.daftar .chip{border:1.5px solid #bfe0f6;background:#fff;color:var(--pd);border-radius:999px;padding:7px 14px;font-family:inherit;font-size:.8rem;font-weight:800;cursor:pointer}
+.daftar .chip[aria-pressed="true"]{background:var(--p);border-color:var(--p);color:#fff}
 
-.btn{font-family:inherit;font-size:.85rem;font-weight:800;border-radius:12px;padding:10px 16px;border:1.5px solid transparent;cursor:pointer}
-.btn.primary{background:linear-gradient(180deg,#0aa2ea,var(--p));color:#fff}
-.btn.ghost{background:#fff;border-color:#bfe0f6;color:var(--pd)}
-.btn.small{padding:7px 12px;font-size:.78rem}
-.btn.block{display:block;width:100%}
+.daftar .btn{font-family:inherit;font-size:.85rem;font-weight:800;border-radius:12px;padding:10px 16px;border:1.5px solid transparent;cursor:pointer}
+.daftar .btn.primary{background:linear-gradient(180deg,#0aa2ea,var(--p));color:#fff}
+.daftar .btn.ghost{background:#fff;border-color:#bfe0f6;color:var(--pd)}
+.daftar .btn.small{padding:7px 12px;font-size:.78rem}
+.daftar .btn.block{display:block;width:100%}
 
 /* الجدول */
-.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-table.tt{border-collapse:separate;border-spacing:3px;width:100%;font-size:.68rem;min-width:430px}
-table.tt th{background:#eaf6ff;color:var(--pd);border-radius:8px;padding:5px 3px;font-size:.66rem;font-weight:800;text-align:center;line-height:1.25}
-table.tt th span{display:block;font-size:.6rem;font-weight:700;color:var(--mu)}
-table.tt td{background:#fff;border:1px solid #d7ecfa;border-radius:8px;text-align:center;padding:6px 3px;line-height:1.25;height:42px}
-table.tt td.brk{background:#fff7e6;border-color:#f7dfb4;color:#a4620a;font-weight:800}
-table.tt td.has b{display:block;font-size:.78rem;color:var(--tx)}
-table.tt td.has span{display:block;font-size:.6rem;color:var(--mu)}
-table.tt tr.today td{background:#f0f9ff}
-table.tt tr.today th{background:#d9efff}
-table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
+.daftar .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.daftar table.tt{border-collapse:separate;border-spacing:2px;width:100%;font-size:.66rem;min-width:0;table-layout:fixed}
+.daftar table.tt th{background:#eaf6ff;color:var(--pd);border-radius:8px;padding:5px 1px;font-size:.62rem;font-weight:800;text-align:center;line-height:1.25;overflow:hidden}
+.daftar table.tt th span{display:block;font-size:.6rem;font-weight:700;color:var(--mu)}
+.daftar table.tt td{background:#fff;border:1px solid #d7ecfa;border-radius:8px;text-align:center;padding:4px 1px;line-height:1.2;height:40px;word-break:break-word}
+.daftar table.tt td.brk{background:#fff7e6;border-color:#f7dfb4;color:#a4620a;font-weight:800}
+.daftar table.tt td.has b{display:block;font-size:.64rem;color:var(--tx);white-space:nowrap;letter-spacing:-.3px}
+.daftar table.tt td.has span{display:block;font-size:.5rem;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.2px}
+.daftar table.tt th:first-child,.daftar table.tt td:first-child{width:44px;overflow:hidden}
+.daftar .tt-legend{margin-top:8px;font-size:.7rem;color:var(--mu);display:flex;gap:10px;flex-wrap:wrap}
+.daftar .tt-legend b{color:var(--pd)}
+.daftar table.tt tr.today td{background:#f0f9ff}
+.daftar table.tt tr.today th{background:#d9efff}
+.daftar table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
 
 /* الحضور */
-.att-sum{display:flex;gap:6px;margin-bottom:10px}
-.att-sum div{flex:1;background:#fff;border:1px solid var(--bd);border-radius:12px;text-align:center;padding:7px 4px}
-.att-sum b{display:block;font-size:1rem}
-.att-sum span{font-size:.66rem;color:var(--mu);font-weight:700}
-.att-sum .ok b{color:var(--ok)} .att-sum .late b{color:var(--wn)} .att-sum .no b{color:var(--no)}
-.att-row{display:flex;align-items:center;gap:6px;padding:7px 2px;border-bottom:1px dashed #e6f0f8}
-.att-row:last-child{border-bottom:0}
-.att-row .nm{flex:1;font-size:.86rem;font-weight:700}
-.att-row .seg{display:flex;gap:4px}
-.att-row .seg button{font-family:inherit;font-size:.7rem;font-weight:800;border-radius:9px;padding:6px 8px;border:1.5px solid #d7e6f2;background:#fff;color:var(--mu);cursor:pointer;min-width:52px}
-.att-row .seg button[aria-pressed="true"][data-s="present"]{background:#dcfce7;border-color:#34d399;color:#065f46}
-.att-row .seg button[aria-pressed="true"][data-s="late"]{background:#fef3c7;border-color:#f59e0b;color:#92400e}
-.att-row .seg button[aria-pressed="true"][data-s="absent"]{background:#fee2e2;border-color:#ef4444;color:#991b1b}
+.daftar .att-sum{display:flex;gap:6px;margin-bottom:10px}
+.daftar .att-sum div{flex:1;background:#fff;border:1px solid var(--bd);border-radius:12px;text-align:center;padding:7px 4px}
+.daftar .att-sum b{display:block;font-size:1rem}
+.daftar .att-sum span{font-size:.66rem;color:var(--mu);font-weight:700}
+.daftar .att-sum .ok b{color:var(--ok)} .att-sum .late b{color:var(--wn)} .att-sum .no b{color:var(--no)}
+.daftar .att-row{display:flex;align-items:center;gap:6px;padding:7px 2px;border-bottom:1px dashed #e6f0f8}
+.daftar .att-row:last-child{border-bottom:0}
+.daftar .att-row .nm{flex:1;font-size:.86rem;font-weight:700}
+.daftar .att-row .seg{display:flex;gap:4px}
+.daftar .att-row .seg button{font-family:inherit;font-size:.7rem;font-weight:800;border-radius:9px;padding:6px 8px;border:1.5px solid #d7e6f2;background:#fff;color:var(--mu);cursor:pointer;min-width:52px}
+.daftar .att-row .seg button[aria-pressed="true"][data-s="present"]{background:#dcfce7;border-color:#34d399;color:#065f46}
+.daftar .att-row .seg button[aria-pressed="true"][data-s="late"]{background:#fef3c7;border-color:#f59e0b;color:#92400e}
+.daftar .att-row .seg button[aria-pressed="true"][data-s="absent"]{background:#fee2e2;border-color:#ef4444;color:#991b1b}
 
 /* الدرجات */
-.gr-row{display:flex;align-items:center;gap:8px;padding:7px 2px;border-bottom:1px dashed #e6f0f8}
-.gr-row:last-child{border-bottom:0}
-.gr-row .nm{flex:1;font-size:.86rem;font-weight:700}
-.gr-row input{width:62px;font-family:inherit;font-size:.88rem;font-weight:800;text-align:center;border:1.5px solid #d7e6f2;border-radius:10px;padding:7px 4px;color:var(--tx);background:#fff}
-.gr-row input:focus{outline:2px solid #7dd3fc;border-color:#7dd3fc}
-.gr-row .tot{width:52px;text-align:center;font-size:.8rem;font-weight:800;color:var(--pd)}
-.gr-row .pc{width:46px;text-align:center;font-size:.72rem;font-weight:800}
-.gr-row .pc.hi{color:var(--ok)} .gr-row .pc.mid{color:var(--wn)} .gr-row .pc.lo{color:var(--no)}
-.gr-head{display:flex;gap:8px;padding:0 2px 6px;font-size:.66rem;color:var(--mu);font-weight:800}
-.gr-head .nm{flex:1} .gr-head .m{width:62px;text-align:center} .gr-head .t{width:52px;text-align:center} .gr-head .p{width:46px;text-align:center}
-.avg{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;background:#eaf6ff;border-radius:12px;padding:8px 12px;font-size:.8rem;font-weight:800;color:var(--pd)}
+.daftar .gr-row{display:flex;align-items:center;gap:8px;padding:7px 2px;border-bottom:1px dashed #e6f0f8}
+.daftar .gr-row:last-child{border-bottom:0}
+.daftar .gr-row .nm{flex:1;font-size:.86rem;font-weight:700}
+.daftar .gr-row input{width:62px;font-family:inherit;font-size:.88rem;font-weight:800;text-align:center;border:1.5px solid #d7e6f2;border-radius:10px;padding:7px 4px;color:var(--tx);background:#fff}
+.daftar .gr-row input:focus{outline:2px solid #7dd3fc;border-color:#7dd3fc}
+.daftar .gr-row .tot{width:52px;text-align:center;font-size:.8rem;font-weight:800;color:var(--pd)}
+.daftar .gr-row .pc{width:46px;text-align:center;font-size:.72rem;font-weight:800}
+.daftar .gr-row .pc.hi{color:var(--ok)} .gr-row .pc.mid{color:var(--wn)} .gr-row .pc.lo{color:var(--no)}
+.daftar .gr-head{display:flex;gap:8px;padding:0 2px 6px;font-size:.66rem;color:var(--mu);font-weight:800}
+.daftar .gr-head .nm{flex:1} .gr-head .m{width:62px;text-align:center} .gr-head .t{width:52px;text-align:center} .gr-head .p{width:46px;text-align:center}
+.daftar .avg{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;background:#eaf6ff;border-radius:12px;padding:8px 12px;font-size:.8rem;font-weight:800;color:var(--pd)}
 
 /* التقارير */
-.rep-types{display:grid;gap:8px}
-.rep-types button{font-family:inherit;font-size:.9rem;font-weight:800;padding:13px 14px;border-radius:14px;border:1.5px solid #bfe0f6;background:#fff;color:var(--pd);cursor:pointer;text-align:center}
-.rep-types button[aria-pressed="true"]{background:linear-gradient(180deg,#0aa2ea,var(--p));border-color:var(--p);color:#fff}
-.rep-preview{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px;margin-top:10px}
-.rep-preview h4{margin:0 0 2px;font-size:.92rem;color:var(--tx)}
-.rep-preview .who{font-size:.72rem;color:var(--mu);margin-bottom:10px}
-.rep-table{width:100%;border-collapse:collapse;font-size:.74rem}
-.rep-table th,.rep-table td{border-bottom:1px solid #eaf1f7;padding:6px 4px;text-align:right}
-.rep-table th{background:#f4fbff;color:var(--pd);font-size:.7rem}
-.rep-table td.num{text-align:center;font-weight:800}
-.rep-foot{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
-.rep-empty{font-size:.8rem;color:var(--mu);text-align:center;padding:14px 6px}
+.daftar .rep-types{display:grid;gap:8px}
+.daftar .rep-types button{font-family:inherit;font-size:.9rem;font-weight:800;padding:13px 14px;border-radius:14px;border:1.5px solid #bfe0f6;background:#fff;color:var(--pd);cursor:pointer;text-align:center}
+.daftar .rep-types button[aria-pressed="true"]{background:linear-gradient(180deg,#0aa2ea,var(--p));border-color:var(--p);color:#fff}
+.daftar .rep-preview{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px;margin-top:10px}
+.daftar .rep-preview h4{margin:0 0 2px;font-size:.92rem;color:var(--tx)}
+.daftar .rep-preview .who{font-size:.72rem;color:var(--mu);margin-bottom:10px}
+.daftar .rep-table{width:100%;border-collapse:collapse;font-size:.74rem}
+.daftar .rep-table th,.rep-table td{border-bottom:1px solid #eaf1f7;padding:6px 4px;text-align:right}
+.daftar .rep-table th{background:#f4fbff;color:var(--pd);font-size:.7rem}
+.daftar .rep-table td.num{text-align:center;font-weight:800}
+.daftar .rep-foot{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.daftar .rep-empty{font-size:.8rem;color:var(--mu);text-align:center;padding:14px 6px}
 
-.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#0c4a6e;color:#fff;padding:10px 18px;border-radius:999px;font-size:.84rem;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .18s;z-index:60}
-.toast.on{opacity:1}
+.daftar .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#0c4a6e;color:#fff;padding:10px 18px;border-radius:999px;font-size:.84rem;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .18s;z-index:60}
+.daftar .toast.on{opacity:1}
 
 @media print{
   body *{visibility:hidden!important}
@@ -195,6 +198,7 @@ table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
           <div class="card">
             <h3>الجدول الأسبوعي <span class="mini">الصف · المادة</span></h3>
             <div class="tbl-wrap"><table class="tt" id="ttTable"></table></div>
+            <div class="tt-legend"><span><b>سابع أ</b> الرياضيات</span><span><b>ثامن ب</b> العلوم</span><span>الفسحة 10:20 – 10:40</span></div>
           </div>
         </section>
 
@@ -244,6 +248,7 @@ table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
           </div>
         </section>
       </div>
+      <div class="toast" id="toast"></div>
     </div>
 
     <p class="meta-line">لا يُحفظ أي شيء: كل ما تغيّره هنا يبقى في هذه الصفحة حتى تُغلقها.</p>
@@ -265,7 +270,6 @@ table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
   </section>
 </div></main>
 
-<div class="toast" id="toast"></div>
 
 <footer class="footer"><div class="wrap"><div class="row">
   <div><b>جاهز للتعليم</b><p class="small">صفحة تجريبية غير مرتبطة بقوائم الموقع — جميع الحقوق محفوظة.</p></div>
@@ -285,7 +289,6 @@ table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
   var TODAY = 1; /* الاثنين — يوم العرض */
   var PERIODS = [
     { n: "1", t: "07:25" }, { n: "2", t: "08:10" }, { n: "3", t: "08:55" }, { n: "4", t: "09:40" },
-    { n: "فسحة", t: "10:20", brk: true },
     { n: "5", t: "10:40" }, { n: "6", t: "11:20" }, { n: "7", t: "12:00" }
   ];
   /* الجدول: [يوم][عمود] = [صف, مادة] أو null */
@@ -362,7 +365,7 @@ table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
         if (p.brk) return '<td class="brk">فسحة</td>';
         var cell = GRID[di][pi];
         if (!cell) return "<td></td>";
-        return '<td class="has"><b>' + cell[0] + '</b><span>' + cell[1] + '</span></td>';
+        return '<td class="has" title="' + cell[0] + ' · ' + cell[1] + '"><b>' + cell[0] + '</b></td>';
       }).join("");
       return '<tr class="' + (di === TODAY ? "today" : "") + '"><th>' + d + "</th>" + cells + "</tr>";
     }).join("");
@@ -392,7 +395,23 @@ table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
       var td = document.querySelectorAll("#ttTable tbody tr")[todayRow].children[idx + 1];
       if (td) td.classList.add("now");
     } else {
-      $("#nowBody").innerHTML = '<span class="muted">لا توجد حصة الآن — الحصة القادمة تظهر في الجدول أدناه.</span>';
+      /* أول حصة قادمة اليوم، وإلا أول حصة في اليوم التالي */
+      var next = null, nextDay = todayRow;
+      for (var d = 0; d < 5 && !next; d++){
+        var di = (todayRow + d) % 5;
+        for (var pi = 0; pi < PERIODS.length; pi++){
+          var pp = PERIODS[pi];
+          if (pp.brk || !GRID[di][pi]) continue;
+          var t = pp.t.split(":"); var start = (+t[0]) * 60 + (+t[1]);
+          if (di !== todayRow || start > mins) { next = { d: di, p: pp, cell: GRID[di][pi] }; break; }
+        }
+      }
+      $("#nowBody").innerHTML = next
+        ? '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">' +
+            '<div><b style="font-size:.98rem;color:var(--tx)">' + next.cell[0] + ' · ' + next.cell[1] + '</b>' +
+            '<div class="muted">الحصة القادمة: ' + DAYS[next.d] + ' · الحصة ' + next.p.n + ' · ' + next.p.t + '</div></div>' +
+            '<span class="chip" style="pointer-events:none">قادمة</span></div>'
+        : '<span class="muted">لا توجد حصة الآن.</span>';
     }
   }
 
