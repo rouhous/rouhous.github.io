@@ -20,6 +20,11 @@ const MIRROR = {
   'JahezLildaftar-t2-vc1-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-t2-vc1-test.apk',
   'SchoolNotebook-t3-vc1-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-t3-vc1-test.apk',
   'JahezLildaftar-1.1.63-vc196-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc196-test.apk',
+  'JahezLildaftar-1.1.63-vc197-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc197-test.apk',
+  'JahezLildaftar-1.1.63-vc198-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc198-test.apk',
+  'JahezLildaftar-1.1.63-vc199-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc199-test.apk',
+  'JahezLildaftar-1.1.63-vc200-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc200-test.apk',
+  'JahezLildaftar-1.1.63-vc201-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc201-test.apk',
 };
 
 
