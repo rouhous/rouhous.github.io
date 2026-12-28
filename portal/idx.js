@@ -1,1 +1,1 @@
-window.PORTAL_IDX='../portal/portal-index-17.json';
+window.PORTAL_IDX='../portal/portal-index-18.json';
