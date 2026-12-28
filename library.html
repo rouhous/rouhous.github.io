@@ -11,23 +11,25 @@
 <link rel="canonical" href="https://rouhous.github.io/library.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/shared/figma-layout.css">
 <style>
 .doors2{display:grid;gap:16px;margin:22px 0 0}
 @media(min-width:820px){.doors2{grid-template-columns:1fr 1fr;gap:20px}}
-.door2{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 22px;display:flex;flex-direction:column;gap:10px;
-  box-shadow:0 6px 22px rgba(16,43,70,.07);transition:transform .16s ease,box-shadow .18s ease,border-color .18s ease}
-.door2:hover{transform:translateY(-3px);border-color:#c9d7e6;box-shadow:0 16px 34px rgba(16,43,70,.13)}
-.door2 .kicker{display:inline-flex;width:max-content;background:var(--cream);color:var(--blue);border-radius:999px;padding:5px 14px;font-size:.78rem;font-weight:800}
+.door2{background:var(--cream-2);border:1px solid var(--line);border-radius:20px;padding:24px 22px;display:flex;flex-direction:column;gap:10px;
+  box-shadow:0 2px 6px rgba(5,18,30,.06),0 12px 30px -12px rgba(5,18,30,.18);transition:transform .16s ease,box-shadow .18s ease,border-color .18s ease}
+.door2:hover{transform:translateY(-4px);border-color:rgba(217,181,113,.55);box-shadow:0 28px 50px -22px rgba(5,18,30,.35)}
+.door2 .kicker{display:inline-flex;width:max-content;background:rgba(217,181,113,.16);color:var(--gold-deep);border:1px solid rgba(217,181,113,.42);border-radius:999px;padding:5px 14px;font-size:.8rem;font-weight:800}
 .door2 h2{margin:0;font-size:1.5rem;color:var(--navy)}
 .door2 p{margin:0;color:var(--muted);font-size:.96rem;line-height:1.8}
 .door2 ul{margin:6px 0 0;padding-inline-start:18px;color:#33475b;font-size:.9rem;line-height:1.9}
 .door2 .go{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:13px;
-  font-weight:800;font-size:1rem;background:linear-gradient(180deg,#2a6ea8,#1a4467);color:#fff;box-shadow:0 3px 0 #0d2438}
-.door2.student .go{background:linear-gradient(180deg,#e4b45b,#d3a343);color:#102b46;box-shadow:0 3px 0 #a67c1f}
+  font-weight:800;font-size:1rem;background:linear-gradient(180deg,#EFD08C 0%,var(--gold) 55%,#C9A15D 100%);color:#23180A;
+  box-shadow:0 10px 22px -12px rgba(217,181,113,.95), inset 0 1px 0 rgba(255,255,255,.45)}
+.door2.student .go{background:linear-gradient(180deg,#EFD08C 0%,var(--gold) 55%,#C9A15D 100%);color:#23180A}
 .door2 .cnt{font-size:.82rem;font-weight:700;color:var(--muted)}
 </style>
+<link rel="stylesheet" href="/shared/site-theme.css">
 </head>
 <body>
 

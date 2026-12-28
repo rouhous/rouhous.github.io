@@ -254,8 +254,8 @@ h1 .gold{color:var(--gold-2)}
 
 .doors{
   display:grid;
-  grid-template-columns:1.45fr .95fr;
-  gap:22px;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
   margin-top:-56px;
   position:relative;z-index:5;
 }
@@ -271,8 +271,7 @@ h1 .gold{color:var(--gold-2)}
 .door-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .door-kicker{font-size:12.5px;font-weight:700}
 .door h2{font-size:27px;margin-top:6px;width:100%}
-.door-teacher h2{font-size:31px}
-.door-student h2{font-size:25px}
+.door-teacher h2,.door-student h2{font-size:26px}
 .door p{margin-top:12px;font-size:15.5px;line-height:1.8;max-width:32em}
 .door-foot{margin-top:auto;padding-top:14px;font-size:12px}
 
@@ -506,7 +505,7 @@ h1 .gold{color:var(--gold-2)}
     background:
       linear-gradient(180deg,rgba(5,18,30,.72) 0%,rgba(5,18,30,.55) 38%,rgba(5,18,30,.94) 76%,var(--navy-900) 100%);
   }
-  .doors{grid-template-columns:1fr;margin-top:-44px}
+  .doors{grid-template-columns:1fr 1fr;margin-top:-44px;gap:16px}
   .app-row{grid-template-columns:repeat(2,1fr)}
   .about-inner{grid-template-columns:1fr;gap:34px}
   .about-figure{order:-1}
@@ -543,11 +542,15 @@ h1 .gold{color:var(--gold-2)}
   .owner-text strong{font-size:14.5px}
   .owner-text em{font-size:11.5px}
 
-  .doors{margin-top:-24px;gap:14px}
-  .door{padding:22px 20px 20px;min-height:0;border-radius:18px}
-  .door h2{font-size:23px}
-  .door p{font-size:14px}
-  .door-teacher .door-link,.door-student .door-link{padding:10px 16px;font-size:14px}
+  .doors{margin-top:-24px;gap:10px;grid-template-columns:1fr 1fr}
+  .door{padding:14px 12px 12px;min-height:0;border-radius:16px}
+  .door-head{gap:6px}
+  .door-kicker{font-size:10.5px}
+  .door h2,.door-teacher h2,.door-student h2{font-size:16.5px;margin-top:4px;line-height:1.3}
+  .door p{font-size:12px;line-height:1.65;margin-top:8px}
+  .door-teacher .door-link,.door-student .door-link{padding:8px 10px;font-size:11.5px;margin-top:12px;gap:4px;white-space:normal;line-height:1.35}
+  .door-teacher .arw,.door-student .arw{width:13px;height:13px;flex:none}
+  .door-foot{font-size:10px;line-height:1.45;padding-top:10px}
 
   .apps{padding-top:56px}
   .sec-head{flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:18px}
@@ -601,7 +604,7 @@ h1 .gold{color:var(--gold-2)}
 
 @media (max-width:400px){
   h1{font-size:32px}
-  .app-body p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .app-body p{display:block;overflow:visible}
 }
 
 
@@ -698,7 +701,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-deep);outline-
   .xm-subject{
     font-family:"Almarai",sans-serif;font-size:12.5px;font-weight:800;color:#fff;
     line-height:1.3;text-align:center;
-    max-width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    max-width:100%;display:block;overflow:visible;
   }
   .xm-card.is-next{
     background:linear-gradient(165deg,rgba(242,212,146,.26),rgba(217,181,113,.10));
