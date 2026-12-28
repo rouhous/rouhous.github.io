@@ -84,8 +84,8 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   var title=q.get('t')||'';
   var startPage=parseInt(q.get('page')||'1',10)||1;
   /* المعرّف وحده: البروكسي ما بقاش يقبل روابط حرّة (?src) — الكتالوج هو القائمة المسموحة. */
-  var fileUrl='/api/pdf?v=2&id='+encodeURIComponent(id);
-  var directUrl='/api/pdf?v=2&dl=1&id='+encodeURIComponent(id);
+  var fileUrl='https://rouhous.com/api/pdf?v=2&id='+encodeURIComponent(id);
+  var directUrl='https://rouhous.com/api/pdf?v=2&dl=1&id='+encodeURIComponent(id);
   var cv=document.getElementById('cv'), ctx=cv.getContext('2d');
   var msg=document.getElementById('msg'), mtxt=document.getElementById('mtxt'), ring=document.getElementById('ring');
   var prog=document.getElementById('prog'), pbar=document.getElementById('pbar');

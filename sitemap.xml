@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rouhous.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://rouhous.com/students</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://rouhous.com/teachers</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://rouhous.com/library</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rouhous.com/downloads</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rouhous.com/apps/jahez-exams</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://rouhous.com/apps/my-english-journey</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://rouhous.com/apps/jahez-linoor</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rouhous.com/apps/jahez-lildaftar</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rouhous.com/creative-teachers</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://rouhous.com/article-education-development</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://rouhous.com/about</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://rouhous.com/contact</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://rouhous.com/privacy</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://rouhous.com/terms</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rouhous.github.io/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://rouhous.github.io/students</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rouhous.github.io/teachers</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rouhous.github.io/library</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rouhous.github.io/downloads</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rouhous.github.io/apps/jahez-exams</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rouhous.github.io/apps/my-english-journey</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rouhous.github.io/apps/jahez-linoor</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rouhous.github.io/apps/jahez-lildaftar</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rouhous.github.io/creative-teachers</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rouhous.github.io/article-education-development</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rouhous.github.io/about</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://rouhous.github.io/contact</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rouhous.github.io/privacy</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rouhous.github.io/terms</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>
