@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="صفحة تجريبية: تبويبات جاهز للدَّفتر — الجدول والحضور والدرجات والتقارير — ببيانات وهمية، بلا تسجيل وبلا حفظ.">
+<meta name="theme-color" content="#102b46">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/jahez-lilta3leem-logo-180.png">
+<title>جرّب جاهز للدَّفتر | جاهز للتعليم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shared/figma-layout.css">
+<style>
+.preview-pill{display:inline-flex;align-items:center;gap:6px;background:#fff3d8;color:#8a5b00;border:1px solid #f0cc80;border-radius:999px;padding:5px 13px;font-size:.76rem;font-weight:800;margin-inline-start:auto}
+.hero h1{max-width:18ch}
+.hero .lead-list{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:7px}
+.hero .lead-list li{font-size:.95rem;color:#d8e4ee;display:flex;gap:8px;align-items:flex-start}
+.hero .lead-list li:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold-light);flex:none;margin-top:9px}
+.hero-image{max-height:420px;width:auto;max-width:100%;justify-self:center;border-radius:16px}
+@media(max-width:899px){.hero-image{max-height:300px;margin-top:6px}}
+
+.demo{margin-top:26px}
+.demo-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
+.demo-head h2{margin:0;font-size:1.15rem;color:var(--navy)}
+.demo-head p{margin:0;font-size:.85rem;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.cta-row .btn{min-width:170px}
+.meta-line{margin:12px 0 0;text-align:center;font-size:.8rem;color:var(--muted)}
+.panel li{margin-bottom:6px}
+.footer .small{margin:6px 0 0}
+
+/* ================= جاهز للدَّفتر — واجهة العرض ================= */
+.daftar{
+  --p:#0284c7; --pd:#0369a1; --pl:#e0f2fe; --pm:#22b8cf; --ac:#f59e0b;
+  --ok:#059669; --no:#dc2626; --wn:#d97706; --bg:#f0f9ff; --card:#fff;
+  --tx:#0c4a6e; --mu:#64748b; --bd:#e2e8f0; --r:16px;
+  --sh:0 4px 20px rgba(2,132,199,.10);
+  max-width:560px;margin:0 auto;background:var(--bg);border:1px solid #cfe3f3;border-radius:24px;
+  overflow:hidden;box-shadow:0 18px 40px rgba(16,43,70,.16);
+  font-family:"Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--tx)
+}
+.daftar *{box-sizing:border-box}
+.d-head{background:linear-gradient(135deg,#0ea5e9 0%,var(--p) 45%,var(--pd) 100%);color:#fff;padding:16px 16px 12px;position:relative}
+.d-head:after{content:"";position:absolute;inset-inline-start:-60px;top:-90px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.10)}
+.d-head h2{margin:0;font-size:1.12rem;font-weight:800;letter-spacing:-.2px}
+.d-head .sub{font-size:.76rem;opacity:.92;margin-top:3px}
+.d-head .fake{position:absolute;inset-inline-end:14px;top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px;font-size:.66rem;font-weight:800}
+.d-tabs{display:flex;gap:4px;background:#fff;border-bottom:1px solid var(--bd);padding:6px 6px 0;overflow-x:auto;scrollbar-width:none}
+.d-tabs button{flex:1 0 auto;border:0;background:transparent;font-family:inherit;font-size:.82rem;font-weight:800;color:var(--mu);
+  padding:9px 10px 11px;border-radius:10px 10px 0 0;cursor:pointer;position:relative;white-space:nowrap}
+.d-tabs button[aria-selected="true"]{color:var(--pd);background:linear-gradient(180deg,#eaf6ff,#fff)}
+.d-tabs button[aria-selected="true"]:after{content:"";position:absolute;inset-inline:8px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--p)}
+.d-body{padding:12px}
+.panel-tab{display:none}
+.panel-tab.on{display:block}
+
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh);padding:12px;margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:.9rem;font-weight:800;color:var(--pd);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card h3 .mini{font-size:.7rem;font-weight:700;color:var(--mu)}
+.muted{color:var(--mu);font-size:.76rem}
+
+.chip-row{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.chip{border:1.5px solid #bfe0f6;background:#fff;color:var(--pd);border-radius:999px;padding:7px 14px;font-family:inherit;font-size:.8rem;font-weight:800;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--p);border-color:var(--p);color:#fff}
+
+.btn{font-family:inherit;font-size:.85rem;font-weight:800;border-radius:12px;padding:10px 16px;border:1.5px solid transparent;cursor:pointer}
+.btn.primary{background:linear-gradient(180deg,#0aa2ea,var(--p));color:#fff}
+.btn.ghost{background:#fff;border-color:#bfe0f6;color:var(--pd)}
+.btn.small{padding:7px 12px;font-size:.78rem}
+.btn.block{display:block;width:100%}
+
+/* الجدول */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.tt{border-collapse:separate;border-spacing:3px;width:100%;font-size:.68rem;min-width:430px}
+table.tt th{background:#eaf6ff;color:var(--pd);border-radius:8px;padding:5px 3px;font-size:.66rem;font-weight:800;text-align:center;line-height:1.25}
+table.tt th span{display:block;font-size:.6rem;font-weight:700;color:var(--mu)}
+table.tt td{background:#fff;border:1px solid #d7ecfa;border-radius:8px;text-align:center;padding:6px 3px;line-height:1.25;height:42px}
+table.tt td.brk{background:#fff7e6;border-color:#f7dfb4;color:#a4620a;font-weight:800}
+table.tt td.has b{display:block;font-size:.78rem;color:var(--tx)}
+table.tt td.has span{display:block;font-size:.6rem;color:var(--mu)}
+table.tt tr.today td{background:#f0f9ff}
+table.tt tr.today th{background:#d9efff}
+table.tt td.now{outline:2px solid var(--ac);outline-offset:-2px}
+
+/* الحضور */
+.att-sum{display:flex;gap:6px;margin-bottom:10px}
+.att-sum div{flex:1;background:#fff;border:1px solid var(--bd);border-radius:12px;text-align:center;padding:7px 4px}
+.att-sum b{display:block;font-size:1rem}
+.att-sum span{font-size:.66rem;color:var(--mu);font-weight:700}
+.att-sum .ok b{color:var(--ok)} .att-sum .late b{color:var(--wn)} .att-sum .no b{color:var(--no)}
+.att-row{display:flex;align-items:center;gap:6px;padding:7px 2px;border-bottom:1px dashed #e6f0f8}
+.att-row:last-child{border-bottom:0}
+.att-row .nm{flex:1;font-size:.86rem;font-weight:700}
+.att-row .seg{display:flex;gap:4px}
+.att-row .seg button{font-family:inherit;font-size:.7rem;font-weight:800;border-radius:9px;padding:6px 8px;border:1.5px solid #d7e6f2;background:#fff;color:var(--mu);cursor:pointer;min-width:52px}
+.att-row .seg button[aria-pressed="true"][data-s="present"]{background:#dcfce7;border-color:#34d399;color:#065f46}
+.att-row .seg button[aria-pressed="true"][data-s="late"]{background:#fef3c7;border-color:#f59e0b;color:#92400e}
+.att-row .seg button[aria-pressed="true"][data-s="absent"]{background:#fee2e2;border-color:#ef4444;color:#991b1b}
+
+/* الدرجات */
+.gr-row{display:flex;align-items:center;gap:8px;padding:7px 2px;border-bottom:1px dashed #e6f0f8}
+.gr-row:last-child{border-bottom:0}
+.gr-row .nm{flex:1;font-size:.86rem;font-weight:700}
+.gr-row input{width:62px;font-family:inherit;font-size:.88rem;font-weight:800;text-align:center;border:1.5px solid #d7e6f2;border-radius:10px;padding:7px 4px;color:var(--tx);background:#fff}
+.gr-row input:focus{outline:2px solid #7dd3fc;border-color:#7dd3fc}
+.gr-row .tot{width:52px;text-align:center;font-size:.8rem;font-weight:800;color:var(--pd)}
+.gr-row .pc{width:46px;text-align:center;font-size:.72rem;font-weight:800}
+.gr-row .pc.hi{color:var(--ok)} .gr-row .pc.mid{color:var(--wn)} .gr-row .pc.lo{color:var(--no)}
+.gr-head{display:flex;gap:8px;padding:0 2px 6px;font-size:.66rem;color:var(--mu);font-weight:800}
+.gr-head .nm{flex:1} .gr-head .m{width:62px;text-align:center} .gr-head .t{width:52px;text-align:center} .gr-head .p{width:46px;text-align:center}
+.avg{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;background:#eaf6ff;border-radius:12px;padding:8px 12px;font-size:.8rem;font-weight:800;color:var(--pd)}
+
+/* التقارير */
+.rep-types{display:grid;gap:8px}
+.rep-types button{font-family:inherit;font-size:.9rem;font-weight:800;padding:13px 14px;border-radius:14px;border:1.5px solid #bfe0f6;background:#fff;color:var(--pd);cursor:pointer;text-align:center}
+.rep-types button[aria-pressed="true"]{background:linear-gradient(180deg,#0aa2ea,var(--p));border-color:var(--p);color:#fff}
+.rep-preview{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:14px;margin-top:10px}
+.rep-preview h4{margin:0 0 2px;font-size:.92rem;color:var(--tx)}
+.rep-preview .who{font-size:.72rem;color:var(--mu);margin-bottom:10px}
+.rep-table{width:100%;border-collapse:collapse;font-size:.74rem}
+.rep-table th,.rep-table td{border-bottom:1px solid #eaf1f7;padding:6px 4px;text-align:right}
+.rep-table th{background:#f4fbff;color:var(--pd);font-size:.7rem}
+.rep-table td.num{text-align:center;font-weight:800}
+.rep-foot{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.rep-empty{font-size:.8rem;color:var(--mu);text-align:center;padding:14px 6px}
+
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#0c4a6e;color:#fff;padding:10px 18px;border-radius:999px;font-size:.84rem;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .18s;z-index:60}
+.toast.on{opacity:1}
+
+@media print{
+  body *{visibility:hidden!important}
+  #printArea,#printArea *{visibility:visible!important}
+  #printArea{position:absolute;inset:0;margin:0;padding:0;border:0;box-shadow:none;background:#fff}
+  .rep-foot{display:none!important}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap nav">
+  <a class="brand" href="/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="40" height="40"><span>جاهز للتعليم</span></a>
+  <nav class="navlinks"><a href="/">الرئيسية</a><a href="/students.html">الطلاب</a><a href="/teachers.html">المعلمون</a><a href="/downloads.html">التحميل</a><a href="/library.html">المكتبة</a><a href="/about.html">من نحن</a></nav>
+  <div class="navright"><span class="preview-pill">صفحة تجريبية</span></div>
+</div></div>
+
+<main><div class="wrap">
+  <header class="hero">
+   <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">دفتر المعلم · تبويبات تعمل الآن</div>
+      <h1>جرّب <em>جاهز للدَّفتر</em></h1>
+      <ul class="lead-list">
+        <li>الجدول والحضور والدرجات والتقارير كما هي في التطبيق، بضغطة إصبع.</li>
+        <li>بيانات وهمية بالكامل: أسماء تجريبية، بلا تسجيل، وبلا حفظ.</li>
+        <li>ثم زرّان: تحميل التطبيق، وفتح الموقع.</li>
+      </ul>
+      <div class="doors">
+        <a class="door gold" href="#demo">ابدأ التجربة</a>
+        <a class="door ghost" href="/downloads.html">تحميل التطبيق</a>
+      </div>
+    </div>
+    <img class="hero-image" src="/assets/daftar-shots/timetable.svg" alt="شاشة الجدول في جاهز للدَّفتر" loading="lazy">
+   </div>
+  </header>
+
+  <section class="demo" id="demo">
+    <div class="demo-head">
+      <h2>الدفتر: أربعة تبويبات</h2>
+      <p>اضغط أي تبويب، وسّجل حضورًا، وأدخل درجة، واطبع تقريرًا.</p>
+    </div>
+
+    <div class="daftar" id="daftar">
+      <div class="d-head">
+        <span class="fake">بيانات تجريبية</span>
+        <h2>جاهز للدَّفتر</h2>
+        <div class="sub" id="dSub">معلم تجريبي · الرياضيات · الاثنين ٢٨ ديسمبر ٢٠٢٦</div>
+      </div>
+
+      <div class="d-tabs" role="tablist">
+        <button role="tab" id="tab-tt" aria-controls="p-tt" aria-selected="true" data-tab="tt">الجدول</button>
+        <button role="tab" id="tab-att" aria-controls="p-att" aria-selected="false" data-tab="att">الحضور</button>
+        <button role="tab" id="tab-gr" aria-controls="p-gr" aria-selected="false" data-tab="gr">الدرجات</button>
+        <button role="tab" id="tab-rep" aria-controls="p-rep" aria-selected="false" data-tab="rep">التقارير</button>
+      </div>
+
+      <div class="d-body">
+        <!-- ============ الجدول ============ -->
+        <section class="panel-tab on" id="p-tt" role="tabpanel" aria-labelledby="tab-tt">
+          <div class="card" id="nowCard">
+            <h3>الحصة الحالية <span class="mini" id="nowWhen"></span></h3>
+            <div id="nowBody" class="muted">—</div>
+          </div>
+          <div class="card">
+            <h3>الجدول الأسبوعي <span class="mini">الصف · المادة</span></h3>
+            <div class="tbl-wrap"><table class="tt" id="ttTable"></table></div>
+          </div>
+        </section>
+
+        <!-- ============ الحضور ============ -->
+        <section class="panel-tab" id="p-att" role="tabpanel" aria-labelledby="tab-att">
+          <div class="chip-row" id="attClasses"></div>
+          <div class="att-sum">
+            <div class="ok"><b id="cPresent">0</b><span>حاضر</span></div>
+            <div class="late"><b id="cLate">0</b><span>متأخر</span></div>
+            <div class="no"><b id="cAbsent">0</b><span>غائب</span></div>
+          </div>
+          <div class="card" id="attBody"></div>
+          <button class="btn primary block" id="saveAtt" type="button">حفظ الحضور</button>
+        </section>
+
+        <!-- ============ الدرجات ============ -->
+        <section class="panel-tab" id="p-gr" role="tabpanel" aria-labelledby="tab-gr">
+          <div class="chip-row" id="grClasses"></div>
+          <div class="chip-row" id="grAssess"></div>
+          <div class="card">
+            <div class="gr-head"><span class="nm">الطالب</span><span class="m" id="grMax">من 10</span><span class="t">المجموع</span><span class="p">النسبة</span></div>
+            <div id="grBody"></div>
+            <div class="avg"><span>متوسط الصف</span><span id="grAvg">—</span></div>
+          </div>
+          <button class="btn primary block" id="saveGr" type="button">حفظ الدرجات</button>
+        </section>
+
+        <!-- ============ التقارير ============ -->
+        <section class="panel-tab" id="p-rep" role="tabpanel" aria-labelledby="tab-rep">
+          <div class="card">
+            <h3>نوع التقرير <span class="mini">الخطوة 1 من 2</span></h3>
+            <div class="rep-types" id="repTypes">
+              <button type="button" data-rep="absent" aria-pressed="true">تقرير الغياب</button>
+              <button type="button" data-rep="marks" aria-pressed="false">تقرير الدرجات</button>
+              <button type="button" data-rep="behaviour" aria-pressed="false">تقرير السلوك</button>
+              <button type="button" data-rep="all" aria-pressed="false">كل التقارير</button>
+            </div>
+          </div>
+          <div class="rep-preview" id="printArea">
+            <h4 id="repTitle">تقرير الغياب</h4>
+            <div class="who" id="repWho">سابع أ · معلم تجريبي · الفصل الأول</div>
+            <div id="repBody"></div>
+            <div class="rep-foot">
+              <button class="btn ghost small" type="button" id="repPrint">طباعة / PDF</button>
+              <button class="btn ghost small" type="button" id="repOther">تقرير آخر</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <p class="meta-line">لا يُحفظ أي شيء: كل ما تغيّره هنا يبقى في هذه الصفحة حتى تُغلقها.</p>
+  </section>
+
+  <section class="cta-row">
+    <a class="btn primary" href="/downloads.html">حمّل التطبيق</a>
+    <a class="btn secondary" href="https://notebook.rouhous.com/">الموقع</a>
+  </section>
+  <p class="meta-line">الإصدار الحالي للتطبيق على أندرويد · تحميل مباشر من صفحة التنزيلات</p>
+
+  <section class="panel">
+    <h2>عن هذه المعاينة</h2>
+    <ul>
+      <li>التبويبات الأربعة وشكلها مأخوذة من شاشات التطبيق نفسها: الجدول والحصة الحالية، تسجيل الحضور (حاضر/متأخر/غائب مع عدّاد في الأعلى)، رصد الدرجات (صفوف ثم تقييم ثم طلاب)، والتقارير (نوع التقرير ثم المعاينة).</li>
+      <li>الأسماء والصفوف والدرجات كلها من البيانات التجريبية داخل التطبيق (سابع أ، ثامن ب، وطلاب بأسماء وهمية) — لا اسم طالب حقيقي ولا شعار مدرسة.</li>
+      <li>الطباعة تستخدم معاينة التقرير نفسها؛ وفي التطبيق تُصدَّر إلى PDF أو Excel.</li>
+    </ul>
+  </section>
+</div></main>
+
+<div class="toast" id="toast"></div>
+
+<footer class="footer"><div class="wrap"><div class="row">
+  <div><b>جاهز للتعليم</b><p class="small">صفحة تجريبية غير مرتبطة بقوائم الموقع — جميع الحقوق محفوظة.</p></div>
+  <nav><a href="/">الرئيسية</a><a href="/downloads.html">التحميل</a><a href="https://notebook.rouhous.com/">جاهز للدَّفتر</a></nav>
+</div></div></footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- بيانات وهمية (من بيانات التطبيق التجريبية) ---------- */
+  var CLASSES = [
+    { id: "c1", name: "سابع أ", subject: "الرياضيات", students: ["أحمد محمد","سارة علي","خالد يوسف","نورة سعد","فهد عبدالله","ريم خالد"] },
+    { id: "c2", name: "ثامن ب", subject: "العلوم",   students: ["يوسف أحمد","مريم فهد","سلمان تركي","ليان سعيد","عمر خميس"] }
+  ];
+  var DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس"];
+  var TODAY = 1; /* الاثنين — يوم العرض */
+  var PERIODS = [
+    { n: "1", t: "07:25" }, { n: "2", t: "08:10" }, { n: "3", t: "08:55" }, { n: "4", t: "09:40" },
+    { n: "فسحة", t: "10:20", brk: true },
+    { n: "5", t: "10:40" }, { n: "6", t: "11:20" }, { n: "7", t: "12:00" }
+  ];
+  /* الجدول: [يوم][عمود] = [صف, مادة] أو null */
+  var GRID = [
+    [["سابع أ","الرياضيات"],["ثامن ب","العلوم"],null,["سابع أ","الرياضيات"],null,["ثامن ب","العلوم"],null],
+    [null,["سابع أ","الرياضيات"],["ثامن ب","العلوم"],null,["سابع أ","الرياضيات"],null,["ثامن ب","العلوم"]],
+    [["ثامن ب","العلوم"],null,["سابع أ","الرياضيات"],["ثامن ب","العلوم"],null,["سابع أ","الرياضيات"],null],
+    [null,["ثامن ب","العلوم"],null,["سابع أ","الرياضيات"],null,["ثامن ب","العلوم"],["سابع أ","الرياضيات"]],
+    [["سابع أ","الرياضيات"],["ثامن ب","العلوم"],null,null,["سابع أ","الرياضيات"],["ثامن ب","العلوم"],null]
+  ];
+  var ASSESS = [
+    { id: "a1", name: "اختبار قصير 1", max: 10, type: "اختبار" },
+    { id: "a2", name: "الواجب 1", max: 5, type: "واجب" },
+    { id: "a3", name: "المشاركة", max: 5, type: "مشاركة" }
+  ];
+  /* درجات وهمية ثابتة (لا عشوائية، حتى يراها الجميع كما هي) */
+  var MARKS = {
+    "c1": { "أحمد محمد": [8,4,5], "سارة علي": [10,5,5], "خالد يوسف": [6,3,4], "نورة سعد": [9,5,4], "فهد عبدالله": [7,4,3], "ريم خالد": [10,4,5] },
+    "c2": { "يوسف أحمد": [9,5,4], "مريم فهد": [10,5,5], "سلمان تركي": [7,3,4], "ليان سعيد": [8,4,5], "عمر خميس": [5,3,3] }
+  };
+  var BEHAV = {
+    "أحمد محمد": ["مشاركة جيدة في الحصة (×3)", "مخالفة: حديث جانبي (×1)"],
+    "سارة علي": ["مساعدة زميلاتها (×2)"],
+    "خالد يوسف": ["مخالفة: عدم إحضار الدفتر (×2)"],
+    "نورة سعد": ["مشاركة جيدة (×2)"],
+    "فهد عبدالله": ["تأخر متكرر (×2)"],
+    "ريم خالد": ["مشاركة جيدة (×4)"],
+    "يوسف أحمد": ["مشاركة جيدة (×2)"],
+    "مريم فهد": ["مشاركة جيدة (×3)"],
+    "سلمان تركي": ["مخالفة: حديث جانبي (×1)"],
+    "ليان سعيد": ["مشاركة جيدة (×1)"],
+    "عمر خميس": ["مخالفة: عدم إحضار الدفتر (×1)"]
+  };
+
+  /* حالة الصفحة (في الذاكرة فقط) */
+  var att = {};      /* att[classId][name] = present|late|absent */
+  var marks = {};    /* marks[classId][name] = [..] */
+  var attClass = "c1", grClass = "c1", grAssess = "a1", repType = "absent";
+
+  CLASSES.forEach(function(c){
+    att[c.id] = {}; marks[c.id] = {};
+    c.students.forEach(function(n){
+      att[c.id][n] = "present";
+      marks[c.id][n] = (MARKS[c.id][n] || [0,0,0]).slice();
+    });
+  });
+
+  function $(s){ return document.querySelector(s); }
+  function toast(msg){
+    var el = $("#toast");
+    el.textContent = msg; el.classList.add("on");
+    clearTimeout(el._t); el._t = setTimeout(function(){ el.classList.remove("on"); }, 1800);
+  }
+  function classById(id){ return CLASSES.filter(function(c){ return c.id === id; })[0]; }
+
+  /* ---------- التبويبات ---------- */
+  var tabs = document.querySelectorAll(".d-tabs button");
+  Array.prototype.forEach.call(tabs, function(b){
+    b.addEventListener("click", function(){
+      Array.prototype.forEach.call(tabs, function(x){ x.setAttribute("aria-selected", x === b ? "true" : "false"); });
+      document.querySelectorAll(".panel-tab").forEach(function(p){ p.classList.remove("on"); });
+      $("#p-" + b.getAttribute("data-tab")).classList.add("on");
+      if (b.getAttribute("data-tab") === "rep") renderReport();
+    });
+  });
+
+  /* ---------- الجدول ---------- */
+  function renderTimetable(){
+    var head = "<tr><th>اليوم</th>" + PERIODS.map(function(p){
+      return "<th>" + p.n + "<span>" + p.t + "</span></th>";
+    }).join("") + "</tr>";
+    var rows = DAYS.map(function(d, di){
+      var cells = PERIODS.map(function(p, pi){
+        if (p.brk) return '<td class="brk">فسحة</td>';
+        var cell = GRID[di][pi];
+        if (!cell) return "<td></td>";
+        return '<td class="has"><b>' + cell[0] + '</b><span>' + cell[1] + '</span></td>';
+      }).join("");
+      return '<tr class="' + (di === TODAY ? "today" : "") + '"><th>' + d + "</th>" + cells + "</tr>";
+    }).join("");
+    $("#ttTable").innerHTML = "<thead>" + head + "</thead><tbody>" + rows + "</tbody>";
+
+    /* الحصة الحالية حسب ساعة الزائر */
+    var now = new Date();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var idx = -1;
+    PERIODS.forEach(function(p, i){
+      if (p.brk) return;
+      var parts = p.t.split(":");
+      var start = (+parts[0]) * 60 + (+parts[1]);
+      if (mins >= start && mins < start + 40) idx = i;
+    });
+    var dayIdx = now.getDay() === 6 ? 0 : now.getDay(); /* الأحد=0 … الخميس=4 */
+    var todayRow = (dayIdx >= 0 && dayIdx <= 4) ? dayIdx : TODAY;
+    $("#nowWhen").textContent = DAYS[todayRow] + " · " + now.getHours() + ":" + (now.getMinutes() < 10 ? "0" : "") + now.getMinutes();
+    if (idx > -1) {
+      var cell = GRID[todayRow][idx];
+      $("#nowBody").innerHTML = cell
+        ? '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">' +
+            '<div><b style="font-size:1rem;color:var(--tx)">' + cell[0] + ' · ' + cell[1] + '</b>' +
+            '<div class="muted">الحصة ' + PERIODS[idx].n + ' · ' + PERIODS[idx].t + ' — 40 دقيقة</div></div>' +
+            '<span class="chip" aria-pressed="true" style="pointer-events:none">الآن</span></div>'
+        : '<span class="muted">لا توجد حصة في هذا الوقت.</span>';
+      var td = document.querySelectorAll("#ttTable tbody tr")[todayRow].children[idx + 1];
+      if (td) td.classList.add("now");
+    } else {
+      $("#nowBody").innerHTML = '<span class="muted">لا توجد حصة الآن — الحصة القادمة تظهر في الجدول أدناه.</span>';
+    }
+  }
+
+  /* ---------- الحضور ---------- */
+  function renderAttClasses(){
+    $("#attClasses").innerHTML = CLASSES.map(function(c){
+      return '<button class="chip" type="button" data-c="' + c.id + '" aria-pressed="' + (c.id === attClass) + '">' + c.name + ' · ' + c.subject + '</button>';
+    }).join("");
+    document.querySelectorAll("#attClasses .chip").forEach(function(b){
+      b.addEventListener("click", function(){ attClass = b.getAttribute("data-c"); renderAttClasses(); renderAtt(); });
+    });
+  }
+  function renderAtt(){
+    var c = classById(attClass);
+    $("#attBody").innerHTML = c.students.map(function(n){
+      var s = att[c.id][n];
+      return '<div class="att-row"><span class="nm">' + n + '</span><span class="seg">' +
+        '<button type="button" data-n="' + n + '" data-s="present" aria-pressed="' + (s === "present") + '">حاضر</button>' +
+        '<button type="button" data-n="' + n + '" data-s="late" aria-pressed="' + (s === "late") + '">متأخر</button>' +
+        '<button type="button" data-n="' + n + '" data-s="absent" aria-pressed="' + (s === "absent") + '">غائب</button>' +
+        '</span></div>';
+    }).join("");
+    document.querySelectorAll("#attBody button").forEach(function(b){
+      b.addEventListener("click", function(){
+        att[c.id][b.getAttribute("data-n")] = b.getAttribute("data-s");
+        renderAtt();
+      });
+    });
+    var vals = c.students.map(function(n){ return att[c.id][n]; });
+    $("#cPresent").textContent = vals.filter(function(v){ return v === "present"; }).length;
+    $("#cLate").textContent = vals.filter(function(v){ return v === "late"; }).length;
+    $("#cAbsent").textContent = vals.filter(function(v){ return v === "absent"; }).length;
+  }
+  $("#saveAtt").addEventListener("click", function(){
+    var c = classById(attClass);
+    var vals = c.students.map(function(n){ return att[c.id][n]; });
+    var p = vals.filter(function(v){ return v === "present"; }).length;
+    var l = vals.filter(function(v){ return v === "late"; }).length;
+    var a = vals.filter(function(v){ return v === "absent"; }).length;
+    toast("حُفظ الحضور — " + c.name + ": " + p + " حاضر · " + l + " متأخر · " + a + " غائب");
+  });
+
+  /* ---------- الدرجات ---------- */
+  function renderGrChips(){
+    $("#grClasses").innerHTML = CLASSES.map(function(c){
+      return '<button class="chip" type="button" data-c="' + c.id + '" aria-pressed="' + (c.id === grClass) + '">' + c.name + '</button>';
+    }).join("");
+    document.querySelectorAll("#grClasses .chip").forEach(function(b){
+      b.addEventListener("click", function(){ grClass = b.getAttribute("data-c"); renderGrChips(); renderGrades(); });
+    });
+    $("#grAssess").innerHTML = ASSESS.map(function(a){
+      return '<button class="chip" type="button" data-a="' + a.id + '" aria-pressed="' + (a.id === grAssess) + '">' + a.name + ' · من ' + a.max + '</button>';
+    }).join("");
+    document.querySelectorAll("#grAssess .chip").forEach(function(b){
+      b.addEventListener("click", function(){ grAssess = b.getAttribute("data-a"); renderGrChips(); renderGrades(); });
+    });
+  }
+  function assessById(id){ return ASSESS.filter(function(a){ return a.id === id; })[0]; }
+  function renderGrades(){
+    var c = classById(grClass);
+    var a = assessById(grAssess);
+    var ai = ASSESS.indexOf(a);
+    var totalMax = ASSESS.reduce(function(s, x){ return s + x.max; }, 0);
+    $("#grMax").textContent = "من " + a.max;
+    $("#grBody").innerHTML = c.students.map(function(n, si){
+      var row = marks[c.id][n];
+      var tot = row.reduce(function(s, v){ return s + (+v || 0); }, 0);
+      var pct = Math.round(tot / totalMax * 100);
+      var cls = pct >= 80 ? "hi" : (pct >= 50 ? "mid" : "lo");
+      return '<div class="gr-row"><span class="nm">' + n + '</span>' +
+        '<input type="number" min="0" max="' + a.max + '" value="' + row[ai] + '" data-n="' + n + '" aria-label="درجة ' + n + '">' +
+        '<span class="tot">' + tot + "/" + totalMax + '</span>' +
+        '<span class="pc ' + cls + '">' + pct + '%</span></div>';
+    }).join("");
+    document.querySelectorAll("#grBody input").forEach(function(inp){
+      inp.addEventListener("input", function(){
+        var n = inp.getAttribute("data-n");
+        var v = Math.max(0, Math.min(a.max, parseInt(inp.value || "0", 10) || 0));
+        marks[c.id][n][ai] = v;
+        renderGrades();
+      });
+    });
+    var totals = c.students.map(function(n){ return marks[c.id][n].reduce(function(s, v){ return s + (+v || 0); }, 0); });
+    var avg = totals.reduce(function(s, v){ return s + v; }, 0) / totals.length;
+    $("#grAvg").textContent = avg.toFixed(1) + " / " + totalMax + "  (" + Math.round(avg / totalMax * 100) + "%)";
+  }
+  $("#saveGr").addEventListener("click", function(){
+    toast("حُفظت درجات " + classById(grClass).name + " — " + assessById(grAssess).name);
+  });
+
+  /* ---------- التقارير ---------- */
+  var repTitle = { absent: "تقرير الغياب", marks: "تقرير الدرجات", behaviour: "تقرير السلوك", all: "كل التقارير" };
+  document.querySelectorAll("#repTypes button").forEach(function(b){
+    b.addEventListener("click", function(){
+      repType = b.getAttribute("data-rep");
+      document.querySelectorAll("#repTypes button").forEach(function(x){
+        x.setAttribute("aria-pressed", x === b ? "true" : "false");
+      });
+      renderReport();
+    });
+  });
+  function absentTable(){
+    var rows = CLASSES.map(function(c){
+      var a = c.students.filter(function(n){ return att[c.id][n] === "absent"; }).length;
+      var l = c.students.filter(function(n){ return att[c.id][n] === "late"; }).length;
+      return "<tr><td>" + c.name + "</td><td class='num'>" + c.students.length + "</td><td class='num'>" + a + "</td><td class='num'>" + l + "</td></tr>";
+    }).join("");
+    return "<table class='rep-table'><thead><tr><th>الصف</th><th>الطلاب</th><th>غائب</th><th>متأخر</th></tr></thead><tbody>" + rows + "</tbody></table>";
+  }
+  function marksTable(){
+    var c = classById(grClass);
+    var totalMax = ASSESS.reduce(function(s, x){ return s + x.max; }, 0);
+    var rows = c.students.map(function(n){
+      var row = marks[c.id][n];
+      var tot = row.reduce(function(s, v){ return s + (+v || 0); }, 0);
+      return "<tr><td>" + n + "</td>" + row.map(function(v){ return "<td class='num'>" + v + "</td>"; }).join("") +
+        "<td class='num'><b>" + tot + "</b></td></tr>";
+    }).join("");
+    var head = ASSESS.map(function(a){ return "<th>" + a.name + "<br><span style='font-weight:400'>من " + a.max + "</span></th>"; }).join("");
+    return "<table class='rep-table'><thead><tr><th>الطالب</th>" + head + "<th>المجموع<br><span style='font-weight:400'>من " + totalMax + "</span></th></tr></thead><tbody>" + rows + "</tbody></table>";
+  }
+  function behaviourTable(){
+    var rows = [];
+    CLASSES.forEach(function(c){
+      c.students.forEach(function(n){
+        (BEHAV[n] || []).forEach(function(b){
+          rows.push("<tr><td>" + n + "</td><td>" + c.name + "</td><td>" + b + "</td></tr>");
+        });
+      });
+    });
+    return "<table class='rep-table'><thead><tr><th>الطالب</th><th>الصف</th><th>الملاحظة</th></tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+  }
+  function renderReport(){
+    $("#repTitle").textContent = repTitle[repType];
+    $("#repWho").textContent = "معلم تجريبي · الفصل الأول · " + DAYS[TODAY] + " ٢٨ ديسمبر ٢٠٢٦";
+    if (repType === "absent") $("#repBody").innerHTML = absentTable();
+    else if (repType === "marks") $("#repBody").innerHTML = marksTable();
+    else if (repType === "behaviour") $("#repBody").innerHTML = behaviourTable();
+    else $("#repBody").innerHTML =
+      "<h4 style='margin:6px 0 4px;font-size:.82rem;color:#0369a1'>الغياب</h4>" + absentTable() +
+      "<h4 style='margin:14px 0 4px;font-size:.82rem;color:#0369a1'>الدرجات</h4>" + marksTable() +
+      "<h4 style='margin:14px 0 4px;font-size:.82rem;color:#0369a1'>السلوك</h4>" + behaviourTable();
+  }
+  $("#repPrint").addEventListener("click", function(){
+    toast("تُفتح نافذة الطباعة — في التطبيق يُحفظ PDF أيضًا");
+    setTimeout(function(){ window.print(); }, 400);
+  });
+  $("#repOther").addEventListener("click", function(){
+    $("#repTypes").scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  renderTimetable();
+  renderAttClasses(); renderAtt();
+  renderGrChips(); renderGrades();
+  renderReport();
+})();
+</script>
+</body>
+</html>
