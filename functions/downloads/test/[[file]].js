@@ -2,8 +2,6 @@
 // under dl/ (served by GitHub Pages) and this route sends the browser to the copy.
 // Not an open proxy: only the exact file names listed here are served.
 const MIRROR = {
-  'SchoolNotebook-0.10.80-vc186-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.80-vc186-test.apk',
-  'JahezLildaftar-1.1.62-vc171-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.62-vc171-test.apk',
   'JahezLildaftar-1.1.62-vc169-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.62-vc169-test.apk',
   'SchoolNotebook-0.10.81-vc185-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.81-vc185-test.apk',
   'JahezLildaftar-1.1.63-vc170-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc170-test.apk',
@@ -13,8 +11,11 @@ const MIRROR = {
   'JahezLildaftar-1.1.65-vc172-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.65-vc172-test.apk',
   'SchoolNotebook-0.10.86-vc190-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.86-vc190-test.apk',
   'JahezLildaftar-1.1.65-vc172-wa-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.65-vc172-wa-test.apk',
-  'SchoolNotebook-0.10.86-vc190-wa-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.86-vc190-wa-test.apk'
+  'SchoolNotebook-0.10.86-vc190-wa-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.86-vc190-wa-test.apk',
+  'JahezLildaftar-1.1.62-vc173-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.62-vc173-test.apk',
+  'SchoolNotebook-0.10.80-vc187-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.80-vc187-test.apk'
 };
+
 
 export async function onRequest(context) {
   const url = new URL(context.request.url);
