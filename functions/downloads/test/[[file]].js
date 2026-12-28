@@ -19,6 +19,9 @@ const MIRROR = {
   'SchoolNotebook-0.10.80-vc195-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-0.10.80-vc195-test.apk'
   'JahezLildaftar-t2-vc1-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-t2-vc1-test.apk',
   'SchoolNotebook-t3-vc1-test.apk': 'https://rouhous.github.io/dl/test/SchoolNotebook-t3-vc1-test.apk',
+  'JahezLildaftar-1.1.63-vc196-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc196-test.apk',
+  'JahezLildaftar-1.1.63-vc197-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc197-test.apk',
+  'JahezLildaftar-1.1.63-vc198-test.apk': 'https://rouhous.github.io/dl/test/JahezLildaftar-1.1.63-vc198-test.apk',
 };
 
 
