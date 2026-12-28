@@ -118,7 +118,7 @@
   function openUrl(it) {
     if (it.ix) return it.ix;
     /* العارض داخل الموقع، وله بديل مباشر من درايف إن رفض البروكسي الملف */
-    return '/viewer?id=' + encodeURIComponent(it.f) + (it.ti ? '&t=' + encodeURIComponent(it.ti) : '');
+    return '/portal/open.html?id=' + encodeURIComponent(it.f) + (it.ti ? '&t=' + encodeURIComponent(it.ti) : '');
   }
   function dlUrl(it) {
     if (it.u) return it.u;
