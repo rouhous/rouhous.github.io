@@ -397,10 +397,12 @@
     if (list.some(e => e.stream)) list = list.filter(e => e.stream === 'دبلوم التعليم العام');
     if (!list.length) return null;
 
+    /* لا بطاقة لمادة انتهى اختبارها: إن لم يبقَ اختبار قادم لهذا الصف تُحذف بطاقته */
     const upcoming = list.filter(e => startsAt(e) > now);
-    const pool = upcoming.length ? upcoming : list;
+    if (!upcoming.length) return null;
+    const pool = upcoming;
     const dates = pool.map(e => e.date).sort();
-    const date = upcoming.length ? dates[0] : dates[dates.length - 1];
+    const date = dates[0];
     let sameDay = pool.filter(e => e.date === date);
 
     /* مسار الرياضيات: الأساسية قبل المتقدمة */

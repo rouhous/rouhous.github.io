@@ -86,6 +86,9 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
   /* المعرّف وحده: البروكسي ما بقاش يقبل روابط حرّة (?src) — الكتالوج هو القائمة المسموحة. */
   var fileUrl='https://rouhous.com/api/pdf?v=2&id='+encodeURIComponent(id);
   var directUrl='https://rouhous.com/api/pdf?v=2&dl=1&id='+encodeURIComponent(id);
+  /* بديل مباشر من درايف: يعمل لأي ملف مشارك «أي شخص لديه الرابط»، ويُستخدم إذا
+     لم يقبل البروكسي المعرّف (ملفات المكتبة الجديدة ليست في كتالوج data/library.json). */
+  var driveUrl='https://drive.usercontent.google.com/download?id='+encodeURIComponent(id)+'&export=download';
   var cv=document.getElementById('cv'), ctx=cv.getContext('2d');
   var msg=document.getElementById('msg'), mtxt=document.getElementById('mtxt'), ring=document.getElementById('ring');
   var prog=document.getElementById('prog'), pbar=document.getElementById('pbar');
@@ -160,6 +163,7 @@ canvas{display:block;max-width:100%;height:auto;background:#fff;border-radius:6p
 
   function fetchBytes(url,withProgress){
     return fetch(url).then(function(r){
+      if(!r.ok && url===fileUrl){ return fetchBytes(driveUrl,withProgress); }
       if(!r.ok) throw new Error('http '+r.status);
       var len=parseInt(r.headers.get('content-length')||'0',10);
       if(!withProgress||!r.body||!len) return r.arrayBuffer().then(function(b){return new Uint8Array(b);});
