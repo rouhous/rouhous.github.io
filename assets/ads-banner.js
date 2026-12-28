@@ -1,13 +1,23 @@
-/* Fixed bottom ad banner for rouhous.com.
-   Mirrors the app-style banner: a 320x50 strip on phones, a 728x90 strip centred on desktop,
-   pinned to the bottom of the viewport, never over the page's own bottom bar, with the page
-   given matching space at the end so nothing is hidden behind it.
-   The banner only shows itself when AdSense actually fills the slot. */
+/* AdSense on rouhous.com — one fixed bottom banner plus one in-content unit.
+   - Banner: a 320x50 strip on phones, a 728x90 strip centred on desktop, pinned to the
+     bottom of the viewport, never over the page's own bottom bar, with the page given
+     matching space at the end so nothing is hidden behind it.
+   - In-content: one responsive unit after the page's first block (hero / page head / intro).
+   Both only reveal themselves when AdSense actually fills the slot.
+   Never loaded on exam papers, interactive tests, study screens, app shells or previews:
+   those paths return early below. */
 (function () {
   if (window.__adbInit) return;
   window.__adbInit = 1;
 
   var CLIENT = 'ca-pub-4398872382599598';
+  var SLOT = '5508193417';
+
+  /* Pages where an ad must never appear. Keep this list tight and explicit. */
+  var OFF = /^\/(hero-preview|viewer|viewer-demo|counter|My-Exams|Easy-English|English-Foundation|Teacher-notebook|School-Teacher-Notebook-App)(\/|$)|^\/(sample-app-|homepage-sample)/;
+  if (OFF.test(location.pathname)) return;
+  if (document.body && document.body.hasAttribute('data-no-ads')) return;
+
   var css =
     '#adb{position:fixed;left:0;right:0;bottom:var(--adb-off,0px);z-index:35;display:flex;justify-content:center;align-items:center;' +
     'background:transparent;border-top:1px solid transparent;box-shadow:none;pointer-events:none;min-height:50px}' +
@@ -16,33 +26,50 @@
     '#adb ins.adsbygoogle{display:block!important;width:320px!important;height:50px!important}' +
     '@media (min-width:900px){#adb{min-height:90px}' +
     '#adb .adb-slot{width:728px!important;height:90px!important}' +
-    '#adb ins.adsbygoogle{width:728px!important;height:90px!important}}';
+    '#adb ins.adsbygoogle{width:728px!important;height:90px!important}}' +
+    '.ad-inline{max-width:860px;margin:26px auto 6px;padding:0 16px;text-align:center}' +
+    '.ad-inline ins.adsbygoogle{display:block;width:100%}' +
+    '.ad-inline .ad-inline-lbl{display:none;font-size:11px;letter-spacing:.08em;color:#8a8f98;margin-bottom:6px}' +
+    '.ad-inline.live .ad-inline-lbl{display:block}';
 
-  function start() {
-    var st = document.createElement('style');
-    st.id = 'adb-css';
-    st.appendChild(document.createTextNode(css));
-    document.head.appendChild(st);
+  function el(tag, attrs) {
+    var n = document.createElement(tag);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    return n;
+  }
 
-    var bar = document.createElement('div');
-    bar.id = 'adb';
-    bar.setAttribute('aria-label', 'إعلان');
-    var slot = document.createElement('div');
-    slot.className = 'adb-slot';
-    var ins = document.createElement('ins');
-    ins.className = 'adsbygoogle';
+  function newSlot() {
+    var ins = el('ins', { 'class': 'adsbygoogle' });
     ins.style.display = 'block';
     ins.setAttribute('data-ad-client', CLIENT);
+    ins.setAttribute('data-ad-slot', SLOT);
     ins.setAttribute('data-ad-format', 'auto');
+    return ins;
+  }
+
+  function watch(ins, onFilled, onGiveUp) {
+    var tries = 0;
+    var timer = setInterval(function () {
+      tries++;
+      if (ins.getAttribute('data-ad-status') === 'filled') {
+        clearInterval(timer);
+        onFilled();
+      } else if (tries >= 8) {
+        clearInterval(timer);
+        onGiveUp();
+      }
+    }, 500);
+  }
+
+  function banner() {
+    var bar = el('div', { id: 'adb', 'aria-label': 'إعلان' });
+    var slot = el('div', { 'class': 'adb-slot' });
+    var ins = newSlot();
     ins.setAttribute('data-full-width-responsive', 'false');
-    /* To start serving: add data-ad-slot="<ad unit id>" on the ins above
-       (AdSense > Ads > By ad unit > Display). */
     slot.appendChild(ins);
     bar.appendChild(slot);
 
-    var spacer = document.createElement('div');
-    spacer.id = 'adb-spacer';
-    spacer.setAttribute('aria-hidden', 'true');
+    var spacer = el('div', { id: 'adb-spacer', 'aria-hidden': 'true' });
     spacer.style.height = '0';
 
     document.body.appendChild(bar);
@@ -69,22 +96,44 @@
 
     try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
 
-    var tries = 0;
-    var timer = setInterval(function () {
-      tries++;
-      if (ins.getAttribute('data-ad-status') === 'filled') {
-        clearInterval(timer);
-        bar.className = 'adb-live';
-        place();
-        window.addEventListener('resize', place);
-        window.addEventListener('orientationchange', place);
-      } else if (tries >= 8) {
-        clearInterval(timer);
-        bar.style.display = 'none';
-        spacer.style.height = '0';
-        document.documentElement.style.setProperty('--adb-off', '0px');
-      }
-    }, 500);
+    watch(ins, function () {
+      bar.className = 'adb-live';
+      place();
+      window.addEventListener('resize', place);
+      window.addEventListener('orientationchange', place);
+    }, function () {
+      bar.style.display = 'none';
+      spacer.style.height = '0';
+      document.documentElement.style.setProperty('--adb-off', '0px');
+    });
+  }
+
+  function inline() {
+    var main = document.querySelector('main');
+    if (!main) return;
+    var anchor = main.querySelector(':scope > section, :scope > header, :scope > div > section');
+    var box = el('div', { 'class': 'ad-inline', 'aria-label': 'إعلان' });
+    var lbl = el('div', { 'class': 'ad-inline-lbl' });
+    lbl.innerHTML = '<span class="ar">إعلان</span><span class="en">Advertisement</span>';
+    var ins = newSlot();
+    ins.setAttribute('data-full-width-responsive', 'true');
+    box.appendChild(lbl);
+    box.appendChild(ins);
+
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
+    else main.insertBefore(box, main.firstChild);
+
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+
+    watch(ins, function () { box.className = 'ad-inline live'; }, function () {});
+  }
+
+  function start() {
+    var st = el('style', { id: 'adb-css' });
+    st.appendChild(document.createTextNode(css));
+    document.head.appendChild(st);
+    banner();
+    inline();
   }
 
   if (document.readyState === 'loading') {
