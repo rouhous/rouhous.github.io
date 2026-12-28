@@ -284,7 +284,7 @@ html[data-lang="en"] body{line-height:1.75}
 
 /* ---------- لمسات أخيرة: أيقونة الصف في المكتبة بلون الهوية (الأخضر للمدرسة وحدها) ---------- */
 .choice.grade .ico{background:linear-gradient(135deg,#12293C,#05121E);box-shadow:inset 0 0 0 1px rgba(217,181,113,.45)}
-.choice.grade .num{color:var(--navy-800)}
+.choice.grade .num{color:var(--gold-2)}
 .state .panel{background:var(--cream-2);border-color:rgba(217,181,113,.45);border-radius:18px}
 .state .panel b{color:var(--navy-800)}
 .state .panel .btn{background:linear-gradient(180deg,#EFD08C 0%,var(--gold) 55%,#C9A15D 100%);color:#23180A}
