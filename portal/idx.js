@@ -1,1 +1,1 @@
-window.PORTAL_IDX=(location.pathname.indexOf('student')>-1)?'../portal/portal-index-st-8.json':'../portal/portal-index-27.json';
+window.PORTAL_IDX=(location.pathname.indexOf('student')>-1)?'../portal/portal-index-st-9.json':'../portal/portal-index-28.json';
