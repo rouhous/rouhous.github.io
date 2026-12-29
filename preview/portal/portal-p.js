@@ -202,7 +202,7 @@
   /* ---------- صورة البطاقة = أول صفحة من الملف نفسه ----------
      درايف يصيّر أول صفحة مرة واحدة ويخزّنها، فلا نولّد ولا نخزّن شيئًا هنا.
      الصف ١٢ أولًا، ثم بقية الصفوف بتغيير THUMB_FROM وحده. */
-  var THUMB_FROM = 7;
+  var THUMB_FROM = 6;
   function hasThumb(it) { return it.g >= THUMB_FROM; }
   var THUMB_SZ = window.innerWidth < 700 ? 'w260' : 'w400';
   function thumbSrc(id, step) {
