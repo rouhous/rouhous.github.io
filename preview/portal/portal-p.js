@@ -640,8 +640,11 @@
     }
   }
 
+  /* مداخل بلا ملف قابل للفتح (يأتي معرّفها اسمًا لا معرّف درايف) تُستثنى من العرض */
+  var DEAD = {};
+
   function boot(data) {
-    items = (data.items || []).filter(validItem).map(function (it) {
+    items = (data.items || []).filter(validItem).filter(function (it) { return !DEAD[it.f]; }).map(function (it) {
       return { g: it.g, t: it.t, s: it.s, y: it.y, ti: it.ti, yr: it.yr, a: it.a, f: it.f,
                mb: it.mb, e: it.e, u: it.u, ix: it.ix };
     });
@@ -698,5 +701,11 @@
       .catch(function () { return loadData(i + 1); });
   }
 
-  loadData(0).then(boot).catch(showError);
+  fetch('/preview/portal/dead.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : { ids: [] }; })
+    .then(function (d) { (d.ids || []).forEach(function (id) { DEAD[id] = 1; }); })
+    .catch(function () { })
+    .then(function () { return loadData(0); })
+    .then(boot)
+    .catch(showError);
 })();
