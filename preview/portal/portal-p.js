@@ -153,9 +153,18 @@
     french: 'فرنسي', german: 'الماني', chinese: 'صيني'
   };
 
+  /* كلمات النوع كما يكتبها المعلم والطالب (مفرد وجمع) */
+  var TYPE_WORDS = {
+    books: 'كتاب كتب مقرر مناهج', guides: 'دليل ادلة معلم', assess: 'وثيقة وثائق تقويم',
+    exams: 'اختبار اختبارات امتحان امتحانات', activities: 'نشاط انشطة ورقة عمل اوراق',
+    interactive: 'تفاعلي تفاعلية تفاعل', shortq: 'سؤال اسئلة قصيرة',
+    plans: 'تحضير تحاضير خطة خطط درس', revisions: 'مراجعة مراجعات ملخص ملخصات',
+    unclassified: 'غير مصنف اخرى'
+  };
+
   function searchText(it) {
     if (it._s) return it._s;
-    it._s = norm([it.ti, subjLabel(it.s), SUBJ_WORDS[it.s] || '', typeLabel(it.y),
+    it._s = norm([it.ti, subjLabel(it.s), SUBJ_WORDS[it.s] || '', typeLabel(it.y), TYPE_WORDS[it.y] || '',
       'الصف ' + it.g, 'صف ' + it.g, GRADE_WORD[it.g] || '', termLabel(it.t),
       it.yr, it.a, extLabel(it.e)].join(' '));
     return it._s;
