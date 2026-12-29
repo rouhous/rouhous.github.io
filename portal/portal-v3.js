@@ -187,8 +187,35 @@
     return b;
   }
 
+  /* غلاف البطاقة: الصفحة الأولى من الملف نفسه، من درايف، مصغّرة ومحمّلة عند الحاجة */
+  function thumbUrl(it) {
+    return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(it.f) + '&sz=w200';
+  }
+  function coverOf(it) {
+    var wrap = h('div', 'fcover');
+    var ph = h('div', 'fph');
+    ph.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS.doc + '</svg>';
+    wrap.appendChild(ph);
+    if (it.f && it.e !== 'html') {
+      var img = document.createElement('img');
+      img.className = 'fcoverimg';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.alt = '';
+      img.referrerPolicy = 'no-referrer';
+      img.src = thumbUrl(it);
+      img.addEventListener('error', function () { img.remove(); });
+      wrap.appendChild(img);
+    }
+    return wrap;
+  }
+
   function fileCard(it, withGrade) {
     var a = h('article', 'fcard');
+    if (MODE === 'student') {
+      a.setAttribute('data-thumb', '1');
+      a.appendChild(coverOf(it));
+    }
     var top = h('div', 'ftop');
     if (withGrade) top.appendChild(h('span', 'ftype fgrade', gradeLabel(it.g)));
     top.appendChild(h('span', 'ftype t-' + it.y, typeLabel(it.y)));
