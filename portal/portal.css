@@ -118,3 +118,63 @@
 .pswitch a{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);
   border-radius:999px;padding:9px 18px;font-weight:800;font-size:.88rem;color:var(--navy)}
 .pswitch a:hover{border-color:var(--gold);color:var(--blue)}
+
+
+/* ===== بوابة الطالب · المكتبة: شريط علوي مختصر، أزرار أقسام حقيقية، ٤ بطاقات في السطر على الهاتف ===== */
+
+/* الشريط العلوي: عنوان صغير + رابطا «عن المكتبة» و«بوابة المعلم» */
+.libtop{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:16px 0 10px}
+.libtop h1{margin:0;font-size:1.2rem;color:var(--navy);line-height:1.3}
+.libtop .links{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.libtop .links a{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:800;color:var(--blue);
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:6px 13px;line-height:1.2}
+.libtop .links a:hover{border-color:var(--gold);color:var(--navy)}
+
+/* أرقام الأقسام: أزرار حقيقية تفتح القسم، ولها حالة نشطة واضحة */
+.pstats-lib{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 2px}
+.pstats-lib button{font:inherit;font-size:.79rem;font-weight:800;color:var(--blue);background:#fff;
+  border:1.5px solid var(--line);border-radius:999px;padding:5px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  transition:border-color .15s ease,background .15s ease,color .15s ease}
+.pstats-lib button b{font-weight:800;font-size:.7rem;background:rgba(16,43,70,.07);border-radius:10px;padding:1px 5px;color:inherit}
+.pstats-lib button:hover{border-color:var(--gold)}
+.pstats-lib button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 6px 16px -8px rgba(16,43,70,.7)}
+.pstats-lib button[aria-pressed="true"] b{background:rgba(255,255,255,.22);color:#fff}
+.pstats-lib button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* النوع والحجم في سطر البطاقة: يُفصلان ليبقى الحجم وحده على الهاتف */
+.fext .fsep{margin:0 3px}
+.fgrade{background:#eef3f7;color:#245476}
+
+@media(max-width:640px){.searchhint{display:none}}
+
+/* ٤ بطاقات في السطر على الهاتف — لبوابة الطالب وحدها */
+@media(max-width:759px){
+  body[data-portal="student"] .files{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+  body[data-portal="student"] .fcard{padding:6px 6px 7px;border-radius:12px;gap:4px}
+  body[data-portal="student"] .fthumb{height:auto;aspect-ratio:3/4;border-radius:7px;margin:0 0 2px}
+  body[data-portal="student"] .ftop{gap:4px}
+  body[data-portal="student"] .ftype{display:none}
+  body[data-portal="student"] .fgrade{display:inline-block;font-size:.6rem;padding:1px 6px}
+  body[data-portal="student"] .fext{margin-inline-start:0;font-size:.62rem;color:#7d8d9b;font-weight:700}
+  body[data-portal="student"] .fext .fx,body[data-portal="student"] .fext .fsep{display:none}
+  body[data-portal="student"] .fcard h3{font-size:.7rem;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;
+    -webkit-line-clamp:2;overflow:hidden;max-height:2.9em}
+  body[data-portal="student"] .fmeta{display:none}
+  body[data-portal="student"] .facts{gap:4px;padding-top:2px}
+  body[data-portal="student"] .fbtn{height:29px;border-radius:8px;gap:0;padding:0}
+  body[data-portal="student"] .fbtn span{display:none}
+  body[data-portal="student"] .fbtn svg{width:14px;height:14px}
+}
+
+/* صفحة «عن المكتبة» (نص البوابة الذي انتقل من رأس المكتبة) */
+.aboutcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:16px 0 0;
+  box-shadow:0 2px 8px rgba(16,43,70,.05)}
+.aboutcard h2{margin:0 0 10px;font-size:1.05rem;color:var(--navy)}
+.aboutcard h2+h2,.aboutcard ul+h2,.aboutcard ol+h2{margin-top:18px}
+.aboutcard ol,.aboutcard ul{margin:0;padding-inline-start:20px;color:#33475b;font-size:.95rem;line-height:1.95}
+.aboutcard b{color:var(--navy)}
+.aboutnote{margin:16px 0 0;font-size:.85rem;line-height:1.8;color:var(--muted)}
+.aboutgo{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;height:46px;padding:0 22px;
+  border-radius:13px;font-weight:800;font-size:.95rem;color:#23180A;
+  background:linear-gradient(180deg,#EFD08C 0%,var(--gold) 55%,#C9A15D 100%);
+  box-shadow:0 10px 22px -12px rgba(217,181,113,.95), inset 0 1px 0 rgba(255,255,255,.45)}
