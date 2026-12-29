@@ -187,14 +187,19 @@
     return b;
   }
 
-  function fileCard(it) {
+  function fileCard(it, withGrade) {
     var a = h('article', 'fcard');
     var top = h('div', 'ftop');
+    if (withGrade) top.appendChild(h('span', 'ftype fgrade', gradeLabel(it.g)));
     top.appendChild(h('span', 'ftype t-' + it.y, typeLabel(it.y)));
-    var bits = [extLabel(it.e)];
+    var fext = h('span', 'fext');
+    fext.appendChild(h('span', 'fx', extLabel(it.e)));
     var sz = sizeLabel(it.mb);
-    if (sz) bits.push(sz);
-    top.appendChild(h('span', 'fext', bits.join(' · ')));
+    if (sz) {
+      fext.appendChild(h('span', 'fsep', '·'));
+      fext.appendChild(h('span', 'fsz', sz));
+    }
+    top.appendChild(fext);
     a.appendChild(top);
 
     a.appendChild(h('h3', null, it.ti));
@@ -260,7 +265,10 @@
       if (it.rt && norm(it.rt) === q) n += 2;
       return n;
     }
-    var list = pool().filter(function (it) { return matches(it, q); });
+    var list = pool().filter(function (it) {
+      if (state.type && it.y !== state.type) return false;
+      return matches(it, q);
+    });
     list.sort(function (a, b) {
       var d = score(b) - score(a);
       if (d) return d;
@@ -271,7 +279,9 @@
     elHead.innerHTML = '';
     elHead.appendChild(h('h2', null, 'نتائج البحث'));
     elCount.textContent = list.length + ' ملفًا';
-    setCrumbs([{ label: 'بحث: ' + q, onClick: null }]);
+    var rcrumb = [{ label: 'بحث: ' + q, onClick: null }];
+    if (state.type) rcrumb.push({ label: typeLabel(state.type), onClick: null });
+    setCrumbs(rcrumb);
 
     elView.innerHTML = '';
     if (!list.length) {
@@ -482,6 +492,7 @@
   }
 
   function render() {
+    paintStats();
     var q = norm(state.q);
     if (q.length >= 2) { renderSearchResults(q); return; }
     if (MODE === 'teacher') {
@@ -491,7 +502,10 @@
       renderLeaf();
       return;
     }
-    if (state.grade == null) { renderGradeStep(); return; }
+    if (state.grade == null) {
+      if (state.type) { renderTypeView(); return; }
+      renderGradeStep(); return;
+    }
     if (state.term === null) { renderTermStep(); return; }
     if (!state.subj) { renderSubjectStep(); return; }
     renderLeaf();
@@ -522,15 +536,87 @@
     if (elClr) elClr.classList.toggle('on', !!q);
   }
 
-  function paintStats(data) {
-    var p = pool();
-    var byType = {};
-    p.forEach(function (it) { byType[it.y] = (byType[it.y] || 0) + 1; });
-    elStats.innerHTML = '';
-    elStats.appendChild(h('span', null, p.length + ' ملفًا في البوابة'));
-    ALLOWED.forEach(function (k) {
-      if (byType[k]) elStats.appendChild(h('span', null, typeLabel(k) + ' · ' + byType[k]));
+  /* أعداد البوابة كلها (لا تتغير مع التصفية) */
+  var GLOBAL_BY_TYPE = null, GLOBAL_TOTAL = 0;
+  function globalCounts() {
+    if (GLOBAL_BY_TYPE) return GLOBAL_BY_TYPE;
+    var p = pool(), c = {};
+    p.forEach(function (it) { c[it.y] = (c[it.y] || 0) + 1; });
+    GLOBAL_TOTAL = p.length;
+    GLOBAL_BY_TYPE = c;
+    return c;
+  }
+
+  /* زر قسم: يفتح كل ملفات هذا النوع، أو «الكل» ليعود إلى الصفوف */
+  function statButton(k, label, n) {
+    var b = h('button', null);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String((state.type || '') === k));
+    b.setAttribute('aria-label', k ? 'اعرض قسم ' + label : 'اعرض كل الملفات');
+    b.appendChild(document.createTextNode(label));
+    b.appendChild(h('b', null, String(n)));
+    b.addEventListener('click', function () {
+      state.type = k || null;
+      state.grade = null; state.term = null; state.subj = null; state.shown = PAGE;
+      sync();
     });
+    return b;
+  }
+
+  function paintStats() {
+    if (!elStats) return;
+    var byType = globalCounts();
+    elStats.innerHTML = '';
+    if (MODE !== 'student') {
+      elStats.appendChild(h('span', null, GLOBAL_TOTAL + ' ملفًا في البوابة'));
+      ALLOWED.forEach(function (k) {
+        if (byType[k]) elStats.appendChild(h('span', null, typeLabel(k) + ' · ' + byType[k]));
+      });
+      return;
+    }
+    elStats.classList.add('pstats-lib');
+    elStats.appendChild(statButton('', 'الكل', GLOBAL_TOTAL));
+    ALLOWED.forEach(function (k) {
+      if (byType[k]) elStats.appendChild(statButton(k, typeLabel(k), byType[k]));
+    });
+  }
+
+  /* قسم واحد: كل ملفات نوع معيّن في كل الصفوف والمواد */
+  function renderTypeView() {
+    var list = pool().filter(function (it) { return it.y === state.type; });
+    setCrumbs([
+      { label: 'الصفوف', onClick: function () { state.type = null; state.grade = null; state.term = null; state.subj = null; sync(); } },
+      { label: typeLabel(state.type), onClick: null }
+    ]);
+    elHead.innerHTML = '';
+    elHead.appendChild(h('h2', null, typeLabel(state.type)));
+    elCount.textContent = list.length + ' ملفًا';
+
+    elView.innerHTML = '';
+
+    if (!list.length) {
+      var e = h('div', 'empty');
+      e.appendChild(h('b', null, 'لا ملفات في هذا القسم بعد'));
+      e.appendChild(document.createTextNode('اختر قسمًا آخر أو ارجع إلى الصفوف.'));
+      elView.appendChild(e);
+      return;
+    }
+    list.sort(function (a, b) {
+      if (a.g !== b.g) return a.g - b.g;
+      if (a.s !== b.s) return subjLabel(a.s) < subjLabel(b.s) ? -1 : 1;
+      return (b.yr || '').localeCompare(a.yr || '');
+    });
+    var grid = h('div', 'files bytype');
+    list.slice(0, state.shown).forEach(function (it) { grid.appendChild(fileCard(it, true)); });
+    elView.appendChild(grid);
+    if (list.length > state.shown) {
+      var row = h('div', 'more-row');
+      var btn = h('button', 'more-btn', 'عرض المزيد (' + (list.length - state.shown) + ')');
+      btn.type = 'button';
+      btn.addEventListener('click', function () { state.shown += PAGE; render(); });
+      row.appendChild(btn);
+      elView.appendChild(row);
+    }
   }
 
   var TEXT = {
@@ -590,7 +676,6 @@
 
     paintChrome();
     readUrl();
-    paintStats(data);
     render();
   }
 
