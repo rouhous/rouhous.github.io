@@ -204,9 +204,10 @@
      الصف ١٢ أولًا، ثم بقية الصفوف بتغيير THUMB_FROM وحده. */
   var THUMB_FROM = 12;
   function hasThumb(it) { return it.g >= THUMB_FROM; }
+  var THUMB_SZ = window.innerWidth < 700 ? 'w260' : 'w400';
   function thumbSrc(id, step) {
-    if (step === 1) return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w400';
-    return 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w400';
+    if (step === 1) return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=' + THUMB_SZ;
+    return 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=' + THUMB_SZ;
   }
 
   var THUMB_CSS = [
