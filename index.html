@@ -190,7 +190,7 @@
     <div class="wrap">
       <div class="cd-head">
         <h2 id="cd-title"><span class="kicker"><span class="ar">الاختبارات القادمة</span><span class="en">Upcoming exams</span></span> <span class="ar">هل أنت جاهز للاختبار؟</span><span class="en">Are you ready for your exam?</span></h2>
-        <a class="cd-all" href="https://myexams.rouhous.com/"><span class="ar">كل الصفوف</span><span class="en">All grades</span>
+        <a class="cd-all" href="https://rouhous.github.io/My-Exams/two12.html"><span class="ar">كل الصفوف</span><span class="en">All grades</span>
           <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
         </a>
       </div>
@@ -368,6 +368,13 @@
     return null;
   }
   function link(grade, site) {
+    /* الصف ١٢: صفحات جاهز للاختبارات الجديدة على النطاق المعتمد للإعلانات */
+    if (grade === 12) {
+      var s = String(site || '');
+      if (/أساسية/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=basic';
+      if (/متقدمة/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=adv';
+      return 'https://rouhous.github.io/My-Exams/two12.html';
+    }
     return site
       ? 'https://myexams.rouhous.com/subject?grade=' + grade + '&subject=' + encodeURIComponent(site) + '&term=1'
       : 'https://myexams.rouhous.com/grade.html?grade=' + grade;
