@@ -199,8 +199,61 @@
     return b;
   }
 
+  /* ---------- صورة البطاقة = أول صفحة من الملف نفسه ----------
+     درايف يصيّر أول صفحة مرة واحدة ويخزّنها، فلا نولّد ولا نخزّن شيئًا هنا.
+     الصف ١٢ أولًا، ثم بقية الصفوف بتغيير THUMB_FROM وحده. */
+  var THUMB_FROM = 12;
+  function hasThumb(it) { return it.g >= THUMB_FROM; }
+  function thumbSrc(id, step) {
+    if (step === 1) return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w400';
+    return 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w400';
+  }
+
+  var THUMB_CSS = [
+    '.fcard{overflow:hidden}',
+    '.fmedia{display:block;position:relative;margin:-13px -14px 10px;aspect-ratio:3/4;background:#eef2f6;overflow:hidden}',
+    '@media(min-width:760px){.fmedia{aspect-ratio:4/5}}',
+    '.fthumb{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}',
+    '.fph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;',
+    'background:repeating-linear-gradient(135deg,#f4f7fa,#f4f7fa 10px,#eef2f6 10px,#eef2f6 20px);color:#7d8fa0;text-align:center;padding:8px}',
+    '.fph svg{width:26px;height:26px;fill:none;stroke:#8fa2b4;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}',
+    '.fph span{font-size:.68rem;font-weight:700;line-height:1.3}'
+  ].join('');
+
+  function injectThumbCSS() {
+    if (document.getElementById('pthumbcss')) return;
+    var st = document.createElement('style');
+    st.id = 'pthumbcss';
+    st.textContent = THUMB_CSS;
+    document.head.appendChild(st);
+  }
+
+  function thumbBox(it) {
+    var box = h('div', 'fmedia');
+    var img = document.createElement('img');
+    img.className = 'fthumb';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.alt = 'أول صفحة من ' + it.ti;
+    img.setAttribute('referrerpolicy', 'no-referrer');
+    var step = 1;
+    img.onerror = function () {
+      if (step === 1) { step = 2; img.src = thumbSrc(it.f, 2); return; }
+      box.innerHTML = '';
+      var ph = h('div', 'fph');
+      var sj = SUBJ[it.s] || SUBJ.general;
+      ph.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[sj.icon] || ICONS.doc) + '</svg>';
+      ph.appendChild(h('span', null, 'أول صفحة غير متاحة للمعاينة'));
+      box.appendChild(ph);
+    };
+    img.src = thumbSrc(it.f, 1);
+    box.appendChild(img);
+    return box;
+  }
+
   function fileCard(it) {
     var a = h('article', 'fcard');
+    if (hasThumb(it)) a.appendChild(thumbBox(it));
     var top = h('div', 'ftop');
     top.appendChild(h('span', 'ftype t-' + it.y, typeLabel(it.y)));
     var bits = [extLabel(it.e)];
@@ -246,6 +299,14 @@
   }
 
   /* ---------- الرسم ---------- */
+  function setHead(title, countText) {
+    elHead.innerHTML = '';
+    elHead.appendChild(h('h2', null, title));
+    var c = h('span', 'cnt', countText || '');
+    elHead.appendChild(c);
+    elCount = c;
+  }
+
   function setCrumbs(list) {
     elCrumbs.innerHTML = '';
     list.forEach(function (c, i) {
@@ -301,9 +362,7 @@
       if (a.s !== b.s) return subjLabel(a.s) < subjLabel(b.s) ? -1 : 1;
       return (b.yr || '').localeCompare(a.yr || '');
     });
-    elHead.innerHTML = '';
-    elHead.appendChild(h('h2', null, 'نتائج البحث'));
-    elCount.textContent = ar(list.length) + ' ملفًا';
+    setHead('نتائج البحث', ar(list.length) + ' ملفًا');
     setCrumbs([{ label: 'بحث: ' + state.q, onClick: null }]);
 
     elView.innerHTML = '';
@@ -383,8 +442,7 @@
     }
     setCrumbs(crumbs);
 
-    elHead.innerHTML = '';
-    elHead.appendChild(h('h2', null, 'ملفات ' + subjLabel(state.subj) + ' · ' + gradeLabel(state.grade)));
+    setHead('ملفات ' + subjLabel(state.subj) + ' · ' + gradeLabel(state.grade));
     elView.innerHTML = '';
 
     if (MODE === 'student') elView.appendChild(termChips(base, sync));
@@ -421,9 +479,7 @@
       : [{ label: 'الصفوف', onClick: function () { reset('grade'); } },
          { label: gradeLabel(state.grade), onClick: null }]);
 
-    elHead.innerHTML = '';
-    elHead.appendChild(h('h2', null, 'اختر الفصل'));
-    elCount.textContent = ar(base.length) + ' ملفًا';
+    setHead('اختر الفصل', ar(base.length) + ' ملفًا');
 
     elView.innerHTML = '';
     var grid = h('div', 'choices');
@@ -457,9 +513,7 @@
          { label: subjLabel(state.subj), onClick: null }]
       : [{ label: 'الصفوف', onClick: null }]);
 
-    elHead.innerHTML = '';
-    elHead.appendChild(h('h2', null, 'اختر الصف'));
-    elCount.textContent = ar(base.length) + ' ملفًا';
+    setHead('اختر الصف', ar(base.length) + ' ملفًا');
 
     elView.innerHTML = '';
     var grid = h('div', 'choices');
@@ -483,9 +537,7 @@
       : [{ label: 'الصفوف', onClick: function () { reset('grade'); } },
          { label: gradeLabel(state.grade), onClick: null }]);
 
-    elHead.innerHTML = '';
-    elHead.appendChild(h('h2', null, 'اختر المادة'));
-    elCount.textContent = ar(base.length) + ' ملفًا';
+    setHead('اختر المادة', ar(base.length) + ' ملفًا');
 
     elView.innerHTML = '';
     var grid = h('div', 'choices');
@@ -611,6 +663,7 @@
       elInput.value = ''; state.q = ''; elClr.classList.remove('on'); elInput.focus(); sync();
     });
 
+    injectThumbCSS();
     paintChrome();
     readUrl();
     paintStats();
