@@ -412,6 +412,11 @@
     const date = dates[0];
     let sameDay = pool.filter(e => e.date === date);
 
+    /* الصف ١٢: الرياضيات فرعان في اليوم نفسه — بطاقة واحدة تجمعهما وتفتح صفحة البطاقتين */
+    const bothMaths = grade === 12 &&
+      sameDay.some(e => e.subject.indexOf('الأساسية') >= 0) &&
+      sameDay.some(e => e.subject.indexOf('المتقدمة') >= 0);
+
     /* مسار الرياضيات: الأساسية قبل المتقدمة */
     if (sameDay.some(e => e.subject.indexOf('الأساسية') >= 0))
       sameDay = sameDay.filter(e => e.subject.indexOf('المتقدمة') < 0);
@@ -421,7 +426,7 @@
 
     const e = sameDay[0];
     const site = siteName(grade, e.subject);
-    return {
+    const out = {
       grade: grade,
       subject: strip(e.subject),
       subjectEn: strip(e.subject_en || e.subject),
@@ -432,6 +437,14 @@
       site: site,
       href: link(grade, site)
     };
+    if (bothMaths) {
+      out.subject = 'رياضيات — أساسية ومتقدمة';
+      out.subjectEn = 'Mathematics — Basic & Advanced';
+      out.full = 'الرياضيات الأساسية والمتقدمة';
+      /* بصمة إصدار في الرابط حتى لا تُخدَم صفحة قديمة من الكاش */
+      out.href = 'https://rouhous.github.io/My-Exams/two12.html?v=20261229';
+    }
+    return out;
   }
 
   const cards = [];
