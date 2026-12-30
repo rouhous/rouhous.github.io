@@ -1,7 +1,7 @@
 {
- "version": 206,
+ "version": 207,
  "updated": "2026-12-30",
- "count": 305,
+ "count": 306,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -4146,6 +4146,19 @@
    "file": "index_cls1_HM_P2.json",
    "pdf_source": "https://ict.moe.gov.om/book/PDF/1/cls1_HM_P2/files/downloads/cls1_HM_P2.pdf",
    "pdf": "https://rouhous.github.io/noor-book-indexes/books/cls1_HM_P2.pdf"
+  },
+  {
+   "id": "english_sb_g10p2_Classical",
+   "grade": 10,
+   "subject": "english",
+   "part": 2,
+   "kind": "skills",
+   "pages": 82,
+   "readable": true,
+   "lessons": 0,
+   "file": "index_english_sb_g10p2_Classical.json",
+   "pdf_source": "https://ict.moe.gov.om/book/PDF/10/english_sb_g10p2_Classical/files/downloads/english_sb_g10p2_Classical.pdf",
+   "pdf": "https://rouhous.github.io/noor-book-indexes/books/english_sb_g10p2_Classical.pdf"
   }
  ],
  "pdf_host": "drive.google.com (rouhous@gmail.com / noor-books)"
