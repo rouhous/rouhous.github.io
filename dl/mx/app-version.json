@@ -1,7 +1,8 @@
 {
-  "minVersionCode": 26,
-  "message": "تتوفر نسخة جديدة تتضمن تصحيحات. نزّلها للمتابعة.",
-  "downloadUrl": "https://rouhous.com/downloads#exams",
+  "minVersionCode": 0,
+  "message": "تنزيل التطبيق متوقف مؤقتًا. الطالب يستعمل الموقع: https://myexams.rouhous.com/",
+  "downloadUrl": "https://myexams.rouhous.com/",
   "latestVersionCode": 33,
-  "date": "2026-12-23"
+  "paused": true,
+  "date": "2026-12-30"
 }
