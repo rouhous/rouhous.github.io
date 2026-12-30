@@ -1,7 +1,7 @@
 {
- "version": 207,
+ "version": 208,
  "updated": "2026-12-30",
- "count": 306,
+ "count": 308,
  "books": [
   {
    "id": "Gold_Gxperience_Oman_StudentBook_9A",
@@ -4159,6 +4159,32 @@
    "file": "index_english_sb_g10p2_Classical.json",
    "pdf_source": "https://ict.moe.gov.om/book/PDF/10/english_sb_g10p2_Classical/files/downloads/english_sb_g10p2_Classical.pdf",
    "pdf": "https://rouhous.github.io/noor-book-indexes/books/english_sb_g10p2_Classical.pdf"
+  },
+  {
+   "id": "cls11_TB_AdvanceMath_P2",
+   "grade": 11,
+   "subject": "math",
+   "part": 2,
+   "kind": "teacher",
+   "pages": 230,
+   "readable": true,
+   "lessons": 0,
+   "file": "index_cls11_TB_AdvanceMath_P2.json",
+   "pdf_source": "https://ict.moe.gov.om/TeacherBook/PDF/11/cls11_TB_AdvanceMath_P2/cls11_TB_AdvanceMath_P2.pdf",
+   "pdf": "https://rouhous.github.io/noor-book-indexes/books/cls11_TB_AdvanceMath_P2.pdf"
+  },
+  {
+   "id": "cls2B_CB",
+   "grade": 6,
+   "subject": "english",
+   "part": 2,
+   "kind": "student",
+   "pages": 105,
+   "readable": true,
+   "lessons": 0,
+   "file": "index_cls2B_CB.json",
+   "pdf_source": "https://ict.moe.gov.om/book/PDF/6/cls2B_CB/files/downloads/cls2B_CB.pdf",
+   "pdf": "https://rouhous.github.io/noor-book-indexes/books/cls2B_CB.pdf"
   }
  ],
  "pdf_host": "drive.google.com (rouhous@gmail.com / noor-books)"
