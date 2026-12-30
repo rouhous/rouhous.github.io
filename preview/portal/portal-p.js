@@ -642,9 +642,10 @@
 
   /* مداخل بلا ملف قابل للفتح (يأتي معرّفها اسمًا لا معرّف درايف) تُستثنى من العرض */
   var DEAD = {};
+  var BLOCKED = {};
 
   function boot(data) {
-    items = (data.items || []).filter(validItem).filter(function (it) { return !DEAD[it.f]; }).map(function (it) {
+    items = (data.items || []).filter(validItem).filter(function (it) { return !DEAD[it.f] && !BLOCKED[it.f]; }).map(function (it) {
       return { g: it.g, t: it.t, s: it.s, y: it.y, ti: it.ti, yr: it.yr, a: it.a, f: it.f,
                mb: it.mb, e: it.e, u: it.u, ix: it.ix };
     });
@@ -701,10 +702,15 @@
       .catch(function () { return loadData(i + 1); });
   }
 
-  fetch('/preview/portal/dead.json', { cache: 'no-store' })
-    .then(function (r) { return r.ok ? r.json() : { ids: [] }; })
-    .then(function (d) { (d.ids || []).forEach(function (id) { DEAD[id] = 1; }); })
-    .catch(function () { })
+  function loadList(url, into) {
+    return fetch(url, { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : { ids: [] }; })
+      .then(function (d) { (d.ids || []).forEach(function (id) { into[id] = 1; }); })
+      .catch(function () { });
+  }
+
+  loadList('/preview/portal/dead.json', DEAD)
+    .then(function () { return loadList('/preview/portal/blocked.json', BLOCKED); })
     .then(function () { return loadData(0); })
     .then(boot)
     .catch(showError);
