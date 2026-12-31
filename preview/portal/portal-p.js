@@ -214,7 +214,7 @@
     /* الشبكة: ثلاث بطاقات على الهاتف، وعشرة أو أكثر على الكمبيوتر */
     '.files{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}',
     '@media(min-width:760px){.files{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important;gap:10px!important}}',
-    '@media(min-width:1200px){.files{grid-template-columns:repeat(auto-fill,minmax(122px,1fr))!important}}',
+    '@media(min-width:1200px){.files{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))!important}}',
     '.fcard{padding:9px 9px 10px!important}',
     '.fmedia{margin:-9px -9px 7px!important}',
     '.fcard h3{font-size:.8rem!important;-webkit-line-clamp:3}',
