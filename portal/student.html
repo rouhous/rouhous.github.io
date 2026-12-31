@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta name="description" content="بوابة الطالب في مكتبة جاهز للتعليم: الاختبارات والأنشطة والأسئلة القصيرة والمراجعات، مرتبة بالصف ثم الفصل ثم المادة، مع بحث داخل المكتبة.">
+<meta name="description" content="بوابة الطالب في مكتبة جاهز للتعليم: الصف ثم المادة، ثم بطاقات الاختبارات والأنشطة والأسئلة القصيرة والمراجعات، مع بحث داخل المكتبة.">
 <meta name="theme-color" content="#102b46">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
 <title>بوابة الطالب · المكتبة | جاهز للتعليم</title>
@@ -31,15 +31,18 @@
 
 <main class="wrap">
 
-  <div class="libtop">
-    <h1>بوابة الطالب</h1>
-    <div class="links">
-      <a href="/portal/student-about.html">عن المكتبة</a>
-      <a href="/portal/teacher.html" data-switch="teacher">بوابة المعلم ←</a>
+  <section class="intro portal-hero">
+    <div class="intro-copy">
+      <p class="eyebrow">جاهز للتعليم · المكتبة</p>
+      <h1 id="portal-title">بوابة الطالب</h1>
+      <p class="lead" id="portal-lead">كل ما تحتاجه للمراجعة والاستعداد للاختبار: الاختبارات، الأنشطة، الأسئلة القصيرة، الأنشطة التفاعلية والمراجعات. اختر الصف، ثم المادة، وتظهر البطاقات.</p>
+      <div class="pstats" id="stats"></div>
     </div>
-  </div>
+  </section>
 
-  <nav class="pstats pstats-lib" id="stats" aria-label="أقسام المكتبة"></nav>
+  <nav class="pswitch" aria-label="البوابتان">
+    <a href="/portal/teacher.html" data-switch="teacher">بوابة المعلم ←</a>
+  </nav>
 
   <div class="searchwrap">
     <div class="searchbar">
@@ -80,8 +83,6 @@
   <a href="/downloads.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5"/><path d="M4 20h16"/></svg><span>التحميل</span></a>
 </nav>
 
-<script src="/portal/idx.js"></script>
-<script src="/portal/portal-v3.js"></script>
-<script src="https://jahez-library-search.pages.dev/embed.js" defer></script>
+<script>(function(){var s=document.createElement('script');s.src='/portal/portal-p.js?v='+(new Date().toISOString().slice(0,16));document.body.appendChild(s);})();</script>
 </body>
 </html>
