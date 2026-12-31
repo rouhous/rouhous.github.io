@@ -371,7 +371,10 @@
       var s = String(site || '');
       if (/أساسية/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=basic';
       if (/متقدمة/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=adv';
-      return 'https://rouhous.github.io/My-Exams/two12.html';
+      if (/الرياضيات/.test(s)) return 'https://rouhous.github.io/My-Exams/two12.html';
+      /* مادة أخرى في الصف ١٢ (كاللغة العربية): صفحة المادة نفسها — الملخصات والمراجعة — لا صفحة الرياضيات */
+      if (s) return 'https://myexams.rouhous.com/subject?grade=12&subject=' + encodeURIComponent(s) + '&term=1';
+      return 'https://myexams.rouhous.com/grade.html?grade=12';
     }
     return site
       ? 'https://myexams.rouhous.com/subject?grade=' + grade + '&subject=' + encodeURIComponent(site) + '&term=1'
