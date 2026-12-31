@@ -353,6 +353,24 @@
   .owner{margin:0 0 14px;padding:0;border:0;justify-content:flex-start;max-width:none}
 }
 
+/* ---------- ٣١/١٢ (٤:٤٠ م): رفع الأستاذ والشعار في سطر، بطاقتان أنظف، أول شاشة ---------- */
+@media (max-width:980px){
+  .hero-copy{padding-top:82px}
+  .hero-inner{padding-block:0 16px}
+  html[data-lang="ar"] .hero h1{
+    font-size:clamp(18px,6.2vw,26px);line-height:1.3;white-space:nowrap;
+  }
+  html[data-lang="en"] .hero h1{
+    font-size:clamp(16px,5.6vw,24px);line-height:1.3;white-space:nowrap;
+  }
+  .owner{margin:0 0 10px}
+  .hero-door-kicker{display:none}
+  .exam-mini{margin-top:14px;margin-bottom:0}
+  .xm-grid{grid-template-columns:1fr}
+  /* مسافة سفلية بمقدار الشريط الثابت + هامش، حتى لا يغطّي أي زر */
+  body{padding-bottom:78px}
+}
+
 /* الفقرة الطويلة أُزيلت من الواجهة في كل المقاسات (تبقى في المصدر لمحركات البحث) */
 .hero-lede{display:none}
 </style>
@@ -410,38 +428,20 @@
 
     <div class="wrap hero-inner">
 
-      <div class="hero-door hero-door--teacher">
-        <span class="hero-door-kicker"><span class="ar">باب المعلّم</span><span class="en">The teacher's door</span></span>
-        <span class="hero-door-title"><span class="ar">فضاء المعلّم</span><span class="en">Teacher space</span></span>
-        <span class="hero-door-text"><span class="ar">كل ما يختصر عمل المعلم اليومي، من التحضير إلى التصحيح.</span><span class="en">Everything that shortens the teacher's day, from planning to marking.</span></span>
-        <span class="hero-tags">
-          <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">تحضير</span><span class="en">Planning</span></a>
-          <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
-          <a class="hero-tag" href="/library.html"><span class="ar">ملفات</span><span class="en">Files</span></a>
-          <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
-          <a class="hero-tag hero-tag--wide" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
-        </span>
-        <a class="hero-door-link" href="/teachers.html"><span class="ar">ادخل فضاء المعلّم</span><span class="en">Enter the teacher space</span>
-          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
-        </a>
-      </div>
-
-      <div class="hero-copy">
+            <div class="hero-copy">
         <div class="owner">
           <span class="owner-photo"><img src="/assets/houssem-rouatbi.jpg" alt="الأستاذ حسام لطفي الرواتبي"></span>
           <span class="owner-text">
             <strong><span class="ar">الأستاذ حسام لطفي الرواتبي</span><span class="en">Mr. Houssem Lotfi Al-Rouatbi</span></strong>
-            <em><span class="ar">معلم لغة إنجليزية · منذ ٢٠١٣ · وادي الحواسنة، الخابورة</span><span class="en">English teacher · since 2013 · Wadi Al Hawasina, Al Khaboura</span></em>
+            <em><span class="ar">معلم لغة إنجليزية — وادي الحواسنة</span><span class="en">English teacher — Wadi Al Hawasina</span></em>
           </span>
         </div>
         <p class="badge"><span class="badge-star" aria-hidden="true"></span> <span class="ar">منصة تعليمية عُمانية</span><span class="en">An Omani education platform</span></p>
 
         <h1>
-          <span class="ar">وقتك للتعليم،<br><span class="gold">وخلي الباقي علينا</span></span>
-          <span class="en">Your time for teaching,<br><span class="gold">we take care of the rest</span></span>
+          <span class="ar">وقتك للتعليم، <span class="gold">وخلي الباقي علينا</span></span>
+          <span class="en">Your time for teaching, <span class="gold">we take care of the rest</span></span>
         </h1>
-        <span class="h1-rule" aria-hidden="true"></span>
-
         <!-- زرّا البابين — للهاتف فقط، تحت الشعار مباشرة -->
         <div class="hero-cta">
           <a class="hero-cta-btn hero-cta-btn--teacher" href="/teachers.html">
@@ -488,22 +488,7 @@
       </div>
 
 
-      <div class="hero-door hero-door--student">
-        <span class="hero-door-kicker"><span class="ar">باب الطالب</span><span class="en">The student's door</span></span>
-        <span class="hero-door-title"><span class="ar">فضاء الطالب</span><span class="en">Student space</span></span>
-        <span class="hero-door-text"><span class="ar">راجع وتدرّب واختبر نفسك في كل المواد، واربط تقدّمك.</span><span class="en">Revise, practise and test yourself in every subject, and track your progress.</span></span>
-        <span class="hero-tags">
-          <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
-          <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
-          <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
-          <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">رحلتي مع الإنجليزية</span><span class="en">My English Journey</span></a>
-        </span>
-        <a class="hero-door-link" href="/students.html"><span class="ar">ادخل فضاء الطالب</span><span class="en">Enter the student space</span>
-          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
-        </a>
-      </div>
-
-      <!-- شبكة الاختبارات — للهاتف فقط -->
+            <!-- شبكة الاختبارات — للهاتف فقط -->
       <div class="exam-mini" aria-labelledby="xm-title">
         <h2 id="xm-title"><span class="ar">هل أنت جاهز للاختبار؟</span><span class="en">Are you ready for your exam?</span></h2>
         <div class="xm-grid" id="xm-grid"></div>
@@ -520,7 +505,7 @@
           <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
         </a>
       </div>
-      <p class="cd-note"><span class="ar">كل صف: اختباره القادم، وإن انتهت اختباراته فبطاقة المراجعة.</span><span class="en">Each grade shows its next exam, or a revision card once its exams are over.</span></p>
+      <p class="cd-note"><span class="ar">تُعرض الاختبارات القادمة فقط؛ الصفوف التي انتهت اختباراتها لا تظهر هنا.</span><span class="en">Only upcoming exams are shown; grades whose exams are over do not appear.</span></p>
       <div class="cd-row" id="cd-row"></div>
     </div>
   </section>
@@ -716,8 +701,6 @@
     if (grade === 12 && /أساسية/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=basic';
     if (grade === 12 && /متقدمة/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=adv';
     if (grade === 12 && /الرياضيات/.test(s)) return 'https://rouhous.github.io/My-Exams/two12.html';
-    /* الصف ١٢ غير الرياضيات: صفحة المادة المباشرة بنفس شكل الرياضيات (ملخصات المادة ثم اختبارات تفاعلية) */
-    if (grade === 12 && s) return 'https://myexams.rouhous.com/exams.html?grade=12&subject=' + encodeURIComponent(s) + '&term=1';
     return site
       ? 'https://myexams.rouhous.com/subject?grade=' + grade + '&subject=' + encodeURIComponent(site) + '&term=1'
       : 'https://myexams.rouhous.com/grade.html?grade=' + grade;
@@ -800,18 +783,7 @@
   const cards = [];
   for (let g = 5; g <= 12; g++) {
     const c = pick(g);
-    cards.push(c || {
-      grade: g,
-      subject: 'مراجعة وأوراق سابقة',
-      subjectEn: 'Revision & past papers',
-      full: 'مراجعة الصف ' + g,
-      weekday: '',
-      date: '',
-      d: null,
-      site: null,
-      href: gradePage(g),
-      revision: true
-    });
+    if (c) cards.push(c);
   }
   if (!cards.length) return;
 
