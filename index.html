@@ -354,10 +354,9 @@
 }
 
 /* ---------- ٣١/١٢ (٤:٤٠ م): رفع الأستاذ والشعار في سطر، بطاقتان أنظف، أول شاشة ---------- */
-/* البطاقتان حُذفتا: عمود واحد واسع على الكمبيوتر بدل ثلاثة أعمدة */
-@media (min-width:981px){
-  .hero-inner{grid-template-columns:minmax(0,1fr);gap:0}
-  .hero-copy{max-width:820px;margin-inline:auto;text-align:center}
+/* الهاتف: البطاقتان مخفيتان (يظهر الزرّان الكبيران) — الكمبيوتر كما كان */
+@media (max-width:980px){
+  .hero-door{display:none}
 }
 @media (max-width:980px){
   .hero-copy{padding-top:82px}
@@ -435,7 +434,22 @@
 
     <div class="wrap hero-inner">
 
-            <div class="hero-copy">
+            <div class="hero-door hero-door--teacher">
+        <span class="hero-door-title"><span class="ar">فضاء المعلّم</span><span class="en">Teacher space</span></span>
+        <span class="hero-door-text"><span class="ar">كل ما يختصر عمل المعلم اليومي، من التحضير إلى التصحيح.</span><span class="en">Everything that shortens the teacher's day, from planning to marking.</span></span>
+        <span class="hero-tags">
+          <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">تحضير</span><span class="en">Planning</span></a>
+          <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
+          <a class="hero-tag" href="/library.html"><span class="ar">ملفات</span><span class="en">Files</span></a>
+          <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
+          <a class="hero-tag hero-tag--wide" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+        </span>
+        <a class="hero-door-link" href="/teachers.html"><span class="ar">ادخل فضاء المعلّم</span><span class="en">Enter the teacher space</span>
+          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-copy">
         <div class="owner">
           <span class="owner-photo"><img src="/assets/houssem-rouatbi.jpg" alt="الأستاذ حسام لطفي الرواتبي"></span>
           <span class="owner-text">
@@ -495,7 +509,21 @@
       </div>
 
 
-            <!-- شبكة الاختبارات — للهاتف فقط -->
+            <div class="hero-door hero-door--student">
+        <span class="hero-door-title"><span class="ar">فضاء الطالب</span><span class="en">Student space</span></span>
+        <span class="hero-door-text"><span class="ar">راجع وتدرّب واختبر نفسك في كل المواد، واربط تقدّمك.</span><span class="en">Revise, practise and test yourself in every subject, and track your progress.</span></span>
+        <span class="hero-tags">
+          <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
+          <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+          <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
+          <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">رحلتي مع الإنجليزية</span><span class="en">My English Journey</span></a>
+        </span>
+        <a class="hero-door-link" href="/students.html"><span class="ar">ادخل فضاء الطالب</span><span class="en">Enter the student space</span>
+          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+        </a>
+      </div>
+
+      <!-- شبكة الاختبارات — للهاتف فقط -->
       <div class="exam-mini" aria-labelledby="xm-title">
         <h2 id="xm-title"><span class="ar">هل أنت جاهز للاختبار؟</span><span class="en">Are you ready for your exam?</span></h2>
         <div class="xm-grid" id="xm-grid"></div>
