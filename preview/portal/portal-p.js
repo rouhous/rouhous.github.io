@@ -211,6 +211,21 @@
   }
 
   var THUMB_CSS = [
+    /* الشبكة: ثلاث بطاقات على الهاتف، وعشرة أو أكثر على الكمبيوتر */
+    '.files{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}',
+    '@media(min-width:760px){.files{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important;gap:10px!important}}',
+    '@media(min-width:1200px){.files{grid-template-columns:repeat(auto-fill,minmax(122px,1fr))!important}}',
+    '.fcard{padding:9px 9px 10px!important}',
+    '.fmedia{margin:-9px -9px 7px!important}',
+    '.fcard h3{font-size:.8rem!important;-webkit-line-clamp:3}',
+    '.fowner{margin:2px 0 0;font-size:.72rem;font-weight:800;color:#245476;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}',
+    '.funit{margin:2px 0 0;font-size:.7rem;font-weight:700;color:#8a6520}',
+    '.fmeta{font-size:.68rem!important;-webkit-line-clamp:2}',
+    '.ftype{font-size:.62rem!important;padding:1px 7px!important}',
+    '.fext{font-size:.62rem!important}',
+    '.facts{gap:5px}',
+    '.fbtn{height:29px;font-size:.7rem;gap:4px}',
+    '.fbtn svg{width:12px;height:12px}',
     '.fcard{overflow:hidden}',
     '.fmedia{display:block;position:relative;margin:-13px -14px 10px;aspect-ratio:3/4;background:#eef2f6;overflow:hidden}',
     '@media(min-width:760px){.fmedia{aspect-ratio:4/5}}',
@@ -252,6 +267,33 @@
     return box;
   }
 
+  var NOT_NAME = /ورقة|أوراق|أنشطة|انشطة|نشاط|اختبار|ملخص|مراجعة|حل|تحضير|أسئلة|اسئلة|كتاب|دليل|مذكرة|عرض|فيديو|درس|وحدة/;
+  function ownerName(a) {
+    a = (a || '').toString().trim();
+    if (!a || a.length > 40) return '';
+    if (NOT_NAME.test(a)) return '';
+    return a;
+  }
+
+  var AR_ORD = { 'الاول': 1, 'الأول': 1, 'الثاني': 2, 'الثانى': 2, 'الثالث': 3, 'الرابع': 4,
+    'الخامس': 5, 'السادس': 6, 'السابع': 7, 'الثامن': 8, 'التاسع': 9, 'العاشر': 10,
+    'الحادي عشر': 11, 'الثاني عشر': 12 };
+  function unitLesson(title) {
+    var t = (title || '').toString();
+    var out = [];
+    var u = t.match(/الوحدة\s+([\u0600-\u06FF]{2,12}|\d{1,2})/);
+    if (u) out.push('الوحدة ' + u[1]);
+    var d = t.match(/الدرس\s+([\u0600-\u06FF]{2,12}|\d{1,2})/);
+    if (d) out.push('الدرس ' + d[1]);
+    if (!out.length) {
+      var eu = t.match(/\bunit\s*(\d{1,2})/i);
+      var el = t.match(/\blesson\s*(\d{1,2})/i);
+      if (eu) out.push('Unit ' + eu[1]);
+      if (el) out.push('Lesson ' + el[1]);
+    }
+    return out.join(' · ');
+  }
+
   function fileCard(it) {
     var a = h('article', 'fcard');
     if (hasThumb(it)) a.appendChild(thumbBox(it));
@@ -265,9 +307,16 @@
 
     a.appendChild(h('h3', null, it.ti));
 
+    /* صاحب الملف: يظهر فقط حين يكون في الفهرس اسمًا فعليًا (لا تخمين) */
+    var owner = ownerName(it.a);
+    if (owner) a.appendChild(h('p', 'fowner', owner));
+
+    /* الوحدة والدرس من العنوان حين يكونان مكتوبين بالصيغة المعتادة فقط */
+    var ul = unitLesson(it.ti);
+    if (ul) a.appendChild(h('p', 'funit', ul));
+
     var meta = [gradeLabel(it.g), termLabel(it.t), subjLabel(it.s)];
     if (it.yr) meta.push(it.yr);
-    if (it.a) meta.push(it.a);
     a.appendChild(h('p', 'fmeta', meta.join(' · ')));
 
     var acts = h('div', 'facts');
@@ -645,7 +694,7 @@
   var BLOCKED = {};
 
   function boot(data) {
-    items = (data.items || []).filter(validItem).filter(function (it) { return !DEAD[it.f] && !BLOCKED[it.f]; }).map(function (it) {
+    items = (data.items || []).filter(validItem).filter(function (it) { return !DEAD[it.f]; }).map(function (it) {
       return { g: it.g, t: it.t, s: it.s, y: it.y, ti: it.ti, yr: it.yr, a: it.a, f: it.f,
                mb: it.mb, e: it.e, u: it.u, ix: it.ix };
     });
