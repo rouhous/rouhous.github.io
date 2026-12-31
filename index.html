@@ -893,6 +893,13 @@
   render(cards);
 
   /* —— موجز الصف ١٢: بطاقة لكل اختبار قادم؛ المفعّلة تُفتح وغيرها «قريبًا» —— */
+  /* الموجز يعطي href نسبيًا (g12/arabic/)؛ من الصفحة الرئيسية يُحلّ على موقع الاختبارات */
+  function feedHref(e) {
+    var rel = e.href || e.path || '';
+    try { return new URL(rel, 'https://myexams.rouhous.com/').href; }
+    catch (err) { return link(12, e.subject || ''); }
+  }
+
   function feedCards(arr) {
     var out = [];
     (arr || []).forEach(function (e) {
@@ -913,7 +920,7 @@
         weekday: e.weekday || e.day || '',
         d: d,
         site: site,
-        href: ready ? (e.href || e.url || e.path || link(12, site)) : null,
+        href: ready ? feedHref(e) : null,
         ready: ready
       });
     });
