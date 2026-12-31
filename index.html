@@ -353,6 +353,16 @@
   .owner{margin:0 0 14px;padding:0;border:0;justify-content:flex-start;max-width:none}
 }
 
+/* بطاقة الاختبار غير المفعّلة: تظهر بعدّادها لكن لا تُضغط، وتحتها «قريبًا» */
+.cd-card.is-soon,.xm-card.is-soon{cursor:default}
+.cd-card .soon,.xm-card .soon{
+  display:inline-block;margin-top:6px;font-size:10.5px;font-weight:800;
+  padding:2px 9px;border-radius:999px;
+}
+.cd-card .soon{color:#8a7550;background:rgba(217,181,113,.14);border:1px solid rgba(217,181,113,.38)}
+.xm-card .soon{color:rgba(255,255,255,.62);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18)}
+.cd-card.is-soon{opacity:.88}
+
 /* ---------- ٣١/١٢ (٤:٤٠ م): رفع الأستاذ والشعار في سطر، بطاقتان أنظف، أول شاشة ---------- */
 /* الهاتف: البطاقتان مخفيتان (يظهر الزرّان الكبيران) — الكمبيوتر كما كان */
 @media (max-width:980px){
@@ -372,7 +382,10 @@
   .hero-cta{display:flex;margin-top:18px}
   .hero-door-kicker{display:none}
   .exam-mini{margin-top:14px;margin-bottom:0}
-  .xm-grid{grid-template-columns:1fr}
+  /* شريط أفقي لكل اختبارات الصف ١٢ — لا يدفع بقية الصفحة */
+  .xm-grid{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+  .xm-card{flex:0 0 78%;scroll-snap-align:start}
+  .xm-grid:has(.xm-card:only-child) .xm-card{flex:1 0 100%}
   /* مسافة سفلية بمقدار الشريط الثابت + هامش، حتى لا يغطّي أي زر */
   body{padding-bottom:78px}
 }
@@ -834,36 +847,89 @@
     : whenText(c.d);
   const barHTML = c => c.revision ? '' : '<span class="cd-bar"><i style="width:' + progress(c.d) + '%"></i></span>';
 
-  /* صف البطاقات — سطح المكتب */
-  const row = document.getElementById('cd-row');
-  if (row) {
-    row.innerHTML = cards.map(c => {
-      const next = c === nearest ? ' is-next' : '';
-      const rev = c.revision ? ' is-rev' : '';
-      const tip = c.revision ? c.full : (c.full + ' — ' + c.weekday + ' ' + c.date);
-      return '<a class="cd-card' + next + rev + '" href="' + c.href + '" title="' + tip + '">' +
-        '<span class="cd-grade">' + gradeHTML(c.grade) + '</span>' +
-        '<span class="cd-subject">' + subjectHTML(c) + '</span>' +
-        '<span class="cd-when">' + whenHTML(c) + '</span>' +
-        barHTML(c) +
-        '</a>';
-    }).join('');
+  /* —— الرسم: صف الكمبيوتر وشريط الهاتف —— */
+  function soonHTML() {
+    return '<span class="ar">قريبًا</span><span class="en">Soon</span>';
   }
 
-  /* شبكة الهاتف — ثماني بطاقات، الصف والمادة والباقي */
-  const grid = document.getElementById('xm-grid');
-  if (grid) {
-    grid.innerHTML = cards.map(c => {
-      const next = c === nearest ? ' is-next' : '';
-      const rev = c.revision ? ' is-rev' : '';
-      const tip = c.revision ? c.full : (c.full + ' — ' + c.weekday + ' ' + c.date);
-      return '<a class="xm-card' + next + rev + '" href="' + c.href + '" title="' + tip + '">' +
-        '<span class="xm-grade">' + gradeHTML(c.grade) + '</span>' +
-        '<span class="xm-subject">' + subjectHTML(c) + '</span>' +
-        '<span class="xm-when">' + whenHTML(c) + '</span>' +
-        '</a>';
-    }).join('');
+  function cardInner(c, kind) {
+    var g = kind === 'xm' ? 'xm-grade' : 'cd-grade';
+    var sj = kind === 'xm' ? 'xm-subject' : 'cd-subject';
+    var wh = kind === 'xm' ? 'xm-when' : 'cd-when';
+    return '<span class="' + g + '">' + gradeHTML(c.grade) + '</span>' +
+      '<span class="' + sj + '">' + subjectHTML(c) + '</span>' +
+      '<span class="' + wh + '">' + whenHTML(c) + '</span>' +
+      (kind === 'xm' ? '' : barHTML(c)) +
+      (c.ready === false ? '<span class="soon">' + soonHTML() + '</span>' : '');
   }
+
+  function render(list) {
+    var examList = list.filter(function (c) { return c.d !== null; });
+    var nearest = examList.length ? examList[0] : null;
+
+    var row = document.getElementById('cd-row');
+    if (row) {
+      row.innerHTML = list.map(function (c) {
+        var cls = 'cd-card' + (c === nearest ? ' is-next' : '') + (c.ready === false ? ' is-soon' : '');
+        var tip = c.full + (c.weekday ? ' — ' + c.weekday : '') + ' ' + c.date;
+        if (c.ready === false || !c.href)
+          return '<div class="' + cls + '" title="' + tip + '">' + cardInner(c, 'cd') + '</div>';
+        return '<a class="' + cls + '" href="' + c.href + '" title="' + tip + '">' + cardInner(c, 'cd') + '</a>';
+      }).join('');
+    }
+
+    var grid = document.getElementById('xm-grid');
+    if (grid) {
+      grid.innerHTML = list.map(function (c) {
+        var cls = 'xm-card' + (c === nearest ? ' is-next' : '') + (c.ready === false ? ' is-soon' : '');
+        var tip = c.full + (c.weekday ? ' — ' + c.weekday : '') + ' ' + c.date;
+        if (c.ready === false || !c.href)
+          return '<div class="' + cls + '" title="' + tip + '">' + cardInner(c, 'xm') + '</div>';
+        return '<a class="' + cls + '" href="' + c.href + '" title="' + tip + '">' + cardInner(c, 'xm') + '</a>';
+      }).join('');
+    }
+  }
+
+  render(cards);
+
+  /* —— موجز الصف ١٢: بطاقة لكل اختبار قادم؛ المفعّلة تُفتح وغيرها «قريبًا» —— */
+  function feedCards(arr) {
+    var out = [];
+    (arr || []).forEach(function (e) {
+      if (!e) return;
+      var date = e.date || e.exam_date || '';
+      if (!date) return;
+      var d = daysLeft(date);
+      if (d === null || d < 0) return;
+      var subject = e.subject || e.subject_ar || '';
+      var site = siteName(12, subject);
+      var ready = (e.ready === true) || (e.ready === undefined && !!(e.href || e.url || e.path));
+      out.push({
+        grade: 12,
+        subject: strip(subject),
+        subjectEn: strip(e.subject_en || subject),
+        full: subject,
+        date: date,
+        weekday: e.weekday || e.day || '',
+        d: d,
+        site: site,
+        href: ready ? (e.href || e.url || e.path || link(12, site)) : null,
+        ready: ready
+      });
+    });
+    out.sort(function (a, b) { return (a.d - b.d) || String(a.subject).localeCompare(String(b.subject)); });
+    return out;
+  }
+
+  fetch('/My-Exams/data/exams-g12.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) {
+      var arr = Array.isArray(j) ? j : (j && (j.exams || j.items || j.data)) || null;
+      var list = feedCards(arr);
+      if (list.length) render(list);
+    })
+    .catch(function () { /* يبقى الجدول المحلي */ });
+
 })();
 </script>
 
