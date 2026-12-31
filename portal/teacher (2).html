@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="description" content="بوابة المعلم في مكتبة جاهز للتعليم: المادة ثم الصف ثم الفصل، ثم بطاقات الملفات مع بحث داخل المكتبة.">
+<meta name="theme-color" content="#102b46">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
+<title>بوابة المعلم · المكتبة | جاهز للتعليم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shared/figma-layout.css">
+<link rel="stylesheet" href="/portal/portal.css">
+<link rel="stylesheet" href="/shared/site-theme.css">
+</head>
+<body data-portal="teacher">
+
+<div class="topbar"><div class="wrap row">
+  <a class="brand" href="/"><img class="brandmark" src="/assets/jahez-lilta3leem-logo-96.png" alt="" width="40" height="40"><span>جاهز للتعليم</span></a>
+  <nav class="navlinks">
+    <a href="/">الرئيسية</a>
+    <a href="/students.html">الطلاب</a>
+    <a href="/teachers.html">المعلمون</a>
+    <a href="/library.html" aria-current="page">المكتبة</a>
+    <a href="/downloads.html">التحميل</a>
+    <a href="/about.html">من نحن</a>
+  </nav>
+</div></div>
+
+<main class="wrap">
+
+  <section class="intro portal-hero">
+    <div class="intro-copy">
+      <p class="eyebrow">جاهز للتعليم · المكتبة</p>
+      <h1 id="portal-title">بوابة المعلم</h1>
+      <p class="lead" id="portal-lead">كل ما تحتاجه للتحضير والتدريس في مكان واحد: كتب المناهج، أدلة المعلم، وثائق التقويم، الاختبارات، الأنشطة، الأنشطة التفاعلية، الأسئلة القصيرة، التحاضير والمراجعات. اختر المادة، ثم الصف، ثم الفصل، وتظهر البطاقات.</p>
+      <div class="pstats" id="stats"></div>
+    </div>
+  </section>
+
+  <nav class="pswitch" aria-label="البوابتان">
+    <a href="/portal/student.html" data-switch="student">بوابة الطالب ←</a>
+  </nav>
+
+  <div class="searchwrap">
+    <div class="searchbar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off"
+             placeholder="ابحث في المكتبة: عنوان، مادة، صف، نوع…" aria-label="ابحث في المكتبة">
+      <button class="clr" id="clr" type="button" aria-label="مسح البحث">×</button>
+    </div>
+    <p class="searchhint">البحث يعمل أثناء الكتابة، ويقبل العربية بلا تشكيل والأرقام العربية والإنجليزية.</p>
+  </div>
+
+  <nav class="crumbs" id="crumbs" aria-label="مسار التصفح"></nav>
+
+  <div class="stephead" id="stephead"><h2>اختر المادة</h2><span class="cnt" id="count"></span></div>
+
+  <div id="view"></div>
+
+</main>
+
+<footer class="footer"><div class="wrap row">
+  <div>
+    <b>جاهز للتعليم</b>
+    <div class="small">© 2026 جاهز للتعليم · جميع الحقوق محفوظة</div>
+  </div>
+  <nav>
+    <a href="/library.html">المكتبة</a>
+    <a href="/about.html">من نحن</a>
+    <a href="/contact.html">تواصل</a>
+    <a href="/privacy.html">الخصوصية</a>
+  </nav>
+</div></footer>
+
+<nav class="tabbar" aria-label="التنقل">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span>الرئيسية</span></a>
+  <a href="/students.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 9.5V15c0 1.7 2.2 3 5 3s5-1.3 5-3V9.5"/></svg><span>الطلاب</span></a>
+  <a href="/teachers.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M8 20h8M12 16v4"/></svg><span>المعلمون</span></a>
+  <a href="/library.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v15H4zM14 5h6v15h-6z"/></svg><span>المكتبة</span></a>
+  <a href="/downloads.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5"/><path d="M4 20h16"/></svg><span>التحميل</span></a>
+</nav>
+
+<script>(function(){var s=document.createElement('script');s.src='/portal/portal-p.js?v='+(new Date().toISOString().slice(0,16));document.body.appendChild(s);})();</script>
+</body>
+</html>
