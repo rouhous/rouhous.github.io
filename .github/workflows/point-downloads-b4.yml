@@ -1,0 +1,23 @@
+name: Point Rihlati download at b4
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/point-downloads-b4.yml
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch downloads.html
+        run: |
+          set -euo pipefail
+          sed -i 's|releases/download/rihlati-test-1.7.9-vc19-b3/Rihlati-1.7.9-vc19-b3.apk|releases/download/rihlati-test-1.7.9-vc19-b4/Rihlati-1.7.9-vc19-b4.apk|' downloads.html
+          grep -c 'rihlati-test-1.7.9-vc19-b4/Rihlati-1.7.9-vc19-b4.apk' downloads.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads.html
+          git commit -m "Point Rihlati download at the b4 test build"
+          git push
