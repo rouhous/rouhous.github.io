@@ -278,8 +278,6 @@
 .hero-tags{display:none}
 
 @media (min-width:981px){
-  /* على الكمبيوتر البطاقتان تقومان مقام الزرّين، فلا تكرار */
-  .hero-cta{display:none}
   .hero-inner{grid-template-columns:280px minmax(0,1fr) 280px;gap:30px}
   .hero-copy{max-width:640px}
   .hero-door{
@@ -313,9 +311,10 @@
 /* ===== معاينة ٤ (١٢:٤١): جوال نظيف + بطاقة الأستاذ أعلى اليمين ===== */
 .hero-mtags{display:none}
 
+/* الجملة الطويلة أُزيلت من الواجهة في كل المقاسات (تبقى في المصدر لمحركات البحث) */
+.hero-lede{display:none}
+
 @media (max-width:980px){
-  /* الجملة الطويلة تُحذف على الهاتف */
-  .hero-lede{display:none}
   .hero-mtags{display:flex;flex-direction:column;gap:10px;margin-top:18px}
   .hero-mgroup{display:flex;flex-direction:column;gap:7px}
   .hero-mlabel{font-size:11.5px;font-weight:800;color:rgba(242,212,146,.9);letter-spacing:.02em}
