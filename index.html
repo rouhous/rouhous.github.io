@@ -611,13 +611,11 @@
     return null;
   }
   function link(grade, site) {
-    /* الصف ١٢: صفحات جاهز للاختبارات الجديدة على النطاق المعتمد للإعلانات */
-    if (grade === 12) {
-      var s = String(site || '');
-      if (/أساسية/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=basic';
-      if (/متقدمة/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=adv';
-      return 'https://rouhous.github.io/My-Exams/two12.html';
-    }
+    var s = String(site || '');
+    /* الرياضيات في الصف ١٢ لها صفحتان على My-Exams (أساسية / متقدمة) */
+    if (grade === 12 && /أساسية/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=basic';
+    if (grade === 12 && /متقدمة/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=adv';
+    /* بقية المواد: صفحة المادة نفسها، لا صفحة صف الرياضيات */
     return site
       ? 'https://myexams.rouhous.com/subject?grade=' + grade + '&subject=' + encodeURIComponent(site) + '&term=1'
       : 'https://myexams.rouhous.com/grade.html?grade=' + grade;
