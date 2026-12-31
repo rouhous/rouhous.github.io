@@ -273,6 +273,40 @@
   .hero-cta-btn{flex:1 1 0;padding:14px 10px;font-size:15px}
   .badge{display:none}
 }
+
+/* ===== معاينة ٣: البطاقتان عادتا وفي كل واحدة اختصارات ===== */
+.hero-tags{display:none}
+
+@media (min-width:981px){
+  .hero-inner{grid-template-columns:280px minmax(0,1fr) 280px;gap:30px}
+  .hero-copy{max-width:640px}
+  .hero-door{
+    display:flex;flex-direction:column;align-self:center;justify-self:stretch;
+    border-radius:20px;padding:20px 18px;min-height:300px;
+    box-shadow:var(--shadow-2);position:relative;overflow:hidden;
+  }
+  .hero-door-kicker{font-size:11.5px;font-weight:800}
+  .hero-door-title{font-family:"Almarai",sans-serif;font-weight:800;font-size:23px;line-height:1.25;margin-top:6px}
+  .hero-door-text{font-size:12.5px;line-height:1.7;margin-top:8px}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .hero-tag{
+    display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;
+    font-size:12px;font-weight:700;line-height:1;
+    border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07);
+    transition:background .16s var(--ease),border-color .16s var(--ease),transform .16s var(--ease);
+  }
+  .hero-tag:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45);transform:translateY(-1px)}
+  .hero-door-link{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800}
+  .hero-door-link .arw{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .hero-door--teacher{background:radial-gradient(120% 140% at 100% 0%,rgba(217,181,113,.26),transparent 55%),linear-gradient(160deg,var(--navy-700),var(--navy-900) 72%);color:#fff;border:1px solid rgba(217,181,113,.40)}
+  .hero-door--teacher::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:linear-gradient(90deg,rgba(217,181,113,0),var(--gold-2) 30%,var(--gold) 70%,rgba(217,181,113,0))}
+  .hero-door--teacher .hero-door-kicker,.hero-door--teacher .hero-door-link{color:var(--gold-2)}
+  .hero-door--teacher .hero-door-text{color:rgba(255,255,255,.84)}
+  .hero-door--student{background:radial-gradient(120% 140% at 100% 0%,rgba(79,199,179,.26),transparent 55%),linear-gradient(160deg,#12454B,#06202A 72%);color:#fff;border:1px solid rgba(79,199,179,.40)}
+  .hero-door--student::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:linear-gradient(90deg,rgba(79,199,179,0),#8FE3D2 30%,#3FBFAB 70%,rgba(79,199,179,0))}
+  .hero-door--student .hero-door-kicker,.hero-door--student .hero-door-link{color:#8FE3D2}
+  .hero-door--student .hero-door-text{color:rgba(255,255,255,.86)}
+}
 </style>
 </head>
 <body>
@@ -329,6 +363,22 @@
     <div class="wrap hero-inner">
 
 
+      <div class="hero-door hero-door--teacher">
+        <span class="hero-door-kicker"><span class="ar">باب المعلّم</span><span class="en">The teacher's door</span></span>
+        <span class="hero-door-title"><span class="ar">فضاء المعلّم</span><span class="en">Teacher space</span></span>
+        <span class="hero-door-text"><span class="ar">كل ما يختصر عمل المعلم اليومي، من التحضير إلى التصحيح.</span><span class="en">Everything that shortens the teacher's day, from planning to marking.</span></span>
+        <span class="hero-tags">
+          <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">تحضير</span><span class="en">Planning</span></a>
+          <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
+          <a class="hero-tag" href="/library.html"><span class="ar">ملفات</span><span class="en">Files</span></a>
+          <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
+          <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+        </span>
+        <a class="hero-door-link" href="/teachers.html"><span class="ar">ادخل فضاء المعلّم</span><span class="en">Enter the teacher space</span>
+          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+        </a>
+      </div>
+
       <div class="hero-copy">
         <p class="badge"><span class="badge-star" aria-hidden="true"></span> <span class="ar">منصة تعليمية عُمانية</span><span class="en">An Omani education platform</span></p>
 
@@ -368,6 +418,21 @@
       </div>
 
 
+
+      <div class="hero-door hero-door--student">
+        <span class="hero-door-kicker"><span class="ar">باب الطالب</span><span class="en">The student's door</span></span>
+        <span class="hero-door-title"><span class="ar">فضاء الطالب</span><span class="en">Student space</span></span>
+        <span class="hero-door-text"><span class="ar">راجع وتدرّب واختبر نفسك في كل المواد، واربط تقدّمك.</span><span class="en">Revise, practise and test yourself in every subject, and track your progress.</span></span>
+        <span class="hero-tags">
+          <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
+          <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+          <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
+          <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">رحلتي مع الإنجليزية</span><span class="en">My English Journey</span></a>
+        </span>
+        <a class="hero-door-link" href="/students.html"><span class="ar">ادخل فضاء الطالب</span><span class="en">Enter the student space</span>
+          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+        </a>
+      </div>
 
       <!-- شبكة الاختبارات — للهاتف فقط -->
       <div class="exam-mini" aria-labelledby="xm-title">
