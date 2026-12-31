@@ -716,6 +716,8 @@
     if (grade === 12 && /أساسية/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=basic';
     if (grade === 12 && /متقدمة/.test(s)) return 'https://rouhous.github.io/My-Exams/subj12.html?subj=adv';
     if (grade === 12 && /الرياضيات/.test(s)) return 'https://rouhous.github.io/My-Exams/two12.html';
+    /* الصف ١٢ غير الرياضيات: صفحة المادة المباشرة بنفس شكل الرياضيات (ملخصات المادة ثم اختبارات تفاعلية) */
+    if (grade === 12 && s) return 'https://myexams.rouhous.com/exams.html?grade=12&subject=' + encodeURIComponent(s) + '&term=1';
     return site
       ? 'https://myexams.rouhous.com/subject?grade=' + grade + '&subject=' + encodeURIComponent(site) + '&term=1'
       : 'https://myexams.rouhous.com/grade.html?grade=' + grade;
