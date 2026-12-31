@@ -309,6 +309,40 @@
   .hero-door--student .hero-door-kicker,.hero-door--student .hero-door-link{color:#8FE3D2}
   .hero-door--student .hero-door-text{color:rgba(255,255,255,.86)}
 }
+
+/* ===== معاينة ٤ (١٢:٤١): جوال نظيف + بطاقة الأستاذ أعلى اليمين ===== */
+.hero-mtags{display:none}
+
+@media (max-width:980px){
+  /* الجملة الطويلة تُحذف على الهاتف */
+  .hero-lede{display:none}
+  .hero-mtags{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+  .hero-mgroup{display:flex;flex-direction:column;gap:7px}
+  .hero-mlabel{font-size:11.5px;font-weight:800;color:rgba(242,212,146,.9);letter-spacing:.02em}
+  .hero-tags--m{display:flex;flex-wrap:wrap;gap:6px}
+  .hero-tags--m .hero-tag{
+    display:inline-flex;align-items:center;padding:7px 12px;border-radius:999px;
+    font-size:12.5px;font-weight:700;line-height:1;color:#fff;
+    border:1px solid rgba(255,255,255,.30);background:rgba(255,255,255,.10);
+  }
+  .hero-tags--m .hero-tag:hover,.hero-tags--m .hero-tag:focus-visible{background:rgba(255,255,255,.20)}
+  /* بطاقة الأستاذ فوق الشعار */
+  .owner{margin:0 0 14px;padding:0;border:0;justify-content:flex-start;max-width:none}
+}
+
+@media (min-width:981px){
+  /* بطاقة الأستاذ في الزاوية اليمنى العليا */
+  .owner{
+    position:absolute;top:104px;inset-inline-start:28px;z-index:6;
+    margin:0;padding:7px 14px 7px 8px;border:1px solid rgba(255,255,255,.16);
+    border-radius:999px;background:rgba(5,18,30,.55);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    max-width:none;text-align:start;
+  }
+  .owner-photo{width:38px;height:38px}
+  .owner-text strong{font-size:13.5px}
+  .owner-text em{font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -364,7 +398,6 @@
 
     <div class="wrap hero-inner">
 
-
       <div class="hero-door hero-door--teacher">
         <span class="hero-door-kicker"><span class="ar">باب المعلّم</span><span class="en">The teacher's door</span></span>
         <span class="hero-door-title"><span class="ar">فضاء المعلّم</span><span class="en">Teacher space</span></span>
@@ -382,6 +415,13 @@
       </div>
 
       <div class="hero-copy">
+        <div class="owner">
+          <span class="owner-photo"><img src="/assets/houssem-rouatbi.jpg" alt="الأستاذ حسام لطفي الرواتبي"></span>
+          <span class="owner-text">
+            <strong><span class="ar">الأستاذ حسام لطفي الرواتبي</span><span class="en">Mr. Houssem Lotfi Al-Rouatbi</span></strong>
+            <em><span class="ar">معلم لغة إنجليزية · منذ ٢٠١٣ · وادي الحواسنة، الخابورة</span><span class="en">English teacher · since 2013 · Wadi Al Hawasina, Al Khaboura</span></em>
+          </span>
+        </div>
         <p class="badge"><span class="badge-star" aria-hidden="true"></span> <span class="ar">منصة تعليمية عُمانية</span><span class="en">An Omani education platform</span></p>
 
         <h1>
@@ -402,6 +442,29 @@
           </a>
         </div>
 
+        <!-- اختصارات مختصرة — للهاتف فقط -->
+        <div class="hero-mtags">
+          <div class="hero-mgroup">
+            <span class="hero-mlabel"><span class="ar">المعلّم</span><span class="en">Teacher</span></span>
+            <span class="hero-tags hero-tags--m">
+              <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">تحضير</span><span class="en">Planning</span></a>
+              <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
+              <a class="hero-tag" href="/library.html"><span class="ar">ملفات</span><span class="en">Files</span></a>
+              <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
+              <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+            </span>
+          </div>
+          <div class="hero-mgroup">
+            <span class="hero-mlabel"><span class="ar">الطالب</span><span class="en">Student</span></span>
+            <span class="hero-tags hero-tags--m">
+              <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
+              <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+              <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
+              <a class="hero-tag" href="https://english.rouhous.com/"><span class="ar">رحلتي مع الإنجليزية</span><span class="en">My English Journey</span></a>
+            </span>
+          </div>
+        </div>
+
         <p class="hero-lede">
           <span class="ar">طوال العام: تحضير الدروس والدفتر الرقمي ومتابعة الطلاب للمعلّم، وتدريب ومراجعة
           واختبارات للطالب — في كل المواد، من الصف ٥ إلى ١٢، ويبدآن من هاتفك.</span>
@@ -409,16 +472,8 @@
           practice, revision and exams for the student — every subject, grades 5–12, both from your phone.</span>
         </p>
 
-        <div class="owner">
-          <span class="owner-photo"><img src="/assets/houssem-rouatbi.jpg" alt="الأستاذ حسام لطفي الرواتبي"></span>
-          <span class="owner-text">
-            <strong><span class="ar">الأستاذ حسام لطفي الرواتبي</span><span class="en">Mr. Houssem Lotfi Al-Rouatbi</span></strong>
-            <em><span class="ar">معلم لغة إنجليزية · منذ ٢٠١٣ · وادي الحواسنة، الخابورة</span><span class="en">English teacher · since 2013 · Wadi Al Hawasina, Al Khaboura</span></em>
-          </span>
-        </div>
 
       </div>
-
 
 
       <div class="hero-door hero-door--student">
