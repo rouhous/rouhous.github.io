@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://rouhous.github.io/sitemap.xml
+Sitemap: https://rouhous.github.io/My-Exams/sitemap.xml
