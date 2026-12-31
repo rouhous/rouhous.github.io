@@ -248,20 +248,29 @@
   html[data-lang="ar"] .hero h1{font-size:clamp(38px,4.2vw,58px)}
 }
 
-/* زرّا البابين — الهاتف فقط */
-.hero-cta{display:none}
+/* زرّا البابين — في كل المقاسات */
+.hero-cta{display:flex;gap:12px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+.hero-cta-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:15px 30px;border-radius:14px;
+  font-family:"Tajawal",sans-serif;font-weight:800;font-size:16.5px;line-height:1.2;
+  box-shadow:0 12px 26px -14px rgba(0,0,0,.7);
+  transition:transform .18s var(--ease);
+}
+.hero-cta-btn:hover{transform:translateY(-2px)}
+.hero-cta-btn .arw{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hero-cta-btn--teacher{background:linear-gradient(180deg,#EFD08C,var(--gold) 60%,#C9A15D);color:#23180A}
+.hero-cta-btn--student{background:linear-gradient(180deg,#9BEBDC,#4FC7B3 60%,#2FA08D);color:#04231F}
+
+@media (min-width:981px){
+  /* بلا صور تطبيقات وبلا بطاقات: عمود واحد في الوسط */
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:0}
+  .hero-copy{max-width:780px}
+}
 
 @media (max-width:980px){
-  .hero-cta{display:flex;gap:10px;margin-top:22px}
-  .hero-cta-btn{
-    flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;
-    padding:14px 10px;border-radius:14px;
-    font-family:"Tajawal",sans-serif;font-weight:800;font-size:15px;line-height:1.2;
-    box-shadow:0 10px 22px -14px rgba(0,0,0,.6);
-  }
-  .hero-cta-btn .arw{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
-  .hero-cta-btn--teacher{background:linear-gradient(180deg,#EFD08C,var(--gold) 60%,#C9A15D);color:#23180A}
-  .hero-cta-btn--student{background:linear-gradient(180deg,#9BEBDC,#4FC7B3 60%,#2FA08D);color:#04231F}
+  .hero-cta{gap:10px;margin-top:22px}
+  .hero-cta-btn{flex:1 1 0;padding:14px 10px;font-size:15px}
   .badge{display:none}
 }
 </style>
@@ -318,14 +327,7 @@
     <div class="hero-veil"></div>
 
     <div class="wrap hero-inner">
-      <a class="hero-door hero-door--teacher" href="/teachers.html">
-        <span class="hero-door-kicker"><span class="ar">باب المعلّم</span><span class="en">The teacher's door</span></span>
-        <span class="hero-door-title"><span class="ar">فضاء المعلّم</span><span class="en">Teacher space</span></span>
-        <span class="hero-door-text"><span class="ar">تحضير الدروس، دفتر الحصص والدرجات، متابعة الطلاب والتقارير.</span><span class="en">Lesson preparation, the classes and marks notebook, student follow-up and reports.</span></span>
-        <span class="hero-door-link"><span class="ar">ادخل فضاء المعلّم</span><span class="en">Enter the teacher space</span>
-          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
-        </span>
-      </a>
+
 
       <div class="hero-copy">
         <p class="badge"><span class="badge-star" aria-hidden="true"></span> <span class="ar">منصة تعليمية عُمانية</span><span class="en">An Omani education platform</span></p>
@@ -365,14 +367,7 @@
 
       </div>
 
-      <a class="hero-door hero-door--student" href="/students.html">
-        <span class="hero-door-kicker"><span class="ar">باب الطالب</span><span class="en">The student's door</span></span>
-        <span class="hero-door-title"><span class="ar">فضاء الطالب</span><span class="en">Student space</span></span>
-        <span class="hero-door-text"><span class="ar">تدريب ومراجعة واختبارات في كل المواد، بتصحيح فوري وشرح لكل إجابة.</span><span class="en">Practice, revision and exams in every subject, with instant feedback and an explanation for every answer.</span></span>
-        <span class="hero-door-link"><span class="ar">ادخل فضاء الطالب</span><span class="en">Enter the student space</span>
-          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
-        </span>
-      </a>
+
 
       <!-- شبكة الاختبارات — للهاتف فقط -->
       <div class="exam-mini" aria-labelledby="xm-title">
@@ -380,35 +375,6 @@
         <div class="xm-grid" id="xm-grid"></div>
       </div>
     </div>
-  </section>
-
-  <!-- ═══ البابان ═══ -->
-  <section class="doors wrap" aria-label="البابان">
-    <article class="door door-teacher">
-      <div class="door-head">
-        <span class="door-kicker"><span class="ar">باب المعلّم</span><span class="en">The teacher’s door</span></span>
-        <h2><span class="ar">فضاء المعلم</span><span class="en">Teacher space</span></h2>
-      </div>
-      <p><span class="ar">كل ما يختصر العمل المتكرر: تحضير الدروس، دفتر الحصص والدرجات، متابعة الطلاب، والتقارير.</span><span class="en">Everything that cuts repetitive work: lesson preparation, the classes and marks notebook, following students, and reports.</span></p>
-      <a class="door-link" href="/teachers.html">
-        <span class="ar">ادخل فضاء المعلم</span><span class="en">Enter the teacher space</span>
-        <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
-      </a>
-      <span class="door-foot"><span class="ar">إضافة للمتصفح · تطبيق أندرويد · موقع</span><span class="en">Browser extension · Android app · Website</span></span>
-    </article>
-
-    <article class="door door-student">
-      <div class="door-head">
-        <span class="door-kicker"><span class="ar">باب الطالب</span><span class="en">The student’s door</span></span>
-        <h2><span class="ar">فضاء الطالب</span><span class="en">Student space</span></h2>
-      </div>
-      <p><span class="ar">مراجعة وتدريب واختبارات في كل المواد، مع تصحيح فوري وشرح لكل إجابة.</span><span class="en">Revision, practice and exams in every subject, with instant feedback and an explanation for every answer.</span></p>
-      <a class="door-link" href="/students.html">
-        <span class="ar">ادخل فضاء الطالب</span><span class="en">Enter the student space</span>
-        <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
-      </a>
-      <span class="door-foot"><span class="ar">الصفوف ٥–١٢ · كل المواد</span><span class="en">Grades 5–12 · every subject</span></span>
-    </article>
   </section>
 
   <!-- ═══ الاختبارات القادمة ═══ -->
