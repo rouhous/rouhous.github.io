@@ -353,6 +353,10 @@
   .owner{margin:0 0 14px;padding:0;border:0;justify-content:flex-start;max-width:none}
 }
 
+.xm-hint{display:none}
+@media (max-width:980px){
+  .xm-hint{display:block;margin:8px 2px 0;font-size:11px;font-weight:600;color:rgba(255,255,255,.62);text-align:center}
+}
 /* بطاقة الاختبار غير المفعّلة: تظهر بعدّادها لكن لا تُضغط، وتحتها «قريبًا» */
 .cd-card.is-soon,.xm-card.is-soon{cursor:default}
 .cd-card .soon,.xm-card .soon{
@@ -540,6 +544,7 @@
       <div class="exam-mini" aria-labelledby="xm-title">
         <h2 id="xm-title"><span class="ar">هل أنت جاهز للاختبار؟</span><span class="en">Are you ready for your exam?</span></h2>
         <div class="xm-grid" id="xm-grid"></div>
+        <p class="xm-hint"><span class="ar">اسحب لرؤية بقية الاختبارات</span><span class="en">Swipe to see the rest of the exams</span></p>
       </div>
     </div>
   </section>
@@ -553,7 +558,7 @@
           <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
         </a>
       </div>
-      <p class="cd-note"><span class="ar">تُعرض الاختبارات القادمة فقط؛ الصفوف التي انتهت اختباراتها لا تظهر هنا.</span><span class="en">Only upcoming exams are shown; grades whose exams are over do not appear.</span></p>
+      <p class="cd-note"><span class="ar">كل اختبار قادم للصف ١٢؛ المفعّلة تُفتح والباقي قريبًا.</span><span class="en">Every upcoming grade-12 exam: ready cards open, the rest say soon.</span></p>
       <div class="cd-row" id="cd-row"></div>
     </div>
   </section>
