@@ -194,7 +194,36 @@
 /* ===== معاينة ٢ (٣١/١٢ ١٠:٢٣): الشعار + بطاقتان على الكمبيوتر + زرّان على الهاتف ===== */
 
 /* البطاقتان داخل الهيرو — تظهران على الكمبيوتر فقط */
-.hero-door{display:none}
+.hero-door{
+  display:flex;flex-direction:column;justify-self:stretch;
+  border-radius:20px;padding:20px 18px;position:relative;overflow:hidden;
+  box-shadow:var(--shadow-2);
+}
+.hero-door-kicker{font-size:11.5px;font-weight:800}
+.hero-door-title{font-family:"Almarai",sans-serif;font-weight:800;font-size:23px;line-height:1.25;margin-top:6px}
+.hero-door-text{font-size:12.5px;line-height:1.7;margin-top:8px}
+.hero-door--teacher{background:radial-gradient(120% 140% at 100% 0%,rgba(217,181,113,.26),transparent 55%),linear-gradient(160deg,var(--navy-700),var(--navy-900) 72%);color:#fff;border:1px solid rgba(217,181,113,.40)}
+.hero-door--teacher::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:linear-gradient(90deg,rgba(217,181,113,0),var(--gold-2) 30%,var(--gold) 70%,rgba(217,181,113,0))}
+.hero-door--teacher .hero-door-kicker{color:var(--gold-2)}
+.hero-door--teacher .hero-door-text{color:rgba(255,255,255,.84)}
+.hero-door--student{background:radial-gradient(120% 140% at 100% 0%,rgba(79,199,179,.26),transparent 55%),linear-gradient(160deg,#12454B,#06202A 72%);color:#fff;border:1px solid rgba(79,199,179,.40)}
+.hero-door--student::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:linear-gradient(90deg,rgba(79,199,179,0),#8FE3D2 30%,#3FBFAB 70%,rgba(79,199,179,0))}
+.hero-door--student .hero-door-kicker{color:#8FE3D2}
+.hero-door--student .hero-door-text{color:rgba(255,255,255,.86)}
+
+/* زر الدخول داخل البطاقة: بارز ثلاثي الأبعاد وقابل للضغط */
+.hero-door-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  margin-top:16px;padding:12px 20px;border-radius:12px;
+  font-family:"Tajawal",sans-serif;font-weight:800;font-size:14.5px;line-height:1.2;
+  box-shadow:0 5px 0 rgba(0,0,0,.38), 0 14px 24px -14px rgba(0,0,0,.85);
+  transition:transform .12s var(--ease),box-shadow .12s var(--ease),filter .12s var(--ease);
+}
+.hero-door-link:hover{filter:brightness(1.05)}
+.hero-door-link:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.38), 0 8px 14px -12px rgba(0,0,0,.8)}
+.hero-door-link .arw{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.hero-door--teacher .hero-door-link{background:linear-gradient(180deg,#EFD08C,var(--gold) 60%,#C9A15D);color:#23180A}
+.hero-door--student .hero-door-link{background:linear-gradient(180deg,#9BEBDC,#4FC7B3 60%,#2FA08D);color:#04231F}
 
 @media (min-width:981px){
   .hero-door{
@@ -269,70 +298,42 @@
 }
 
 @media (max-width:980px){
-  .hero-cta{gap:10px;margin-top:22px}
+  /* الهاتف: بطاقتان طوليتان متتاليتان بدل الزرّين ومجموعات الاختصارات */
+  .hero-copy{order:1}
+  .hero-door--teacher{order:2;margin-top:16px}
+  .hero-door--student{order:3;margin-top:10px}
+  .exam-mini{order:4}
+  .hero-mtags{display:none}
+  .hero-door{padding:18px 16px;border-radius:18px}
+  .hero-door-title{font-size:20px}
+  .hero-door-text{font-size:13px;line-height:1.75}
+  .hero-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px}
+  .hero-tag{display:flex;align-items:center;justify-content:center;text-align:center;height:40px;padding:0 8px;border-radius:12px;font-size:12.5px;font-weight:700;line-height:1.2;border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07)}
+  .hero-tag--wide{grid-column:1 / -1}
+  .hero-cta{display:none;gap:10px;margin-top:22px}
   .hero-cta-btn{flex:1 1 0;padding:14px 10px;font-size:15px}
   .badge{display:none}
 }
 
-/* ===== معاينة ٣: البطاقتان عادتا وفي كل واحدة اختصارات ===== */
-.hero-tags{display:none}
+/* ===== الاختصارات: شبكة منتظمة متساوية ===== */
+.hero-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px}
+.hero-tag{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  height:40px;padding:0 8px;border-radius:12px;
+  font-size:12px;font-weight:700;line-height:1.2;
+  border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07);
+  transition:background .16s var(--ease),border-color .16s var(--ease),transform .16s var(--ease);
+}
+.hero-tag:hover,.hero-tag:focus-visible{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45);transform:translateY(-1px)}
+.hero-tag--wide{grid-column:1 / -1}
 
+/* ===== بطاقة الأستاذ: أعلى اليمين على الكمبيوتر، فوق الشعار على الهاتف ===== */
 @media (min-width:981px){
-  /* على الكمبيوتر البطاقتان تقومان مقام الزرّين، فلا تكرار */
   .hero-cta{display:none}
+  .hero-mtags{display:none}
   .hero-inner{grid-template-columns:280px minmax(0,1fr) 280px;gap:30px}
   .hero-copy{max-width:640px}
-  .hero-door{
-    display:flex;flex-direction:column;align-self:center;justify-self:stretch;
-    border-radius:20px;padding:20px 18px;min-height:300px;
-    box-shadow:var(--shadow-2);position:relative;overflow:hidden;
-  }
-  .hero-door-kicker{font-size:11.5px;font-weight:800}
-  .hero-door-title{font-family:"Almarai",sans-serif;font-weight:800;font-size:23px;line-height:1.25;margin-top:6px}
-  .hero-door-text{font-size:12.5px;line-height:1.7;margin-top:8px}
-  .hero-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-  .hero-tag{
-    display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;
-    font-size:12px;font-weight:700;line-height:1;
-    border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07);
-    transition:background .16s var(--ease),border-color .16s var(--ease),transform .16s var(--ease);
-  }
-  .hero-tag:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45);transform:translateY(-1px)}
-  .hero-door-link{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800}
-  .hero-door-link .arw{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-  .hero-door--teacher{background:radial-gradient(120% 140% at 100% 0%,rgba(217,181,113,.26),transparent 55%),linear-gradient(160deg,var(--navy-700),var(--navy-900) 72%);color:#fff;border:1px solid rgba(217,181,113,.40)}
-  .hero-door--teacher::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:linear-gradient(90deg,rgba(217,181,113,0),var(--gold-2) 30%,var(--gold) 70%,rgba(217,181,113,0))}
-  .hero-door--teacher .hero-door-kicker,.hero-door--teacher .hero-door-link{color:var(--gold-2)}
-  .hero-door--teacher .hero-door-text{color:rgba(255,255,255,.84)}
-  .hero-door--student{background:radial-gradient(120% 140% at 100% 0%,rgba(79,199,179,.26),transparent 55%),linear-gradient(160deg,#12454B,#06202A 72%);color:#fff;border:1px solid rgba(79,199,179,.40)}
-  .hero-door--student::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:linear-gradient(90deg,rgba(79,199,179,0),#8FE3D2 30%,#3FBFAB 70%,rgba(79,199,179,0))}
-  .hero-door--student .hero-door-kicker,.hero-door--student .hero-door-link{color:#8FE3D2}
-  .hero-door--student .hero-door-text{color:rgba(255,255,255,.86)}
-}
-
-/* ===== معاينة ٤ (١٢:٤١): جوال نظيف + بطاقة الأستاذ أعلى اليمين ===== */
-.hero-mtags{display:none}
-
-/* الجملة الطويلة أُزيلت من الواجهة في كل المقاسات (تبقى في المصدر لمحركات البحث) */
-.hero-lede{display:none}
-
-@media (max-width:980px){
-  .hero-mtags{display:flex;flex-direction:column;gap:10px;margin-top:18px}
-  .hero-mgroup{display:flex;flex-direction:column;gap:7px}
-  .hero-mlabel{font-size:11.5px;font-weight:800;color:rgba(242,212,146,.9);letter-spacing:.02em}
-  .hero-tags--m{display:flex;flex-wrap:wrap;gap:6px}
-  .hero-tags--m .hero-tag{
-    display:inline-flex;align-items:center;padding:7px 12px;border-radius:999px;
-    font-size:12.5px;font-weight:700;line-height:1;color:#fff;
-    border:1px solid rgba(255,255,255,.30);background:rgba(255,255,255,.10);
-  }
-  .hero-tags--m .hero-tag:hover,.hero-tags--m .hero-tag:focus-visible{background:rgba(255,255,255,.20)}
-  /* بطاقة الأستاذ فوق الشعار */
-  .owner{margin:0 0 14px;padding:0;border:0;justify-content:flex-start;max-width:none}
-}
-
-@media (min-width:981px){
-  /* بطاقة الأستاذ في الزاوية اليمنى العليا */
+  .hero-door{align-self:center;min-height:300px}
   .owner{
     position:absolute;top:104px;inset-inline-start:28px;z-index:6;
     margin:0;padding:7px 14px 7px 8px;border:1px solid rgba(255,255,255,.16);
@@ -344,21 +345,12 @@
   .owner-text strong{font-size:13.5px}
   .owner-text em{font-size:11px}
 }
-
-/* ===== اختصارات بشبكة منتظمة: نفس العرض والارتفاع ===== */
-.hero-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px}
-.hero-tag{
-  display:flex;align-items:center;justify-content:center;text-align:center;
-  height:40px;padding:0 8px;border-radius:12px;
-  font-size:12px;font-weight:700;line-height:1.2;
-  white-space:normal;overflow:hidden;
-}
-.hero-tag--wide{grid-column:1 / -1}
-
 @media (max-width:980px){
-  .hero-tags--m{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .hero-tags--m .hero-tag{height:38px;font-size:12px;border-radius:12px;padding:0 8px}
+  .owner{margin:0 0 14px;padding:0;border:0;justify-content:flex-start;max-width:none}
 }
+
+/* الفقرة الطويلة أُزيلت من الواجهة في كل المقاسات (تبقى في المصدر لمحركات البحث) */
+.hero-lede{display:none}
 </style>
 </head>
 <body>
