@@ -190,6 +190,80 @@
   .btn-login{padding:9px 14px;font-size:13.5px}
   .lang{padding:6px 11px;font-size:12px}
 }
+
+/* ===== معاينة ٢ (٣١/١٢ ١٠:٢٣): الشعار + بطاقتان على الكمبيوتر + زرّان على الهاتف ===== */
+
+/* البطاقتان داخل الهيرو — تظهران على الكمبيوتر فقط */
+.hero-door{display:none}
+
+@media (min-width:981px){
+  .hero-door{
+    display:flex;flex-direction:column;align-self:center;justify-self:stretch;
+    border-radius:20px;padding:20px 18px;min-height:262px;
+    box-shadow:var(--shadow-2);position:relative;overflow:hidden;
+    transition:transform .18s var(--ease),box-shadow .18s var(--ease);
+  }
+  .hero-door:hover{transform:translateY(-3px)}
+  .hero-door-kicker{font-size:11.5px;font-weight:800;letter-spacing:.02em}
+  .hero-door-title{font-family:"Almarai",sans-serif;font-weight:800;font-size:23px;line-height:1.25;margin-top:6px}
+  .hero-door-text{font-size:13px;line-height:1.75;margin-top:10px}
+  .hero-door-link{
+    margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:6px;
+    font-size:13px;font-weight:800;
+  }
+  .hero-door-link .arw{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+  .hero-door--teacher{
+    background:
+      radial-gradient(120% 140% at 100% 0%,rgba(217,181,113,.26),transparent 55%),
+      linear-gradient(160deg,var(--navy-700),var(--navy-900) 72%);
+    color:#fff;border:1px solid rgba(217,181,113,.40);
+  }
+  .hero-door--teacher::before{
+    content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;
+    background:linear-gradient(90deg,rgba(217,181,113,0),var(--gold-2) 30%,var(--gold) 70%,rgba(217,181,113,0));
+  }
+  .hero-door--teacher .hero-door-kicker{color:var(--gold-2)}
+  .hero-door--teacher .hero-door-text{color:rgba(255,255,255,.84)}
+  .hero-door--teacher .hero-door-link{color:var(--gold-2)}
+
+  .hero-door--student{
+    background:
+      radial-gradient(120% 140% at 100% 0%,rgba(79,199,179,.26),transparent 55%),
+      linear-gradient(160deg,#12454B,#06202A 72%);
+    color:#fff;border:1px solid rgba(79,199,179,.40);
+  }
+  .hero-door--student::before{
+    content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;
+    background:linear-gradient(90deg,rgba(79,199,179,0),#8FE3D2 30%,#3FBFAB 70%,rgba(79,199,179,0));
+  }
+  .hero-door--student .hero-door-kicker{color:#8FE3D2}
+  .hero-door--student .hero-door-text{color:rgba(255,255,255,.86)}
+  .hero-door--student .hero-door-link{color:#9BEBDC}
+
+  /* البطاقتان الكبيرتان تحت الهيرو صارتا داخل الهيرو */
+  .doors{display:none}
+  .countdown{margin-top:44px}
+
+  html[data-lang="ar"] .hero h1{font-size:clamp(38px,4.2vw,58px)}
+}
+
+/* زرّا البابين — الهاتف فقط */
+.hero-cta{display:none}
+
+@media (max-width:980px){
+  .hero-cta{display:flex;gap:10px;margin-top:22px}
+  .hero-cta-btn{
+    flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    padding:14px 10px;border-radius:14px;
+    font-family:"Tajawal",sans-serif;font-weight:800;font-size:15px;line-height:1.2;
+    box-shadow:0 10px 22px -14px rgba(0,0,0,.6);
+  }
+  .hero-cta-btn .arw{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .hero-cta-btn--teacher{background:linear-gradient(180deg,#EFD08C,var(--gold) 60%,#C9A15D);color:#23180A}
+  .hero-cta-btn--student{background:linear-gradient(180deg,#9BEBDC,#4FC7B3 60%,#2FA08D);color:#04231F}
+  .badge{display:none}
+}
 </style>
 </head>
 <body>
@@ -244,22 +318,35 @@
     <div class="hero-veil"></div>
 
     <div class="wrap hero-inner">
-      <div class="hero-phone hero-phone--exams" aria-hidden="true">
-        <div class="phone">
-          <div class="phone-notch"></div>
-          <img src="/assets/shot-exams-hero.jpg" alt="">
-        </div>
-        <span class="phone-note"><span class="ar">جاهز للاختبارات · تدريب ومراجعة</span><span class="en">Jahez Exams · practice and revision</span></span>
-      </div>
+      <a class="hero-door hero-door--teacher" href="/teachers.html">
+        <span class="hero-door-kicker"><span class="ar">باب المعلّم</span><span class="en">The teacher's door</span></span>
+        <span class="hero-door-title"><span class="ar">فضاء المعلّم</span><span class="en">Teacher space</span></span>
+        <span class="hero-door-text"><span class="ar">تحضير الدروس، دفتر الحصص والدرجات، متابعة الطلاب والتقارير.</span><span class="en">Lesson preparation, the classes and marks notebook, student follow-up and reports.</span></span>
+        <span class="hero-door-link"><span class="ar">ادخل فضاء المعلّم</span><span class="en">Enter the teacher space</span>
+          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+        </span>
+      </a>
 
       <div class="hero-copy">
         <p class="badge"><span class="badge-star" aria-hidden="true"></span> <span class="ar">منصة تعليمية عُمانية</span><span class="en">An Omani education platform</span></p>
 
         <h1>
-          <span class="ar">بابٌ للمعلّمِ،<br><span class="gold">وبابٌ للطالبِ</span></span>
-          <span class="en">A door for the teacher,<br><span class="gold">a door for the student</span></span>
+          <span class="ar">وقتك للتعليم،<br><span class="gold">وخلي الباقي علينا</span></span>
+          <span class="en">Your time for teaching,<br><span class="gold">we take care of the rest</span></span>
         </h1>
         <span class="h1-rule" aria-hidden="true"></span>
+
+        <!-- زرّا البابين — للهاتف فقط، تحت الشعار مباشرة -->
+        <div class="hero-cta">
+          <a class="hero-cta-btn hero-cta-btn--teacher" href="/teachers.html">
+            <span class="ar">فضاء المعلّم</span><span class="en">Teacher space</span>
+            <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+          </a>
+          <a class="hero-cta-btn hero-cta-btn--student" href="/students.html">
+            <span class="ar">فضاء الطالب</span><span class="en">Student space</span>
+            <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+          </a>
+        </div>
 
         <p class="hero-lede">
           <span class="ar">طوال العام: تحضير الدروس والدفتر الرقمي ومتابعة الطلاب للمعلّم، وتدريب ومراجعة
@@ -278,13 +365,14 @@
 
       </div>
 
-      <div class="hero-phone hero-phone--daftar" aria-hidden="true">
-        <div class="phone">
-          <div class="phone-notch"></div>
-          <img src="/assets/shot-daftar-1.jpg" alt="">
-        </div>
-        <span class="phone-note"><span class="ar">دفتر الحصص والدرجات</span><span class="en">Classes and marks notebook</span></span>
-      </div>
+      <a class="hero-door hero-door--student" href="/students.html">
+        <span class="hero-door-kicker"><span class="ar">باب الطالب</span><span class="en">The student's door</span></span>
+        <span class="hero-door-title"><span class="ar">فضاء الطالب</span><span class="en">Student space</span></span>
+        <span class="hero-door-text"><span class="ar">تدريب ومراجعة واختبارات في كل المواد، بتصحيح فوري وشرح لكل إجابة.</span><span class="en">Practice, revision and exams in every subject, with instant feedback and an explanation for every answer.</span></span>
+        <span class="hero-door-link"><span class="ar">ادخل فضاء الطالب</span><span class="en">Enter the student space</span>
+          <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+        </span>
+      </a>
 
       <!-- شبكة الاختبارات — للهاتف فقط -->
       <div class="exam-mini" aria-labelledby="xm-title">
