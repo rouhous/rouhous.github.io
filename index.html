@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="جاهز للتعليم: أدوات رقمية عملية للمعلمين في جميع المواد والتخصصات، تشمل رحلتي مع الإنجليزية، جاهز لِنُور، جاهز للدَّفتر، وجاهز للاختبارات.">
+<meta name="description" content="جاهز للتعليم: منصة تعليمية عُمانية ببابين متساويين طوال العام — للمعلّم تحضير الدروس والدفتر الرقمي ومتابعة الطلاب، وللطالب تدريب ومراجعة واختبارات في كل المواد من الصف ٥ إلى ١٢.">
 <meta name="theme-color" content="#102b46">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/jahez-lilta3leem-logo-96.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/jahez-lilta3leem-logo-180.png">
-<title>جاهز للتعليم | أدوات رقمية للمعلمين في جميع المواد</title>
+<title>جاهز للتعليم | منصة عُمانية للمعلّم والطالب</title>
 <link rel="canonical" href="https://rouhous.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="جاهز للتعليم | أدوات رقمية للمعلمين في جميع المواد">
-<meta property="og:description" content="أدوات رقمية عملية للمعلمين في جميع المواد والتخصصات، إلى جانب موارد متخصصة لتعلّم اللغة الإنجليزية.">
+<meta property="og:title" content="جاهز للتعليم | منصة عُمانية للمعلّم والطالب">
+<meta property="og:description" content="باب للمعلّم وباب للطالب، طوال العام: تحضير ودروس ودفتر رقمي للمعلّم، وتدريب ومراجعة واختبارات للطالب في كل المواد من الصف ٥ إلى ١٢.">
 <meta property="og:url" content="https://rouhous.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -69,6 +69,128 @@
 <meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://rouhous.github.io/assets/hero-school-b.jpg">
+<style id="home-dec31">
+/* ============================================================
+   إصلاحات ٣١/١٢/٢٠٢٦ — البابان المتساويان، زر الدخول، الجوال
+   ============================================================ */
+
+/* ---------- زر الدخول في الترويسة (الشاشة الأولى) ---------- */
+.btn-login{
+  display:inline-flex;align-items:center;gap:7px;
+  font-family:"Tajawal",sans-serif;font-weight:800;font-size:14.5px;line-height:1;
+  padding:10px 18px;border-radius:999px;color:#23180A;
+  background:linear-gradient(180deg,#EFD08C,var(--gold) 60%,#C9A15D);
+  box-shadow:0 8px 20px -10px rgba(217,181,113,.95), inset 0 1px 0 rgba(255,255,255,.45);
+  white-space:nowrap;transition:transform .16s var(--ease),box-shadow .16s var(--ease);
+}
+.btn-login:hover{transform:translateY(-1px);box-shadow:0 12px 24px -10px rgba(217,181,113,1), inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-login svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+
+.login-pop{
+  position:absolute;top:calc(100% + 8px);
+  inset-inline-end:max(16px, calc((100vw - var(--wrap)) / 2 + 32px));
+  width:min(340px, calc(100vw - 32px));
+  background:var(--cream-2);border:1px solid rgba(14,29,42,.12);border-radius:18px;
+  box-shadow:var(--shadow-2);padding:8px;z-index:60;
+}
+.login-pop[hidden]{display:none}
+.login-pop-h{
+  font-size:11.5px;font-weight:700;color:#6C7A86;letter-spacing:.04em;
+  padding:6px 12px 4px;
+}
+.login-opt{display:block;padding:11px 13px;border-radius:12px;transition:background .16s var(--ease)}
+.login-opt:hover,.login-opt:focus-visible{background:rgba(217,181,113,.16)}
+.lo-t{display:block;font-family:"Almarai",sans-serif;font-weight:800;font-size:15.5px;color:var(--navy-800)}
+.lo-d{display:block;font-size:12.5px;line-height:1.6;color:#46585F;margin-top:2px}
+
+/* ---------- البابان: وزن واحد للمعلّم والطالب ---------- */
+.door-student{
+  background:
+    radial-gradient(120% 140% at 100% 0%,rgba(79,199,179,.26),transparent 55%),
+    linear-gradient(160deg,#12454B,#06202A 72%);
+  color:#fff;
+  border:1px solid rgba(79,199,179,.40);
+  box-shadow:0 30px 60px -30px rgba(24,120,110,.55), var(--shadow-2);
+  overflow:hidden;
+}
+.door-student::before{
+  content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;
+  background:linear-gradient(90deg,rgba(79,199,179,0),#8FE3D2 30%,#3FBFAB 70%,rgba(79,199,179,0));
+}
+.door-student h2{color:#fff}
+.door-student .door-kicker{color:#8FE3D2}
+.door-student p{color:rgba(255,255,255,.86)}
+.door-student .door-foot{color:rgba(255,255,255,.60)}
+.door-student .door-link{
+  background:linear-gradient(180deg,#9BEBDC,#4FC7B3 60%,#2FA08D);
+  color:#04231F;border:0;
+  box-shadow:0 10px 22px -12px rgba(79,199,179,.95);
+}
+.door-student .door-link:hover{background:linear-gradient(180deg,#AFF2E5,#5FD3BF 60%,#35A894);color:#04231F;transform:translateY(-2px)}
+
+/* ---------- شريط الاختبارات: بطاقة لكل صف ---------- */
+.cd-note{margin-top:4px;margin-bottom:14px;font-size:12.5px;color:#4A5A68}
+.cd-card.is-rev{background:#F3EEE2;border-style:dashed;border-color:rgba(14,29,42,.20)}
+.cd-card.is-rev .cd-subject{color:#3B4A56}
+.cd-card.is-rev .cd-when{color:#6B5C42}
+
+/* ---------- الجوال: الترويسة بلا خمسة روابط، شريط سفلي أوضح ---------- */
+@media (max-width:980px){
+  .main-nav{display:none}
+  .header-actions{margin-inline-start:auto}
+  .tabbar{
+    display:grid;grid-template-columns:repeat(5,1fr);
+    position:fixed;inset-inline:0;bottom:0;z-index:40;
+    background:rgba(5,18,30,.97);
+    border-top:1px solid rgba(217,181,113,.30);
+    backdrop-filter:blur(10px);
+    padding:8px 4px 10px;
+  }
+  .tabbar a{
+    display:flex;flex-direction:column;align-items:center;gap:3px;
+    font-size:11.5px;color:rgba(255,255,255,.78);
+  }
+  .tabbar a.active{color:var(--gold-2)}
+  .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .site-footer{padding-bottom:96px}
+  .doors{margin-top:-40px}
+}
+
+@media (max-width:760px){
+  /* لا تتراكب بطاقات الاختبارات مع الأبواب */
+  .doors{margin-top:10px;gap:12px}
+  .exam-mini{margin-top:24px;margin-bottom:4px}
+  .door{padding:18px 16px 16px;border-radius:18px}
+  .door-kicker{font-size:12px}
+  .door h2,.door-teacher h2,.door-student h2{font-size:20px;margin-top:6px}
+  .door p{font-size:14px;line-height:1.8;margin-top:10px}
+  .door-teacher p,.door-student p{color:rgba(255,255,255,.88)}
+  .door-teacher .door-link,.door-student .door-link{padding:11px 16px;font-size:13.5px;margin-top:14px;line-height:1.3}
+  .door-foot{font-size:11.5px;padding-top:12px}
+  .door-teacher .door-foot,.door-student .door-foot{color:rgba(255,255,255,.66)}
+  .hero-lede{font-size:15.5px;line-height:1.85;color:rgba(255,255,255,.92)}
+  .owner-text em{font-size:12.5px;color:rgba(255,255,255,.76)}
+  .cd-note{font-size:12.5px}
+  .xm-grade{font-size:11.5px;color:rgba(255,255,255,.76)}
+  .xm-subject{font-size:13.5px}
+  .xm-when{font-size:12px}
+  .xm-card{min-height:84px}
+}
+
+@media (max-width:560px){
+  .doors{grid-template-columns:1fr}
+  .door{min-height:0}
+}
+
+@media (max-width:420px){
+  .brand-mark{width:40px;height:40px}
+  .brand-mark img{width:30px;height:30px}
+  .brand-text strong{font-size:17px}
+  .brand-text em{display:none}
+  .btn-login{padding:9px 14px;font-size:13.5px}
+  .lang{padding:6px 11px;font-size:12px}
+}
+</style>
 </head>
 <body>
 
@@ -91,8 +213,24 @@
     </nav>
 
     <div class="header-actions">
+      <a class="btn-login" href="#login" id="login-btn" aria-expanded="false" aria-controls="login-pop">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
+        <span class="ar">دخول</span><span class="en">Sign in</span>
+      </a>
       <button class="lang" id="language" type="button" aria-label="Switch language">English</button>
     </div>
+  </div>
+
+  <div class="login-pop" id="login-pop" hidden>
+    <p class="login-pop-h"><span class="ar">دخول إلى</span><span class="en">Sign in to</span></p>
+    <a class="login-opt" href="https://english.rouhous.com/reviews/teacher-portal">
+      <span class="lo-t"><span class="ar">بوابة المعلّم</span><span class="en">Teacher portal</span></span>
+      <span class="lo-d"><span class="ar">صفوفك وتقدّم الطلاب والنجوم ومحاولات الاختبارات</span><span class="en">Your classes, student progress, stars and exam attempts</span></span>
+    </a>
+    <a class="login-opt" href="https://myexams.rouhous.com/">
+      <span class="lo-t"><span class="ar">جاهز للاختبارات — طالب</span><span class="en">Jahez Exams — student</span></span>
+      <span class="lo-d"><span class="ar">تدريب ومراجعة واختبارات في كل المواد، الصفوف ٥–١٢</span><span class="en">Practice, revision and exams in every subject, grades 5–12</span></span>
+    </a>
   </div>
 </header>
 
@@ -118,16 +256,16 @@
         <p class="badge"><span class="badge-star" aria-hidden="true"></span> <span class="ar">منصة تعليمية عُمانية</span><span class="en">An Omani education platform</span></p>
 
         <h1>
-          <span class="ar">وقتك للتدريس،<br><span class="gold">والباقي علينا</span></span>
-          <span class="en">Your time for teaching,<br><span class="gold">the rest is on us</span></span>
+          <span class="ar">معلّمٌ وطالب،<br><span class="gold">بابان طوال العام</span></span>
+          <span class="en">Teacher and student,<br><span class="gold">two doors all year</span></span>
         </h1>
         <span class="h1-rule" aria-hidden="true"></span>
 
         <p class="hero-lede">
-          <span class="ar">أدوات رقمية مجانية للمعلم في كل المواد: خطة الدرس، الدفتر الرقمي، المراجعة والاختبارات —
-          تبدأ من هاتفك في ثوانٍ.</span>
-          <span class="en">Free digital tools for the teacher in every subject: lesson plans, the digital notebook,
-          revision and exams — starting from your phone in seconds.</span>
+          <span class="ar">تحضير الدروس والدفتر الرقمي ومتابعة الطلاب للمعلّم، وتدريب ومراجعة واختبارات للطالب —
+          في كل المواد، من الصف ٥ إلى ١٢، ويبدآن من هاتفك.</span>
+          <span class="en">Lesson planning, the digital notebook and student follow-up for the teacher; practice,
+          revision and exams for the student — in every subject, grades 5–12, both from your phone.</span>
         </p>
 
         <div class="owner">
@@ -160,7 +298,7 @@
   <section class="doors wrap" aria-label="البابان">
     <article class="door door-teacher">
       <div class="door-head">
-        <span class="door-kicker"><span class="ar">للمعلم</span><span class="en">For teachers</span></span>
+        <span class="door-kicker"><span class="ar">باب المعلّم</span><span class="en">The teacher’s door</span></span>
         <h2><span class="ar">فضاء المعلم</span><span class="en">Teacher space</span></h2>
       </div>
       <p><span class="ar">كل ما يختصر العمل المتكرر: تحضير الدروس، دفتر الحصص والدرجات، متابعة الطلاب، والتقارير.</span><span class="en">Everything that cuts repetitive work: lesson preparation, the classes and marks notebook, following students, and reports.</span></p>
@@ -173,7 +311,7 @@
 
     <article class="door door-student">
       <div class="door-head">
-        <span class="door-kicker"><span class="ar">للطالب</span><span class="en">For students</span></span>
+        <span class="door-kicker"><span class="ar">باب الطالب</span><span class="en">The student’s door</span></span>
         <h2><span class="ar">فضاء الطالب</span><span class="en">Student space</span></h2>
       </div>
       <p><span class="ar">مراجعة وتدريب واختبارات في كل المواد، مع تصحيح فوري وشرح لكل إجابة.</span><span class="en">Revision, practice and exams in every subject, with instant feedback and an explanation for every answer.</span></p>
@@ -190,10 +328,11 @@
     <div class="wrap">
       <div class="cd-head">
         <h2 id="cd-title"><span class="kicker"><span class="ar">الاختبارات القادمة</span><span class="en">Upcoming exams</span></span> <span class="ar">هل أنت جاهز للاختبار؟</span><span class="en">Are you ready for your exam?</span></h2>
-        <a class="cd-all" href="https://rouhous.github.io/My-Exams/two12.html"><span class="ar">كل الصفوف</span><span class="en">All grades</span>
+        <a class="cd-all" href="https://myexams.rouhous.com/"><span class="ar">كل الصفوف</span><span class="en">All grades</span>
           <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
         </a>
       </div>
+      <p class="cd-note"><span class="ar">كل صف: اختباره القادم، وإن انتهت اختباراته فبطاقة المراجعة.</span><span class="en">Each grade shows its next exam, or a revision card once its exams are over.</span></p>
       <div class="cd-row" id="cd-row"></div>
     </div>
   </section>
@@ -331,6 +470,24 @@
 })();
 </script>
 
+<script>
+/* زر الدخول: قائمة بخيارين — تُغلق بالنقر خارجها أو بمفتاح Escape */
+(function () {
+  var btn = document.getElementById('login-btn');
+  var pop = document.getElementById('login-pop');
+  if (!btn || !pop) return;
+  function close() { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+  function open() { pop.hidden = false; btn.setAttribute('aria-expanded', 'true'); }
+  btn.addEventListener('click', function (e) { e.preventDefault(); pop.hidden ? open() : close(); });
+  document.addEventListener('click', function (e) {
+    if (pop.hidden) return;
+    if (pop.contains(e.target) || btn.contains(e.target)) return;
+    close();
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+
 <script src="/assets/exams-2026-2027.js"></script>
 <script>
 /* ==========================================================================
@@ -445,25 +602,55 @@
     return out;
   }
 
+  /* بطاقة لكل صف دائمًا: الاختبار القادم إن وُجد، وإلا بطاقة مراجعة للصف نفسه */
+  function gradePage(grade) {
+    return grade === 12
+      ? 'https://rouhous.github.io/My-Exams/two12.html'
+      : 'https://myexams.rouhous.com/grade.html?grade=' + grade;
+  }
+
   const cards = [];
-  for (let g = 5; g <= 12; g++) { const c = pick(g); if (c) cards.push(c); }
+  for (let g = 5; g <= 12; g++) {
+    const c = pick(g);
+    cards.push(c || {
+      grade: g,
+      subject: 'مراجعة وأوراق سابقة',
+      subjectEn: 'Revision & past papers',
+      full: 'مراجعة الصف ' + g,
+      weekday: '',
+      date: '',
+      d: null,
+      site: null,
+      href: gradePage(g),
+      revision: true
+    });
+  }
   if (!cards.length) return;
 
-  const nearest = cards.slice().sort((a, b) => (a.d - b.d) || (a.grade - b.grade))[0];
+  const examCards = cards.filter(c => c.d !== null);
+  const nearest = examCards.length
+    ? examCards.slice().sort((a, b) => (a.d - b.d) || (a.grade - b.grade))[0]
+    : null;
+
   const gradeHTML = g => '<span class="ar">الصف ' + ar(g) + '</span><span class="en">Grade ' + g + '</span>';
   const subjectHTML = c => '<span class="ar">' + c.subject + '</span><span class="en">' + c.subjectEn + '</span>';
+  const whenHTML = c => c.revision
+    ? '<span class="ar">لا اختبار قادم</span><span class="en">No exam scheduled</span>'
+    : whenText(c.d);
+  const barHTML = c => c.revision ? '' : '<span class="cd-bar"><i style="width:' + progress(c.d) + '%"></i></span>';
 
   /* صف البطاقات — سطح المكتب */
   const row = document.getElementById('cd-row');
   if (row) {
     row.innerHTML = cards.map(c => {
       const next = c === nearest ? ' is-next' : '';
-      const tip = c.full + ' — ' + c.weekday + ' ' + c.date;
-      return '<a class="cd-card' + next + '" href="' + c.href + '" title="' + tip + '">' +
+      const rev = c.revision ? ' is-rev' : '';
+      const tip = c.revision ? c.full : (c.full + ' — ' + c.weekday + ' ' + c.date);
+      return '<a class="cd-card' + next + rev + '" href="' + c.href + '" title="' + tip + '">' +
         '<span class="cd-grade">' + gradeHTML(c.grade) + '</span>' +
         '<span class="cd-subject">' + subjectHTML(c) + '</span>' +
-        '<span class="cd-when">' + whenText(c.d) + '</span>' +
-        '<span class="cd-bar"><i style="width:' + progress(c.d) + '%"></i></span>' +
+        '<span class="cd-when">' + whenHTML(c) + '</span>' +
+        barHTML(c) +
         '</a>';
     }).join('');
   }
@@ -473,11 +660,12 @@
   if (grid) {
     grid.innerHTML = cards.map(c => {
       const next = c === nearest ? ' is-next' : '';
-      const tip = c.full + ' — ' + c.weekday + ' ' + c.date + ' — ' + c.d;
-      return '<a class="xm-card' + next + '" href="' + c.href + '" title="' + tip + '">' +
+      const rev = c.revision ? ' is-rev' : '';
+      const tip = c.revision ? c.full : (c.full + ' — ' + c.weekday + ' ' + c.date);
+      return '<a class="xm-card' + next + rev + '" href="' + c.href + '" title="' + tip + '">' +
         '<span class="xm-grade">' + gradeHTML(c.grade) + '</span>' +
         '<span class="xm-subject">' + subjectHTML(c) + '</span>' +
-        '<span class="xm-when">' + whenText(c.d) + '</span>' +
+        '<span class="xm-when">' + whenHTML(c) + '</span>' +
         '</a>';
     }).join('');
   }
