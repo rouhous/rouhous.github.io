@@ -343,6 +343,21 @@
   .owner-text strong{font-size:13.5px}
   .owner-text em{font-size:11px}
 }
+
+/* ===== اختصارات بشبكة منتظمة: نفس العرض والارتفاع ===== */
+.hero-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px}
+.hero-tag{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  height:40px;padding:0 8px;border-radius:12px;
+  font-size:12px;font-weight:700;line-height:1.2;
+  white-space:normal;overflow:hidden;
+}
+.hero-tag--wide{grid-column:1 / -1}
+
+@media (max-width:980px){
+  .hero-tags--m{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .hero-tags--m .hero-tag{height:38px;font-size:12px;border-radius:12px;padding:0 8px}
+}
 </style>
 </head>
 <body>
@@ -407,7 +422,7 @@
           <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
           <a class="hero-tag" href="/library.html"><span class="ar">ملفات</span><span class="en">Files</span></a>
           <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
-          <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+          <a class="hero-tag hero-tag--wide" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
         </span>
         <a class="hero-door-link" href="/teachers.html"><span class="ar">ادخل فضاء المعلّم</span><span class="en">Enter the teacher space</span>
           <svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
@@ -451,7 +466,7 @@
               <a class="hero-tag" href="/apps/jahez-linoor.html"><span class="ar">أنشطة</span><span class="en">Activities</span></a>
               <a class="hero-tag" href="/library.html"><span class="ar">ملفات</span><span class="en">Files</span></a>
               <a class="hero-tag" href="https://myexams.rouhous.com/#grades"><span class="ar">مراجعات</span><span class="en">Revision</span></a>
-              <a class="hero-tag" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
+              <a class="hero-tag hero-tag--wide" href="https://myexams.rouhous.com/#archive"><span class="ar">اختبارات</span><span class="en">Exams</span></a>
             </span>
           </div>
           <div class="hero-mgroup">
