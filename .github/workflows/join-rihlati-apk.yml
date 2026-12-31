@@ -15,16 +15,15 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          TAG=rihlati-test-1.7.9-vc19
+          TAG=rihlati-test-1.7.9-vc19-b3
           rm -rf parts && mkdir -p parts
           gh release download "$TAG" --pattern 'part*' --dir parts --repo "$GITHUB_REPOSITORY"
           ls -l parts
           for i in 0 1 2; do
-            f=$(ls parts/part$i* | head -1)
-            cp "$f" "parts/p$i"
+            cp "parts/part$i" "parts/p$i"
           done
-          cat parts/p0 parts/p1 parts/p2 > Rihlati-1.7.9-vc19-test3.apk
-          ls -l Rihlati-1.7.9-vc19-test3.apk
-          sha256sum Rihlati-1.7.9-vc19-test3.apk
-          test "$(sha256sum Rihlati-1.7.9-vc19-test3.apk | cut -d' ' -f1)" = "526d5aa6a19a0f7c7175dfac8c544c7e1c2ef24b38ed10925e11c0743601ce20"
-          gh release upload "$TAG" Rihlati-1.7.9-vc19-test3.apk --clobber --repo "$GITHUB_REPOSITORY"
+          cat parts/p0 parts/p1 parts/p2 > Rihlati-1.7.9-vc19-b3.apk
+          ls -l Rihlati-1.7.9-vc19-b3.apk
+          sha256sum Rihlati-1.7.9-vc19-b3.apk
+          test "$(sha256sum Rihlati-1.7.9-vc19-b3.apk | cut -d' ' -f1)" = "fecf52cf2dca96a10cba1a4e2f525cb1bc483512fcf79a0d2755afe6b1300873"
+          gh release upload "$TAG" Rihlati-1.7.9-vc19-b3.apk --clobber --repo "$GITHUB_REPOSITORY"
