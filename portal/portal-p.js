@@ -758,6 +758,9 @@
       .catch(function () { });
   }
 
+  /* واجهة صغيرة للصفحة: المرشحات الثلاثة والبحث يتحكمون بحالة البوابة */
+  window.__portal = { state: state, sync: sync, SUBJ: SUBJ, TYPES: TYPES };
+
   loadList('/portal/dead.json', DEAD)
     .then(function () { return loadData(0); })
     .then(boot)
