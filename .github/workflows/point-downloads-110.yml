@@ -1,0 +1,27 @@
+name: Point Rihlati download at 1.7.10
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/point-downloads-110.yml
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch downloads.html
+        run: |
+          set -euo pipefail
+          sed -i 's|releases/download/rihlati-test-1.7.9-vc19-b4/Rihlati-1.7.9-vc19-b4.apk|releases/download/rihlati-1.7.10-vc20/Rihlati-1.7.10-vc20-play.apk|' downloads.html
+          sed -i 's|>1.7.9 (19)<|>1.7.10 (20)<|' downloads.html
+          sed -i 's|31 December 2026|1 January 2027|' downloads.html
+          sed -i 's|٣١ ديسمبر ٢٠٢٦|١ يناير ٢٠٢٧|' downloads.html
+          grep -o 'releases/download/rihlati[^"]*\.apk' downloads.html
+          grep -o '1\.7\.10 (20)' downloads.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads.html
+          git commit -m "Publish Rihlati 1.7.10 (20) on the downloads page"
+          git push
