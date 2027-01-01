@@ -1,0 +1,392 @@
+{
+  "book": "cls10_TB_10A",
+  "name": "English Teacher Guide Grade 10 (Term A)",
+  "grade": 10,
+  "subject": "english",
+  "part": 1,
+  "kind": "teacher",
+  "pages": 173,
+  "readable": true,
+  "source": "ministry",
+  "note": "pdfpage is the PDF page (1-based). Lesson headings read from the guide and verified visually on sample pages. Printed unit starts: U1 1, U2 37, U3 69, U4 105.",
+  "units": [
+    {
+      "unit": 1,
+      "title": "New Media"
+    },
+    {
+      "unit": 2,
+      "title": "Climate Change"
+    },
+    {
+      "unit": 3,
+      "title": "Renewable Energy"
+    },
+    {
+      "unit": 4,
+      "title": "Civilisation"
+    }
+  ],
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "title": "1. New Media — الدرس 1",
+      "pdfpage": 27
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "title": "1. New Media — الدرس 2: Reading and Understanding",
+      "pdfpage": 30
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "title": "1. New Media — الدرس 3: Reading and Understanding",
+      "pdfpage": 32
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "title": "1. New Media — الدرس 4",
+      "pdfpage": 34
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "title": "1. New Media — الدرس 5",
+      "pdfpage": 36
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "title": "1. New Media — الدرس 6",
+      "pdfpage": 40
+    },
+    {
+      "unit": 1,
+      "lesson": 7,
+      "title": "1. New Media — الدرس 7",
+      "pdfpage": 44
+    },
+    {
+      "unit": 1,
+      "lesson": 8,
+      "title": "1. New Media — الدرس 8",
+      "pdfpage": 47
+    },
+    {
+      "unit": 1,
+      "lesson": 9,
+      "title": "1. New Media — الدرس 9",
+      "pdfpage": 50
+    },
+    {
+      "unit": 1,
+      "lesson": 10,
+      "title": "1. New Media — الدرس 10",
+      "pdfpage": 52
+    },
+    {
+      "unit": 1,
+      "lesson": 11,
+      "title": "1. New Media — الدرس 11",
+      "pdfpage": 53
+    },
+    {
+      "unit": 1,
+      "lesson": 12,
+      "title": "1. New Media — الدرس 12",
+      "pdfpage": 54
+    },
+    {
+      "unit": 1,
+      "lesson": 13,
+      "title": "1. New Media — الدرس 13",
+      "pdfpage": 57
+    },
+    {
+      "unit": 1,
+      "lesson": 14,
+      "title": "1. New Media — الدرس 14",
+      "pdfpage": 58
+    },
+    {
+      "unit": 1,
+      "lesson": 15,
+      "title": "1. New Media — الدرس 15",
+      "pdfpage": 59
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "title": "2. Climate Change — الدرس 1",
+      "pdfpage": 63
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "title": "2. Climate Change — الدرس 2: Reading and Understanding",
+      "pdfpage": 66
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "title": "2. Climate Change — الدرس 3",
+      "pdfpage": 68
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "title": "2. Climate Change — الدرس 4",
+      "pdfpage": 70
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "title": "2. Climate Change — الدرس 5",
+      "pdfpage": 73
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "title": "2. Climate Change — الدرس 6",
+      "pdfpage": 75
+    },
+    {
+      "unit": 2,
+      "lesson": 7,
+      "title": "2. Climate Change — الدرس 7",
+      "pdfpage": 79
+    },
+    {
+      "unit": 2,
+      "lesson": 8,
+      "title": "2. Climate Change — الدرس 8",
+      "pdfpage": 81
+    },
+    {
+      "unit": 2,
+      "lesson": 9,
+      "title": "2. Climate Change — الدرس 9",
+      "pdfpage": 83
+    },
+    {
+      "unit": 2,
+      "lesson": 10,
+      "title": "2. Climate Change — الدرس 10: Writing",
+      "pdfpage": 84
+    },
+    {
+      "unit": 2,
+      "lesson": 11,
+      "title": "2. Climate Change — الدرس 11",
+      "pdfpage": 85
+    },
+    {
+      "unit": 2,
+      "lesson": 12,
+      "title": "2. Climate Change — الدرس 12",
+      "pdfpage": 86
+    },
+    {
+      "unit": 2,
+      "lesson": 13,
+      "title": "2. Climate Change — الدرس 13",
+      "pdfpage": 88
+    },
+    {
+      "unit": 2,
+      "lesson": 14,
+      "title": "2. Climate Change — الدرس 14",
+      "pdfpage": 89
+    },
+    {
+      "unit": 2,
+      "lesson": 15,
+      "title": "2. Climate Change — الدرس 15",
+      "pdfpage": 90
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "title": "3. Renewable Energy — الدرس 1",
+      "pdfpage": 95
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "title": "3. Renewable Energy — الدرس 2",
+      "pdfpage": 98
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "title": "3. Renewable Energy — الدرس 3",
+      "pdfpage": 101
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "title": "3. Renewable Energy — الدرس 4",
+      "pdfpage": 104
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "title": "3. Renewable Energy — الدرس 5",
+      "pdfpage": 106
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "title": "3. Renewable Energy — الدرس 6: Listening and Speaking",
+      "pdfpage": 109
+    },
+    {
+      "unit": 3,
+      "lesson": 7,
+      "title": "3. Renewable Energy — الدرس 7",
+      "pdfpage": 113
+    },
+    {
+      "unit": 3,
+      "lesson": 8,
+      "title": "3. Renewable Energy — الدرس 8",
+      "pdfpage": 116
+    },
+    {
+      "unit": 3,
+      "lesson": 9,
+      "title": "3. Renewable Energy — الدرس 9",
+      "pdfpage": 119
+    },
+    {
+      "unit": 3,
+      "lesson": 10,
+      "title": "3. Renewable Energy — الدرس 10",
+      "pdfpage": 121
+    },
+    {
+      "unit": 3,
+      "lesson": 11,
+      "title": "3. Renewable Energy — الدرس 11",
+      "pdfpage": 122
+    },
+    {
+      "unit": 3,
+      "lesson": 12,
+      "title": "3. Renewable Energy — الدرس 12",
+      "pdfpage": 123
+    },
+    {
+      "unit": 3,
+      "lesson": 13,
+      "title": "3. Renewable Energy — الدرس 13",
+      "pdfpage": 124
+    },
+    {
+      "unit": 3,
+      "lesson": 14,
+      "title": "3. Renewable Energy — الدرس 14",
+      "pdfpage": 126
+    },
+    {
+      "unit": 3,
+      "lesson": 15,
+      "title": "3. Renewable Energy — الدرس 15",
+      "pdfpage": 127
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "title": "4. Civilisation — الدرس 1",
+      "pdfpage": 131
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "title": "4. Civilisation — الدرس 2",
+      "pdfpage": 134
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "title": "4. Civilisation — الدرس 3",
+      "pdfpage": 137
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "title": "4. Civilisation — الدرس 4",
+      "pdfpage": 140
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "title": "4. Civilisation — الدرس 5",
+      "pdfpage": 143
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "title": "4. Civilisation — الدرس 6",
+      "pdfpage": 146
+    },
+    {
+      "unit": 4,
+      "lesson": 7,
+      "title": "4. Civilisation — الدرس 7",
+      "pdfpage": 150
+    },
+    {
+      "unit": 4,
+      "lesson": 8,
+      "title": "4. Civilisation — الدرس 8",
+      "pdfpage": 155
+    },
+    {
+      "unit": 4,
+      "lesson": 9,
+      "title": "4. Civilisation — الدرس 9: Writing",
+      "pdfpage": 157
+    },
+    {
+      "unit": 4,
+      "lesson": 10,
+      "title": "4. Civilisation — الدرس 10",
+      "pdfpage": 160
+    },
+    {
+      "unit": 4,
+      "lesson": 11,
+      "title": "4. Civilisation — الدرس 11: Writing",
+      "pdfpage": 161
+    },
+    {
+      "unit": 4,
+      "lesson": 12,
+      "title": "4. Civilisation — الدرس 12: Project",
+      "pdfpage": 162
+    },
+    {
+      "unit": 4,
+      "lesson": 13,
+      "title": "4. Civilisation — الدرس 13",
+      "pdfpage": 166
+    },
+    {
+      "unit": 4,
+      "lesson": 14,
+      "title": "4. Civilisation — الدرس 14",
+      "pdfpage": 168
+    },
+    {
+      "unit": 4,
+      "lesson": 15,
+      "title": "4. Civilisation — الدرس 15",
+      "pdfpage": 169
+    }
+  ]
+}

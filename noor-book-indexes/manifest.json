@@ -1,6 +1,6 @@
 {
-  "version": 208,
-  "updated": "2026-12-20",
+  "version": 209,
+  "updated": "2027-01-01",
   "count": 308,
   "books": [
     {
@@ -3529,8 +3529,8 @@
       "kind": "teacher",
       "pages": 173,
       "readable": true,
-      "lessons": 0,
-      "file": null,
+      "lessons": 60,
+      "file": "index_cls10_TB_10A.json",
       "pdf_source": "https://ict.moe.gov.om/TeacherBook/PDF/10/cls10_TB_10A/cls10_TB_10A.pdf",
       "pdf": "https://drive.google.com/uc?export=download&id=1w_zysIWkCOj40MDe4TNxQIj9msGzhpvC",
       "pdf_id": "1w_zysIWkCOj40MDe4TNxQIj9msGzhpvC"
