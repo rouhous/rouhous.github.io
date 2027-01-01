@@ -1,4 +1,4 @@
-name: Join Rihlati test APK
+name: Join Rihlati 1.7.10 files
 on:
   workflow_dispatch:
   push:
@@ -15,15 +15,20 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          TAG=rihlati-test-1.7.9-vc19-b4
+          TAG=rihlati-1.7.10-vc20
           rm -rf parts && mkdir -p parts
           gh release download "$TAG" --pattern 'part*' --dir parts --repo "$GITHUB_REPOSITORY"
+          gh release download "$TAG" --pattern 'aabpart*' --dir parts --repo "$GITHUB_REPOSITORY"
           ls -l parts
-          for i in 0 1 2; do
-            cp "parts/part$i" "parts/p$i"
-          done
-          cat parts/p0 parts/p1 parts/p2 > Rihlati-1.7.9-vc19-b4.apk
-          ls -l Rihlati-1.7.9-vc19-b4.apk
-          sha256sum Rihlati-1.7.9-vc19-b4.apk
-          test "$(sha256sum Rihlati-1.7.9-vc19-b4.apk | cut -d' ' -f1)" = "4f1a59e2d3e90b75ea15d14c9faf7bb02c570759179047e57a8475dddf209834"
-          gh release upload "$TAG" Rihlati-1.7.9-vc19-b4.apk --clobber --repo "$GITHUB_REPOSITORY"
+          cp parts/part0 parts/p0
+          cp parts/part1 parts/p1
+          cp parts/part2 parts/p2
+          cat parts/p0 parts/p1 parts/p2 > Rihlati-1.7.10-vc20-play.apk
+          cp parts/aabpart0 parts/a0
+          cp parts/aabpart1 parts/a1
+          cat parts/a0 parts/a1 > Rihlati-1.7.10-vc20-play.aab
+          ls -l Rihlati-1.7.10-vc20-play.apk Rihlati-1.7.10-vc20-play.aab
+          sha256sum Rihlati-1.7.10-vc20-play.apk Rihlati-1.7.10-vc20-play.aab
+          test "$(sha256sum Rihlati-1.7.10-vc20-play.apk | cut -d' ' -f1)" = "0f2e662f0582ba6e2163d9271b6d8e4b3476add8ddae455d082a8de6d88dabbe"
+          test "$(sha256sum Rihlati-1.7.10-vc20-play.aab | cut -d' ' -f1)" = "e34e53e5d6fa40c48b01db60a3aef5f22e4e2857506a58741ed3cec0e3c683d0"
+          gh release upload "$TAG" Rihlati-1.7.10-vc20-play.apk Rihlati-1.7.10-vc20-play.aab --clobber --repo "$GITHUB_REPOSITORY"
